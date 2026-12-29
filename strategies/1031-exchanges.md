@@ -17,12 +17,12 @@ A Section 1031 exchange (also known as a like-kind exchange or tax-deferred exch
 
 **TCJA Impact (2018):** The Tax Cuts and Jobs Act eliminated 1031 exchanges for personal property (vehicles, equipment, art, collectibles). Only **real property** now qualifies.
 
-**2026 Note:** No changes to 1031 exchange rules are scheduled. However, various proposals have targeted elimination or limitation—stay alert for legislative changes.
+**2026 Note:** The OBBBA (P.L. 119-21, July 2025) left Section 1031 in place for real property. Repeal or dollar caps have been proposed in past budget cycles, so check for new legislation before relying on a long-dated plan.
 
 ## Key Benefits
 
 - Defer 100% of capital gains taxes
-- Defer depreciation recapture (25% rate)
+- Defer depreciation recapture (unrecaptured Section 1250 gain, taxed at up to 25%). Section 1245 recapture is different: see [Section 1245 trap](#section-1245-recapture-trap)
 - Preserve capital for reinvestment
 - Upgrade to higher-value properties
 - Consolidate or diversify holdings
@@ -46,7 +46,7 @@ A Section 1031 exchange (also known as a like-kind exchange or tax-deferred exch
 │                                                                  │
 │  CRITICAL DATES (no extensions for weekends/holidays):           │
 │  • 45 days: Must identify replacement property IN WRITING        │
-│  • 180 days: Must close on replacement property                  │
+│  • 180 days: Must close (or by return due date, if EARLIER)      │
 │                                                                  │
 │  ┌──────────┐     ┌─────────────┐     ┌─────────────────┐       │
 │  │ Sell     │────▶│ QI holds    │────▶│ Buy replacement │       │
@@ -66,21 +66,21 @@ A Section 1031 exchange (also known as a like-kind exchange or tax-deferred exch
 | Sale Price | $1,000,000 |
 | Adjusted Basis | $400,000 |
 | Gain | $600,000 |
-| Capital Gains Tax (20%) | $120,000 |
-| Depreciation Recapture (25%) | $50,000 |
-| Net Investment Income Tax (3.8%) | $22,800 |
+| Unrecaptured Section 1250 gain ($200,000 of depreciation at 25%) | $50,000 |
+| Capital Gains Tax ($400,000 at 20%) | $80,000 |
+| Net Investment Income Tax ($600,000 at 3.8%) | $22,800 |
 | State Tax (est. 10%) | $60,000 |
-| **Total Tax** | **$252,800** |
-| **Cash for Reinvestment** | **$747,200** |
+| **Total Tax** | **$212,800** |
+| **Cash for Reinvestment** | **$787,200** |
 
 **With 1031 Exchange:**
 | Item | Amount |
 |------|--------|
 | Sale Price | $1,000,000 |
-| Tax Deferred | $252,800 |
+| Tax Deferred | $212,800 |
 | **Cash for Reinvestment** | **$1,000,000** |
 
-**Benefit:** Additional $252,800 working for you
+**Benefit:** Additional $212,800 working for you. The tax is deferred, not forgiven: the old basis carries into the replacement property.
 
 ### Like-Kind Requirement
 
@@ -107,7 +107,7 @@ A Section 1031 exchange (also known as a like-kind exchange or tax-deferred exch
 - Held for productive use in trade/business
 
 **NOT Qualifying:**
-- Personal residence (primary or vacation)
+- Personal residence. A vacation home qualifies only if it is genuinely held for investment; Rev. Proc. 2008-16 gives a safe harbor based on rental days and limited personal use
 - Property held primarily for sale (dealer/flipper)
 - Inventory
 - Stock, bonds, notes
@@ -117,8 +117,8 @@ A Section 1031 exchange (also known as a like-kind exchange or tax-deferred exch
 
 **Essential Requirements:**
 - Must use independent QI
-- Cannot be related party
-- Cannot be your agent (attorney, CPA, broker)
+- Cannot be a related party
+- Cannot be a disqualified person: someone who acted as your employee, attorney, accountant, investment banker, or real estate broker/agent within the 2 years before the exchange
 - QI holds proceeds during exchange
 - Must have written exchange agreement
 
@@ -128,13 +128,23 @@ A Section 1031 exchange (also known as a like-kind exchange or tax-deferred exch
 - Segregated accounts
 - Fidelity bond coverage
 - E&O insurance
+- The IRS does not license or guarantee QIs. If a QI fails while holding your money, both the proceeds and the deferral are at risk
+
+### Related Party Rules (Section 1031(f))
+
+- If you exchange with a related party and **either** side disposes of its property within **2 years**, the deferred gain is generally triggered
+- Buying replacement property from a related party who cashes out is a frequent IRS target, even through a QI
+
+### Section 1245 Recapture Trap
+
+If a cost segregation study reclassified part of the relinquished building as Section 1245 property, recapture on that part can be taxed as **ordinary income in the exchange year** to the extent the replacement property does not include enough Section 1245 property (IRC Section 1245(b)(4)). Model this before the sale.
 
 ### Identification Rules
 
 **45-Day Deadline (STRICT):**
 - Written identification
 - Signed by taxpayer
-- Delivered to QI or seller
+- Delivered to QI, the seller of the replacement property, or another exchange party who is not disqualified
 - Unambiguous property description
 - Legal description or street address
 
@@ -155,7 +165,8 @@ A Section 1031 exchange (also known as a like-kind exchange or tax-deferred exch
 - Whichever is EARLIER:
   - 180 days after sale, OR
   - Tax return due date (including extensions)
-- No extensions for any reason
+- No extensions for hardship, weekends, or holidays. The one common exception is an IRS disaster-relief notice covering the taxpayer (IRC Section 7508A; Rev. Proc. 2018-58)
+- If your return is due before day 180, file an extension or the exchange period ends on the due date
 
 ## Client Fit Criteria
 
@@ -174,10 +185,12 @@ A Section 1031 exchange (also known as a like-kind exchange or tax-deferred exch
 
 | Gain Amount | Tax Savings (est.) | Worth Exchanging? |
 |-------------|-------------------|-------------------|
-| Under $50,000 | ~$12,500 | Maybe (consider costs) |
-| $50,000-$200,000 | $12,500-$50,000 | Usually yes |
-| $200,000-$500,000 | $50,000-$125,000 | Definitely yes |
-| Over $500,000 | $125,000+ | Absolutely yes |
+| Under $50,000 | Up to ~$12,500 | Maybe (consider costs) |
+| $50,000-$200,000 | $12,500-$50,000 | Often |
+| $200,000-$500,000 | $50,000-$125,000 | Usually |
+| Over $500,000 | $125,000+ | Usually, if replacement property is sound |
+
+*Estimates assume a combined rate of about 25%. A taxpayer in the 0% or 15% capital gain bracket saves less.*
 
 ### When NOT to Exchange
 
@@ -222,7 +235,7 @@ A Section 1031 exchange (also known as a like-kind exchange or tax-deferred exch
    - DO NOT receive any funds
 
 2. **Document Everything**
-   - HUD-1/Closing statement
+   - Settlement statement (Closing Disclosure or ALTA; formerly HUD-1)
    - Assignment to QI
    - Exchange agreement
 
@@ -296,12 +309,13 @@ A Section 1031 exchange (also known as a like-kind exchange or tax-deferred exch
 
 ### Partial Exchange Example
 
-| Relinquished | Replacement | Boot |
-|--------------|-------------|------|
-| $1,000,000 (value) | $900,000 (value) | $100,000 cash boot |
-| $600,000 (debt) | $500,000 (debt) | $100,000 mortgage boot |
+| | Relinquished | Replacement | Difference |
+|--|--------------|-------------|------|
+| Value | $1,000,000 | $900,000 | $100,000 |
+| Debt | $600,000 | $500,000 | $100,000 net debt relief |
+| Equity | $400,000 | $400,000 | $0 cash boot |
 
-**Total Boot:** $200,000 (taxable to extent of gain)
+**Total Boot:** $100,000 of mortgage boot (taxable to the extent of gain). The $100,000 value shortfall and the $100,000 debt shortfall are the same dollars; do not count them twice.
 
 ## Advanced 1031 Strategies
 
@@ -328,7 +342,7 @@ A Section 1031 exchange (also known as a like-kind exchange or tax-deferred exch
 **Structure:**
 1. QI/EAT holds replacement property
 2. Improvements made during exchange period
-3. Improved property transferred to taxpayer
+3. Improved property transferred to taxpayer within the 180 days (work finished after transfer does not count)
 4. Improvements count toward value
 
 **Use When:**
@@ -359,7 +373,7 @@ A Section 1031 exchange (also known as a like-kind exchange or tax-deferred exch
 - Qualifies for 1031
 
 **Considerations:**
-- Maximum 35 co-owners
+- Rev. Proc. 2002-22 ruling guidelines limit co-owners to 35
 - Decision-making complexity
 - Exit challenges
 
@@ -372,7 +386,7 @@ A Section 1031 exchange (also known as a like-kind exchange or tax-deferred exch
 2. Partners hold for investment period
 3. Partners do individual 1031 exchanges
 
-**Timing:** Hold post-distribution for reasonable period (1-2 years safer)
+**Timing:** There is no statutory safe-harbor holding period. Many advisers prefer 1-2 years or more after distribution. Drop-and-swaps close to a sale are challenged by the IRS and some states, notably California, on "held for investment" and step-transaction grounds.
 
 ## Common Mistakes
 
@@ -380,7 +394,7 @@ A Section 1031 exchange (also known as a like-kind exchange or tax-deferred exch
 |---------|-------------|------------|
 | Receiving funds directly | Exchange fails completely | QI holds all proceeds |
 | Missing 45-day deadline | Cannot identify property | Calendar immediately |
-| Missing 180-day deadline | Exchange fails | Track both deadlines |
+| Missing 180-day deadline | Exchange fails | Track both deadlines and the return due date |
 | Wrong property identification | Properties don't qualify | Use 3-property rule carefully |
 | Insufficient debt replacement | Boot recognized | Plan financing early |
 | Related party QI | Exchange fails | Use independent QI |
@@ -395,7 +409,7 @@ Jennifer owns a rental property:
 - Current FMV: $1,200,000
 - Mortgage: $200,000
 - Accumulated depreciation: $150,000
-- Adjusted basis: $250,000
+- Adjusted basis: $250,000 ($400,000 - $150,000)
 
 **Goal:** Upgrade to larger multi-family property
 
@@ -406,14 +420,15 @@ Jennifer owns a rental property:
 | Sale Price | $1,200,000 | | |
 | Adjusted Basis | $250,000 | | |
 | Total Gain | $950,000 | | |
-| Depreciation Recapture | $150,000 | 25% | $37,500 |
-| Capital Gain | $800,000 | 23.8%* | $190,400 |
-| State Tax (CA 13.3%) | $950,000 | 13.3% | $126,350 |
-| **Total Tax** | | | **$354,250** |
+| Unrecaptured Section 1250 gain | $150,000 | 25% | $37,500 |
+| Capital Gain | $800,000 | 20% | $160,000 |
+| NIIT (assumes the rental is passive to her) | $950,000 | 3.8% | $36,100 |
+| State Tax (illustrative) | $950,000 | 10% | $95,000 |
+| **Total Tax** | | | **$328,600** |
 
-*20% + 3.8% NIIT
+*Simplified: applies the 20% bracket to all of the gain.*
 
-**Cash After Sale:** $1,200,000 - $200,000 (mortgage) - $354,250 = **$645,750**
+**Cash After Sale:** $1,200,000 - $200,000 (mortgage) - $328,600 = **$671,400**
 
 ### 1031 Exchange Execution
 
@@ -434,15 +449,16 @@ Jennifer owns a rental property:
 
 | Metric | Without 1031 | With 1031 |
 |--------|--------------|-----------|
-| Property Value | $645,750 | $1,500,000 |
-| Tax Paid | $354,250 | $0 |
-| Investment Capacity | Lower | Higher |
-| Future Appreciation Base | $645,750 | $1,500,000 |
+| Equity available to reinvest | $671,400 | $1,000,000 |
+| Tax paid now | $328,600 | $0 |
+| Basis in new property | Full cost | $550,000 on a $1,500,000 property |
 
-**10-Year Projection (5% annual appreciation):**
-- Without exchange: $645,750 → $1,052,000
-- With exchange: $1,500,000 → $2,443,000
-- **Difference:** $1,391,000
+**10-Year Projection (5% annual growth on equity, no borrowing in either case, before tax on a later sale):**
+- Without exchange: $671,400 → about $1,093,600
+- With exchange: $1,000,000 → about $1,628,900
+- **Difference:** about $535,300, which is the growth on the $328,600 of deferred tax plus the deferred tax itself. That tax is still owed if she later sells outside another exchange; it is eliminated only if she holds until death under current Section 1014.
+
+The extra property she can control with a new $500,000 loan is leverage, not a tax benefit, so it is left out of the comparison.
 
 ## Tax Reporting
 
@@ -457,27 +473,37 @@ Jennifer owns a rental property:
 
 ### Basis Calculation
 
-**New Basis = Old Basis + Boot Paid - Boot Received + Gain Recognized**
+**New Basis = Old Basis + Cash Paid + New Debt - Old Debt Relief - Cash Received + Gain Recognized**
 
-**Example:**
+**Example (Jennifer's exchange):**
 | Item | Amount |
 |------|--------|
 | Old Adjusted Basis | $250,000 |
-| Add: Cash Paid | $300,000 |
+| Add: Cash Paid (beyond QI funds) | $0 |
 | Add: New Debt | $500,000 |
 | Less: Old Debt Relief | ($200,000) |
-| **New Basis** | **$850,000** |
+| **New Basis** | **$550,000** |
+
+Check: $1,500,000 cost - $950,000 deferred gain = $550,000.
 
 ## Key Tax Code References
 
 - **IRC Section 1031**: Like-kind exchange rules
 - **IRC Section 1031(a)(3)**: Identification and exchange periods
 - **IRC Section 1031(f)**: Related party rules
-- **IRC Section 1031(h)**: Real property definition
+- **IRC Section 1031(h)**: U.S. and foreign real property are not like-kind
+- **IRC Section 1245(b)(4)**: Section 1245 recapture in like-kind exchanges
 - **Treas. Reg. 1.1031(a)-1**: Like-kind property
+- **Treas. Reg. 1.1031(a)-3**: Definition of real property
 - **Treas. Reg. 1.1031(k)-1**: Deferred exchange rules
 - **Rev. Proc. 2000-37**: Reverse exchange safe harbor
-- **Rev. Proc. 2004-51**: Improvement exchange guidance
+- **Rev. Proc. 2004-51**: Denies the reverse-exchange safe harbor for property the taxpayer owned in the prior 180 days
+- **Rev. Rul. 2004-86**: DST interests as real property
+- **Rev. Proc. 2018-58**: Disaster postponements
+
+### State Note
+
+Some states track deferred gain after you exchange into out-of-state property. California requires annual Form 3840 until the deferred California-source gain is recognized.
 
 ## Related Strategies
 
@@ -486,8 +512,10 @@ Jennifer owns a rental property:
 - [Installment Sales](installment-sales.md)
 - [Real Estate Professional Status](real-estate-professional-status.md)
 - [Section 121 Exclusion](section-121-exclusion.md)
+- [Capital Gains Planning](capital-gains-planning.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
-*45 and 180 Day Deadlines Are Absolute—No Exceptions*
+*Last Updated: December 2026*
+*The 45- and 180-Day Deadlines Are Strict: The Main Exception Is IRS Disaster Relief*

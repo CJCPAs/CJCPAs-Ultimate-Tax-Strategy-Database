@@ -7,7 +7,7 @@ Entity structuring involves selecting and organizing the optimal legal business 
 ## Key Benefits
 
 - Reduced overall tax burden through strategic entity selection
-- Self-employment tax savings (potentially $20,000+ annually)
+- Self-employment tax savings (amount depends on profit and a defensible salary)
 - Enhanced liability protection
 - Flexibility in profit distribution
 - Improved succession and exit planning options
@@ -26,9 +26,9 @@ Entity structuring involves selecting and organizing the optimal legal business 
 
 ### S Corporation Election
 - Must be a domestic corporation
-- Maximum 100 shareholders (all must be U.S. citizens/residents)
+- Maximum 100 shareholders (family members count as one). Eligible shareholders are U.S. citizens and residents, estates, and certain trusts and exempt organizations; partnerships, corporations, and nonresident aliens are not eligible
 - One class of stock only
-- Must file Form 2553 by March 15 (or within 75 days of formation)
+- File Form 2553 within 2 months and 15 days of the start of the tax year it takes effect (by March 15 for an existing calendar-year entity; about 75 days from formation for a new one). Late-election relief may be available under Rev. Proc. 2013-30
 - Calendar year-end required (unless business purpose exception)
 
 ### LLC Formation
@@ -51,6 +51,7 @@ Entity structuring involves selecting and organizing the optimal legal business 
 - Single owners or small groups of U.S. citizen shareholders
 - Business owners willing to run payroll
 - Owners who can justify reasonable compensation
+- **Generally not for appreciating real estate:** distributing appreciated property from an S or C corporation triggers gain, and S corporation debt does not add to shareholder basis
 
 ### Ideal Candidates for Partnership/LLC
 - Multiple owners with different investment amounts
@@ -113,7 +114,7 @@ Entity structuring involves selecting and organizing the optimal legal business 
 - **Reasonable Compensation Audits**: IRS scrutinizes low officer compensation
 - **Payroll Tax Penalties**: Failure to remit payroll taxes carries personal liability
 - **Built-In Gains Tax**: Converting C to S may trigger gains on appreciated assets
-- **State Variations**: Some states don't recognize S status (e.g., NYC, DC)
+- **State Variations**: Some jurisdictions don't recognize S status or impose entity-level tax (e.g., NYC, DC, Tennessee, Texas)
 
 ### Multi-Entity Risks
 - **Economic Substance**: Entities must have valid business purpose
@@ -129,34 +130,35 @@ Entity structuring involves selecting and organizing the optimal legal business 
 ## Case Study
 
 ### Scenario
-Sarah operates a consulting business as a sole proprietor with $200,000 net income. She's in the 32% marginal tax bracket.
+Sarah, single, operates a consulting business (an SSTB) as a sole proprietor with $200,000 net income in **2026** and no other income. The 2026 Social Security wage base is $184,500 and her standard deduction is $16,100. Her taxable income is below the $201,750 Section 199A threshold, so the SSTB limit does not apply.
 
 ### Current Situation (Sole Proprietor)
-- Self-employment tax: $200,000 × 15.3% × 92.35% = $28,261
-- Section 199A QBI deduction (23%): $200,000 × 23% = $46,000
-- Tax savings from 199A: $46,000 × 32% = $14,720
-- **Net SE tax after 199A benefit: $28,261**
+- Net earnings: $200,000 × 92.35% = $184,700
+- Self-employment tax: $184,500 × 12.4% + $184,700 × 2.9% = $28,234
+- Deduction for half of SE tax: $14,117
+- Taxable income before QBI deduction: $200,000 - $14,117 - $16,100 = $169,783
+- Section 199A deduction: lesser of 20% of QBI ($37,177) or 20% of taxable income ($33,957) = **$33,957**
+- Income tax on $135,826: $25,196
 
 ### After S Corporation Election
-- Reasonable salary: $100,000
-- FICA taxes on salary: $100,000 × 7.65% = $7,650 (employee portion)
-- Employer FICA: $7,650
-- Remaining $100,000 distributed as non-SE income
-- Section 199A QBI deduction on pass-through: $100,000 × 23% = $23,000
-- Tax savings from 199A: $23,000 × 32% = $7,360
+- Reasonable salary: $100,000 (must be supportable for her role)
+- Employee and employer FICA: $7,650 + $7,650 = $15,300
+- QBI: $200,000 - $100,000 - $7,650 = $92,350
+- Taxable income before QBI deduction: $176,250
+- Section 199A deduction: 20% × $92,350 = **$18,470**
+- Income tax on $157,780: $30,465
 
 ### Annual Savings Analysis
 | Item | Sole Prop | S Corp |
 |------|-----------|--------|
-| SE Tax / FICA | $28,261 | $15,300 |
-| 199A QBI Deduction | $46,000 | $23,000 |
-| 199A Tax Savings | $14,720 | $7,360 |
+| SE Tax / FICA | $28,234 | $15,300 |
+| Section 199A deduction | $33,957 | $18,470 |
+| Federal income tax | $25,196 | $30,465 |
+| **Total federal tax** | **$53,431** | **$45,765** |
 
-**SE/FICA Savings:** $28,261 - $15,300 = **$12,961**
-**Lost 199A Benefit:** $14,720 - $7,360 = **$7,360**
-**Net Annual Savings:** $12,961 - $7,360 = **$5,601**
+**Gross Annual Savings:** about **$7,665**, before payroll service, Form 1120-S preparation, and any state franchise or entity tax, which often run $2,000-$4,000 or more.
 
-**Note:** The S Corp election reduces QBI (salary is excluded), but SE tax savings still exceed the lost 199A benefit. At higher income levels, S Corp benefits increase further.
+**Note:** About 40% of the FICA savings ($12,934) is offset by higher income tax ($5,269), because the salary reduces QBI and the half-SE-tax deduction shrinks. A salary set too low to be defended can erase the benefit. Fewer Social Security wages can also mean a lower benefit later.
 
 ## Key Tax Code References
 
@@ -172,6 +174,7 @@ Sarah operates a consulting business as a sole proprietor with $200,000 net inco
 - [199A Maximization](199a-maximization.md)
 - [Retirement Plan Optimization](retirement-plan-optimization.md)
 - [Exit Planning](exit-planning.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ## Effective Dates & Key Law Changes (Post-OBBBA)
 
@@ -180,16 +183,16 @@ Sarah operates a consulting business as a sole proprietor with $200,000 net inco
 | S Corporation Election | Subchapter S Revision Act 1982 | Permanent |
 | LLC/Partnership Taxation | Check-the-box regulations 1997 | Permanent |
 | C Corporation 21% Rate | January 1, 2018 (TCJA) | Permanent |
-| QSBS 100% Exclusion | After September 27, 2010 | Permanent |
-| Section 199A Pass-through Deduction | January 1, 2018 | **Permanent at 23%** (OBBBA) |
+| QSBS Exclusion | Stock issued after September 27, 2010: 100% after 5 years. Stock issued after July 4, 2025: 50% / 75% / 100% after 3 / 4 / 5 years | Permanent |
+| Section 199A Pass-through Deduction | January 1, 2018 | **Permanent at 20%** (OBBBA) |
 
 **OBBBA Entity Planning Impact:**
 - S corporation election remains beneficial for self-employment tax savings
-- Section 199A is now **permanent at 23%**—reduces relative S Corp benefit but still valuable
+- Section 199A is **permanent at 20%** (a proposed 23% rate was not enacted)
 - C corporation 21% rate is permanent; pass-through still generally preferred for most businesses
-- Entity choice analysis should compare 23% QBI deduction vs. SE tax savings
+- Entity choice analysis should compare the 20% QBI deduction vs. SE tax savings
 
 ---
 
-*Last Updated: November 2025 (Post-OBBBA)*
+*Last Updated: December 2026*
 *S Corp Election Still Beneficial—Balance SE Savings Against 199A Impact*

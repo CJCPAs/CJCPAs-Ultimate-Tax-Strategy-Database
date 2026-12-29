@@ -8,7 +8,7 @@ The Foreign Tax Credit (FTC) allows U.S. taxpayers to reduce their federal incom
 
 - Eliminates or reduces double taxation
 - Dollar-for-dollar reduction in U.S. tax
-- Carryback (1 year) and carryforward (10 years) of excess credits
+- Carryback (1 year) and carryforward (10 years) of excess credits, except in the Section 951A (GILTI/NCTI) category
 - Available for both individual and business taxpayers
 - Can choose credit or deduction annually
 - Covers income, war profits, and excess profits taxes
@@ -51,7 +51,7 @@ The Foreign Tax Credit (FTC) allows U.S. taxpayers to reduce their federal incom
 **When deduction might be better:**
 - Low foreign taxes
 - High domestic losses
-- AMT situation
+- Taxes that do not qualify for the credit but are deductible
 - Simplification preference
 
 ## FTC Limitation
@@ -86,9 +86,10 @@ FTC Limit = U.S. Tax × (Foreign Source Taxable Income / Worldwide Taxable Incom
 |--------|-----------------|
 | General | Most business income, royalties, services |
 | Passive | Dividends, interest, rents, royalties (not active) |
-| GILTI | Global Intangible Low-Taxed Income |
-| Foreign Branch | Income from foreign branches |
+| Section 951A (GILTI; called NCTI from 2026) | CFC inclusions. Credit limited to 80% of tested foreign taxes through 2025, **90%** for tax years beginning after 2025. **No carryback or carryforward** |
+| Foreign Branch | Business income from foreign branches |
 | Section 901(j) | Income from sanctioned countries |
+| Treaty-resourced income | Income re-sourced as foreign under a treaty |
 
 **No cross-crediting between baskets**
 
@@ -101,7 +102,7 @@ FTC Limit = U.S. Tax × (Foreign Source Taxable Income / Worldwide Taxable Incom
 | Income tax | Yes |
 | War profits tax | Yes |
 | Excess profits tax | Yes |
-| In-lieu-of taxes | Yes (if qualifies) |
+| In-lieu-of taxes | Yes (if qualifies under Section 903) |
 | Provincial/local income taxes | Yes |
 
 ### Non-Creditable Taxes
@@ -111,7 +112,7 @@ FTC Limit = U.S. Tax × (Foreign Source Taxable Income / Worldwide Taxable Incom
 | Value Added Tax (VAT) | No (may be business expense) |
 | Sales tax | No |
 | Property tax | No |
-| Social Security (some) | No |
+| Social Security-type taxes covered by a U.S. totalization agreement | No |
 | Wealth tax | No |
 | Inheritance/estate tax | No |
 
@@ -122,6 +123,9 @@ FTC Limit = U.S. Tax × (Foreign Source Taxable Income / Worldwide Taxable Incom
 2. Imposed on taxpayer
 3. A compulsory payment to a foreign government
 4. Based on realized income
+
+- **Only the legally owed amount counts.** If a treaty caps withholding at 15% and 25% was withheld, the extra 10% is refundable by the foreign country and is **not creditable**
+- The 2022 regulations added a source-based "attribution" test that some foreign taxes fail. The IRS has given temporary relief (Notices 2023-55 and 2023-80); check current status for newer or unusual taxes such as digital services taxes
 
 ## Requirements
 
@@ -184,19 +188,19 @@ FTC Limit = U.S. Tax × (Foreign Source Taxable Income / Worldwide Taxable Incom
 |-------------|-------------|
 | Salary | Where services performed |
 | Interest | Residence of payer |
-| Dividends | Incorporation location |
+| Dividends | Where the paying corporation is incorporated |
 | Rent | Location of property |
 | Royalties | Where used |
 | Capital gains | Residence of seller |
 
 **Can sometimes influence sourcing through planning**
 
-### Strategy 4: High-Tax Kickout Election
+### Strategy 4: High-Tax Kickout (Mandatory)
 
 **For passive basket income:**
-- If foreign tax rate > highest U.S. rate
-- Can elect to treat as general basket
-- Useful to avoid trapped credits in passive basket
+- If foreign tax on a group of passive income exceeds the highest U.S. rate on it
+- The income and tax **must** move to the general (or other proper) category
+- This is a rule, not an election. It keeps high-taxed passive income from sheltering low-taxed passive income
 
 ### Strategy 5: Treaty Benefits
 
@@ -220,9 +224,10 @@ FTC Limit = U.S. Tax × (Foreign Source Taxable Income / Worldwide Taxable Incom
 ### AMT Foreign Tax Credit
 
 **Separate calculation:**
-- 90% limitation for AMT FTC
-- May create AMT FTC carryforward
-- Different rules than regular tax
+- Computed on a separate Form 1116 using AMT income and rates
+- The former 90% cap was repealed for tax years after 2004
+- Has its own carryback and carryforward
+- A simplified limitation election is available
 
 ### Foreign Taxes in Retirement Accounts
 
@@ -242,26 +247,27 @@ FTC Limit = U.S. Tax × (Foreign Source Taxable Income / Worldwide Taxable Incom
 ## Case Study
 
 ### Scenario
-Sarah, a U.S. citizen, has the following income:
+Sarah, a U.S. citizen, has the following taxable income:
 - U.S. salary: $200,000
-- UK consulting income: $100,000 (UK tax: $35,000)
-- German dividend: $20,000 (withholding: $5,000)
+- UK consulting income, performed in the UK: $100,000 (UK tax: $35,000)
+- German dividend: $20,000. Germany withheld $5,000, but the treaty rate for portfolio dividends is 15%, so only **$3,000** is creditable. She must claim the other $2,000 back from Germany
+
+*The $85,000 of pre-credit U.S. tax is assumed. Adjustments for qualified dividends taxed at lower rates, self-employment tax, and NIIT are left out; the regular foreign tax credit does not offset SE tax or, in the IRS's view, NIIT.*
 
 ### FTC Calculation
 
-**Step 1: Calculate limitation**
+**Step 1: Overall ratio**
 | Item | Amount |
 |------|--------|
-| Total worldwide income | $320,000 |
-| Foreign source income | $120,000 |
+| Total worldwide taxable income | $320,000 |
+| Foreign source taxable income | $120,000 |
 | Total U.S. tax (before FTC) | $85,000 |
-| FTC Limitation | $85,000 × ($120,000/$320,000) = $31,875 |
 
 **Step 2: Separate baskets**
-| Basket | Foreign Income | Foreign Tax |
+| Basket | Foreign Income | Creditable Foreign Tax |
 |--------|----------------|-------------|
 | General (consulting) | $100,000 | $35,000 |
-| Passive (dividend) | $20,000 | $5,000 |
+| Passive (dividend) | $20,000 | $3,000 |
 
 **Step 3: Calculate credit by basket**
 
@@ -273,25 +279,25 @@ Sarah, a U.S. citizen, has the following income:
 
 *Passive Basket:*
 - Limitation: $85,000 × ($20,000/$320,000) = $5,313
-- Foreign tax: $5,000
-- Credit allowed: $5,000
-- No excess
+- Creditable foreign tax: $3,000
+- Credit allowed: $3,000
+- The unused $2,313 of limitation cannot absorb the general basket excess
 
 **Step 4: Total credit**
 | Item | Amount |
 |------|--------|
 | U.S. tax before credits | $85,000 |
 | General basket FTC | ($26,562) |
-| Passive basket FTC | ($5,000) |
-| **Net U.S. tax** | **$53,438** |
+| Passive basket FTC | ($3,000) |
+| **Net U.S. tax** | **$55,438** |
 
-**Total Tax Paid:**
+**Total Tax Paid (after the German refund):**
 - UK: $35,000
-- Germany: $5,000
-- U.S.: $53,438
+- Germany: $3,000
+- U.S.: $55,438
 - Total: $93,438
 
-**Carryover:** $8,438 general basket excess (10-year carryforward)
+**Carryover:** $8,438 general basket excess (1-year carryback, then 10-year carryforward)
 
 ## Common Errors to Avoid
 
@@ -307,7 +313,8 @@ Sarah, a U.S. citizen, has the following income:
 ## Key Tax Code References
 
 - **IRC Section 901**: Credit for foreign taxes paid
-- **IRC Section 902**: Deemed-paid credit (pre-2018)
+- **IRC Section 902**: Deemed-paid credit (repealed after 2017)
+- **IRC Section 960**: Deemed-paid credit for Subpart F and Section 951A inclusions (corporations and Section 962 electors)
 - **IRC Section 903**: In-lieu-of taxes
 - **IRC Section 904**: Limitation on credit
 - **IRC Section 905**: Applicable rules
@@ -321,7 +328,8 @@ Sarah, a U.S. citizen, has the following income:
 - [International Tax Compliance](international-tax-compliance.md)
 - [Tax Treaty Benefits](tax-treaty-benefits.md)
 - [GILTI Planning](gilti-planning.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*

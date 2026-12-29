@@ -2,13 +2,13 @@
 
 ## Overview
 
-The United States has income tax treaties with over 65 countries designed to prevent double taxation and reduce tax barriers to cross-border trade and investment. These treaties can significantly reduce or eliminate withholding taxes on dividends, interest, and royalties, provide tie-breaker rules for residency conflicts, and offer other benefits. Understanding and properly claiming treaty benefits is essential for international tax planning.
+The United States has income tax treaties with roughly 65 countries designed to prevent double taxation and reduce tax barriers to cross-border trade and investment. These treaties can significantly reduce or eliminate withholding taxes on dividends, interest, and royalties, provide tie-breaker rules for residency conflicts, and offer other benefits. Understanding and properly claiming treaty benefits is essential for international tax planning.
 
 ## Effective Dates & Key Law Changes
 
 | Provision | Current Status | Recent Changes |
 |-----------|----------------|----------------|
-| U.S. Treaty Network | 65+ countries | Ongoing negotiations |
+| U.S. Treaty Network | About 65 countries ([IRS list](https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z)) | **Chile** in force December 19, 2023. **Hungary** terminated; no benefit for withholding from January 1, 2024. **Russia** largely suspended from August 16, 2024. Always check status before relying on a treaty |
 | LOB Requirements | Most treaties | Increasingly strict |
 | Form W-8BEN-E | Required | Updated periodically |
 | Treaty Override | Possible by statute | Case-by-case |
@@ -33,26 +33,32 @@ The United States has income tax treaties with over 65 countries designed to pre
 |---------|----------------------|-------------------|----------|-----------|
 | UK | 15% | 0%* | 0% | 0% |
 | Canada | 15% | 5% | 0% | 0% |
-| Germany | 15% | 5% | 0% | 0% |
+| Germany | 15% | 5%* | 0% | 0% |
 | Japan | 10% | 0%* | 0% | 0% |
 | Netherlands | 15% | 0%* | 0% | 0% |
 | Ireland | 15% | 5% | 0% | 0% |
 | Switzerland | 15% | 5% | 0% | 0% |
-| Mexico | 10% | 5% | 4.9%-15% | 10% |
-| France | 15% | 5% | 0% | 0% |
+| Mexico | 10% | 5%* | 4.9%-15% | 10% |
+| France | 15% | 5%* | 0% | 0% |
 
-*With minimum ownership threshold (often 80%+)
+*A 0% rate can apply to a qualifying corporate parent, usually with 80%+ ownership for 12 months and stricter LOB conditions (Japan: more than 50% for 6 months under the 2019 protocol). Where 5% is shown, it is the ordinary direct-investment rate.
+
+Rates are general rules with exceptions (contingent interest, REIT dividends, film royalties, bank interest). Confirm in the treaty text and [IRS Tax Treaty Tables](https://www.irs.gov/individuals/international-taxpayers/tax-treaty-tables) before withholding.
+
+**No treaty needed:** U.S. law already exempts most *portfolio interest* paid to foreign lenders with a proper W-8. It does not cover a lender owning 10% or more of the borrower's voting power, or banks lending in the ordinary course.
 
 ### Permanent Establishment Protection
 
 **Without Treaty:**
-Any U.S. business activity may create U.S. tax nexus
+A U.S. trade or business can create U.S. tax on effectively connected income
 
 **With Treaty:**
 Must have "permanent establishment" to be taxed on business profits
 - Fixed place of business
 - Dependent agent with authority
-- Specific time thresholds (often 12 months)
+- Specific time thresholds for construction sites (often 12 months; 6 in some treaties)
+
+Treaties generally do not bind the states, which may still tax the business.
 
 ### Residency Tie-Breaker Rules
 
@@ -81,7 +87,9 @@ Treaty provides tie-breaker hierarchy:
 
 **For Individuals:**
 - Form W-8BEN (foreign persons)
-- Form 8833 (treaty-based return position)
+- Form 8833 (treaty-based return position), when required
+- A green card holder who uses a tie-breaker to be treated as a nonresident should get advice first: it can affect immigration status and trigger expatriation tax for long-term residents
+- U.S. citizens generally cannot use treaties to reduce U.S. tax, because of the saving clause
 - Self-certification of residence
 - TIN (ITIN if needed)
 
@@ -127,7 +135,7 @@ Treaty provides tie-breaker hierarchy:
 | Situation | Potential Benefit |
 |-----------|-------------------|
 | Foreign investor receiving U.S. dividends | Reduced withholding |
-| U.S. company paying foreign suppliers | Reduced withholding |
+| U.S. company paying foreign licensors or lenders | Reduced withholding (payments for goods or for services performed abroad are generally not subject to this withholding) |
 | Individual with dual residency | Tie-breaker rules |
 | Foreign company with U.S. activities | PE protection |
 | Cross-border services | Services article benefits |
@@ -155,7 +163,7 @@ Treaty provides tie-breaker hierarchy:
 
 **Planning Considerations:**
 - Structure ownership to qualify for lowest rate
-- Consider interposed holding company
+- Interposed holding companies work only if they satisfy LOB and conduit rules
 - Document beneficial ownership
 
 ### Article 11: Interest
@@ -213,7 +221,9 @@ Treaty provides tie-breaker hierarchy:
 
 ## Planning Strategies
 
-### Strategy 1: Treaty Shopping (Legitimate)
+### Strategy 1: Holding Company in a Treaty Country (High Scrutiny)
+
+*Setting up a company mainly to obtain another country's treaty rate is the "treaty shopping" that LOB articles and conduit rules exist to stop. Treat this as high risk without real local ownership or a real local business.*
 
 **Structure investments through treaty country:**
 
@@ -257,7 +267,8 @@ Treaty provides tie-breaker hierarchy:
 
 **Caution:**
 - Earnings stripping rules (Section 163(j))
-- Conduit regulations
+- Conduit regulations (back-to-back loans can be collapsed and 30% withholding applied)
+- BEAT, for large corporate groups
 - Transfer pricing
 - Anti-abuse provisions
 
@@ -284,9 +295,9 @@ Treaty provides tie-breaker hierarchy:
 
 **Example:**
 - French consultant provides services in U.S.
-- Less than 183 days in year
-- No fixed base
-- Treaty may exempt from U.S. tax
+- No fixed base (or permanent establishment) regularly available in the U.S.
+- Treaty may exempt from U.S. tax; the consultant claims it on Form 8233, and files a return if required
+- For *employees*, a separate article usually requires 183 days or less, a non-U.S. employer, and pay not borne by a U.S. establishment
 
 ### Strategy 6: Competent Authority
 
@@ -301,9 +312,8 @@ Treaty provides tie-breaker hierarchy:
 ### Form 8833 Requirements
 
 **Must File When:**
-- Taking treaty-based position
-- Position reduces tax
-- Disclosure required
+- A return position relies on a treaty to override or change U.S. tax law and reduces tax
+- No exception applies. Many reduced-withholding claims on dividends, interest and royalties properly reported on Form 1042-S are exempt (Treas. Reg. 301.6114-1(c)), though related-party payments can still require it
 
 **Contents:**
 - Treaty and article
@@ -313,12 +323,12 @@ Treaty provides tie-breaker hierarchy:
 
 **Penalty for Non-Filing:**
 - $1,000 per failure (individuals)
-- $10,000 per failure (corporations)
+- $10,000 per failure (C corporations)
 
 ### Withholding Agent Responsibilities
 
 **Payor (U.S. company) must:**
-- Obtain valid Form W-8BEN-E
+- Obtain valid Form W-8BEN or W-8BEN-E
 - Verify treaty country claim
 - Apply correct withholding rate
 - Report on Forms 1042/1042-S
@@ -331,6 +341,7 @@ Treaty provides tie-breaker hierarchy:
 | W-8BEN | Individual treaty claim | Foreign individual |
 | W-8BEN-E | Entity treaty claim | Foreign entity |
 | W-8ECI | ECI certification | Foreign person with ECI |
+| 8233 | Personal services treaty exemption | Foreign individual |
 | W-8IMY | Intermediary certification | Foreign intermediary |
 | Form 8833 | Treaty position disclosure | Taxpayer |
 | Form 1042 | Withholding tax return | Withholding agent |
@@ -364,9 +375,9 @@ EuroTech GmbH (Germany) wants to invest in USCo (Delaware C-Corp):
 | Royalties | $300,000 | 0% | $0 |
 | **Total** | **$1,000,000** | | **$25,000** |
 
-*5% rate for direct dividends (10%+ ownership)
+*5% rate for direct dividends (EuroTech owns 10%+ of USCo's voting stock). At 80%+ held for 12 months, 0% may be available if the stricter LOB test is met.
 
-**Annual Savings: $275,000**
+**Annual Savings: $275,000** in U.S. withholding. The interest and royalties must be at arm's length and are taxable in Germany; USCo's interest deduction is subject to Section 163(j).
 
 ### Implementation Steps
 
@@ -383,7 +394,7 @@ EuroTech GmbH (Germany) wants to invest in USCo (Delaware C-Corp):
 
 3. **Submit to USCo**
    - Before first payment
-   - Valid for 3 years (unless circumstances change)
+   - Generally valid through the end of the third calendar year after signing (unless circumstances change)
    - Renewed as needed
 
 4. **USCo Withholding**
@@ -393,8 +404,8 @@ EuroTech GmbH (Germany) wants to invest in USCo (Delaware C-Corp):
 
 5. **EuroTech Compliance**
    - Report income in Germany
-   - Claim foreign tax credit for 5% dividend withholding
-   - No U.S. return required (only FDAP income)
+   - Dividend withholding relief in Germany depends on German law (dividends may be largely exempt there, leaving little to credit)
+   - Generally no U.S. return if its only U.S. income is FDAP fully covered by withholding, but USCo likely must file Form 5472 for related-party payments (25%+ foreign owned; $25,000 penalty)
 
 ## Anti-Treaty Shopping Rules
 
@@ -453,8 +464,10 @@ EuroTech GmbH (Germany) wants to invest in USCo (Delaware C-Corp):
 - [Subpart F Income](subpart-f-income.md)
 - [International Tax Compliance](international-tax-compliance.md)
 - [Foreign Earned Income Exclusion](foreign-earned-income-exclusion.md)
+- [Transfer Pricing](transfer-pricing.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*
 *Treaty Benefits Require Proper Documentation—Form W-8BEN-E Essential*

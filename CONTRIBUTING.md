@@ -204,7 +204,7 @@ All strategy documents must follow this standardized format. Copy the template b
 
 - **Be precise** - Use specific numbers, thresholds, and dates
 - **Be practical** - Focus on implementation, not just theory
-- **Be current** - Reference the most recent law (OBBBA 2025 where applicable)
+- **Be current** - Reference the most recent law (OBBBA, P.L. 119-21, where applicable) and state the tax year for every figure
 - **Be professional** - Write for an audience of tax professionals
 
 ### Formatting Rules
@@ -218,8 +218,8 @@ All strategy documents must follow this standardized format. Copy the template b
 ### Numbers and Amounts
 
 - Use **$X,XXX** format with commas for dollar amounts
-- Express percentages as **X%** (e.g., 23%, not .23 or 23 percent)
-- Include tax year when thresholds are year-specific
+- Express percentages as **X%** (e.g., 20%, not .20 or 20 percent)
+- Include tax year when thresholds are year-specific, with a link to the primary source (IRS, SSA, statute) where one exists
 - Round to reasonable precision (don't show $123,456.78 when $123,500 suffices for illustration)
 
 ### Tax Law References

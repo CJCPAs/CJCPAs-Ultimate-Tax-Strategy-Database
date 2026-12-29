@@ -23,7 +23,7 @@ Stock options are a common form of equity compensation that give employees the r
 | Employer deduction | None | Yes, at exercise |
 | Holding requirements | Yes (1 year + 2 years) | None |
 | AMT impact | Yes | No |
-| Annual limit | $100,000 vesting limit | None |
+| Annual limit | $100,000 first exercisable per year | None |
 | Eligibility | Employees only | Employees, contractors, directors |
 | Transferability | Generally not transferable | May be transferable |
 
@@ -34,7 +34,7 @@ Stock options are a common form of equity compensation that give employees the r
 **At Grant:**
 - No taxable event
 - No income reported
-- FMV must equal exercise price
+- Exercise price must be at least FMV (110% of FMV and a 5-year term for owners of more than 10%)
 
 **At Exercise:**
 - No regular income tax
@@ -49,14 +49,15 @@ Stock options are a common form of equity compensation that give employees the r
 
 **At Sale (Disqualifying Disposition):**
 - Fails holding period requirements
-- Spread at exercise = ordinary income
+- Ordinary income = the **lesser** of the spread at exercise or the actual gain on sale (if sold at a price below the exercise-date value to an unrelated party)
 - Additional gain = capital gain
+- Not subject to FICA or mandatory income tax withholding, so plan for estimated tax
 - Employer gets deduction
 
 ### ISO Limits
 
 **$100,000 Rule:**
-- Maximum $100,000 worth of ISOs can vest in any calendar year
+- Maximum $100,000 worth of ISOs can first become exercisable in any calendar year (early-exercise rights count when they are first available)
 - Based on FMV at grant date
 - Excess treated as NQSOs
 - Calculated per company
@@ -77,7 +78,11 @@ Stock options are a common form of equity compensation that give employees the r
 | Spread | $40 |
 | AMT preference | $40,000 |
 | AMT rate | 26-28% |
-| Potential AMT | $10,400-$11,200 |
+| Potential AMT | $0 up to $10,400-$11,200 or more |
+
+You owe AMT only to the extent tentative minimum tax exceeds regular tax, so a small exercise may cost nothing.
+
+**2026 change (OBBBA):** the AMT exemption is $90,100 single / $140,200 MFJ and now phases out from $500,000 / $1,000,000 of AMT income at **50 cents per dollar** (25 cents before 2026). It is gone at $680,200 / $1,280,400. In that range the effective AMT rate on ISO spread reaches about 39% to 42%. For 2027 the exemption is $93,000 / $144,700, with phase-out from $515,950 / $1,031,900 ([Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf), [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf)).
 
 ### ISO Strategies
 
@@ -85,14 +90,14 @@ Stock options are a common form of equity compensation that give employees the r
 - Exercise options
 - Hold for required period
 - Pay AMT in exercise year
-- Recover AMT as credit in sale year
+- Recover AMT as credit, often in the sale year, if regular tax then exceeds AMT
 - Best when confident in stock appreciation
 
 **2. Same-Day Sale (Disqualifying Disposition)**
 - Exercise and sell immediately
 - Ordinary income on spread
 - No holding period risk
-- No AMT (income is regular income)
+- No AMT adjustment if sold in the same calendar year as exercise
 - Best when stock may decline or need liquidity
 
 **3. Exercise and Sell Enough to Cover AMT**
@@ -118,14 +123,14 @@ Stock options are a common form of equity compensation that give employees the r
 
 **At Exercise:**
 - Ordinary income = FMV - Exercise Price
-- Subject to income tax withholding
-- Subject to FICA taxes (up to wage base)
+- Subject to income tax withholding (22% flat rate on the first $1 million of supplemental wages, 37% above; often less than the tax due)
+- Subject to FICA for employees: Social Security up to the wage base ($184,500 for 2026; $192,300 for 2027), Medicare 1.45% with no cap, plus 0.9% above $200,000/$250,000
 - Employer gets deduction
 - Reported on W-2 or 1099
 
 **At Sale:**
 - Capital gain/loss on difference from exercise FMV
-- Short-term if held < 1 year
+- Short-term if held 1 year or less
 - Long-term if held > 1 year
 - Basis = FMV at exercise
 
@@ -145,9 +150,9 @@ Stock options are a common form of equity compensation that give employees the r
 
 **3. Charitable Giving with NQSOs**
 - Cannot donate options directly
-- Exercise, hold, then donate stock
+- Exercise, hold more than 1 year, then donate stock
 - Avoid capital gains on donated shares
-- Deduct FMV at donation
+- Deduct FMV at donation (30% of AGI limit; from 2026 only gifts above 0.5% of AGI count)
 
 **4. Net Exercise (If Permitted)**
 - Company withholds shares to cover costs
@@ -165,7 +170,7 @@ Stock options are a common form of equity compensation that give employees the r
 | High growth expected | More gain taxed as LTCG |
 | Low current income | Lower marginal rate |
 | Leaving company | May have limited exercise window |
-| 83(b) election available | Lock in low value (restricted stock only) |
+| 83(b) election available | Lock in low value when unvested shares are bought through early exercise (30-day deadline) |
 
 ### Factors Favoring Delayed Exercise
 
@@ -185,11 +190,11 @@ Stock options are a common form of equity compensation that give employees the r
 - 10-year maximum term
 - Employee of granting company (or subsidiary)
 - No transfer except at death
-- Exercise within 3 months of termination (12 months for disability)
+- Exercise within 3 months of termination (12 months for disability); later exercise is taxed as an NQSO even if the plan allows it
 
 ### NQSO Requirements
 - Must comply with Section 409A
-- Exercise price ≥ FMV at grant (safe harbor)
+- Exercise price ≥ FMV at grant (required for the 409A exemption; private companies usually rely on an independent 409A valuation)
 - Proper valuation documentation
 - Avoid deferred compensation treatment
 
@@ -277,7 +282,7 @@ Stock options are a common form of equity compensation that give employees the r
 - **Company stock concentration**: Diversification concerns
 - **Liquidity**: May not be able to sell (private company)
 - **Black-out periods**: Trading restrictions
-- **10b5-1 plans**: Needed for insiders
+- **10b5-1 plans**: Often used by insiders to trade under a preset plan, with cooling-off periods
 
 ## Case Study
 
@@ -294,7 +299,7 @@ Jennifer, a tech executive, has the following option grants:
 - Granted 2 years ago
 - All vested
 
-Current income: $400,000 (32% federal bracket, approaching 35%)
+Current income: $400,000 of wages, single, standard deduction. Her 2026 taxable income is $383,900, already in the 35% bracket. *All figures below are federal, computed with 2026 brackets held constant, and exclude state tax.*
 
 ### Analysis
 
@@ -302,44 +307,50 @@ Current income: $400,000 (32% federal bracket, approaching 35%)
 
 | Scenario | Spread | AMT Preference | Estimated AMT |
 |----------|-------:|---------------:|--------------:|
-| Exercise 2,500 ISOs | $150,000 | $150,000 | ~$18,000 |
-| Exercise 5,000 ISOs | $300,000 | $300,000 | ~$60,000 |
-| Exercise all 10,000 | $600,000 | $600,000 | ~$140,000 |
+| Exercise about 1,260 ISOs | $75,600 | $75,600 | $0 (her crossover point) |
+| Exercise 2,500 ISOs | $150,000 | $150,000 | ~$27,700 |
+| Exercise 5,000 ISOs | $300,000 | $300,000 | ~$88,000 |
+| Exercise all 10,000 | $600,000 | $600,000 | ~$172,000 |
+
+*Each row assumes no NQSO exercise that year and shares held past year-end.*
 
 **NQSO Exercise Analysis:**
 
-| Scenario | Spread | Ordinary Income | Tax (est. 40%) |
-|----------|-------:|----------------:|---------------:|
-| Exercise 5,000 NQSOs | $275,000 | $275,000 | $110,000 |
-| Exercise 10,000 NQSOs | $550,000 | $550,000 | $220,000 |
-| Exercise all 20,000 | $1,100,000 | $1,100,000 | $440,000 |
+| Scenario | Spread = Ordinary Income | Income Tax | Medicare (2.35%) | Total |
+|----------|-------:|----------------:|---------------:|---------------:|
+| Exercise 5,000 NQSOs | $275,000 | ~$96,600 | ~$6,500 | ~$103,100 |
+| Exercise 10,000 NQSOs | $550,000 | ~$198,400 | ~$12,900 | ~$211,300 |
+| Exercise all 20,000 | $1,100,000 | ~$401,900 | ~$25,900 | ~$427,700 |
 
-### Recommended Strategy
+### Illustrative Strategy
 
 **Year 1:**
 - Exercise 5,000 ISOs (manageable AMT, start holding period)
-- Exercise 5,000 NQSOs (stay in 35% bracket)
+- Exercise 5,000 NQSOs (taxable income ~$658,900, just into the 37% bracket)
 - Total income increase: ~$275,000 (NQSO spread)
-- AMT on ISOs: ~$30,000
+- AMT on ISOs: ~$68,400 (less than the $88,000 above, because the NQSO income raises regular tax)
 
 **Year 2:**
-- Exercise remaining 5,000 ISOs
+- Exercise remaining 5,000 ISOs (AMT ~$43,600)
 - Exercise 10,000 NQSOs
-- Consider selling Year 1 ISOs (qualifying disposition)
 
 **Year 3:**
 - Exercise remaining 5,000 NQSOs
-- Sell Year 1 ISOs (LTCG treatment)
-- Recover AMT credits
+- Sell all 10,000 ISO shares, once each lot is more than 1 year past exercise and 2 years past grant (LTCG treatment)
+- Recover AMT credits (~$112,000)
 
-### Projected Outcome (if stock stays at $80)
+### Projected Outcome (only if the stock stays at $80)
 
-| Item | Tax-Naive Approach | Optimized Approach |
+| Added federal income tax over three years | Everything exercised in Year 1, ISOs sold same day | Staged plan |
 |------|-------------------:|-------------------:|
-| Total federal tax | ~$800,000 | ~$680,000 |
-| Capital gains treatment | Minimal | Significant (ISOs) |
-| AMT recovery | None | Full |
-| **Tax savings** | — | **~$120,000** |
+| Income tax and AMT, net of credits | ~$623,900 | ~$511,600 |
+| NIIT on ISO gain (3.8% × $600,000) | $0 | $22,800 |
+| **Total** | **~$623,900** | **~$534,400** |
+| **Difference** | — | **~$89,500** |
+
+Medicare tax on the NQSO spread is the same in both cases and is left out.
+
+**Read this with care.** Nearly all of the difference comes from holding the ISO shares, not from spreading out the NQSOs. To get it Jennifer must pay $200,000 to exercise the ISOs, pay about $112,000 of AMT before selling anything, and carry the stock for more than a year. If the shares fell about 15% ($12 per share on 10,000 shares) while she waited, the after-tax loss would exceed the tax saved. Full recovery of the AMT credit is also not assured; it depends on later-year income and the sale price.
 
 ## Key Tax Code References
 
@@ -359,7 +370,8 @@ Current income: $400,000 (32% federal bracket, approaching 35%)
 - [ESPPs](espps.md)
 - [NUA Strategy](nua.md)
 - [Charitable Strategies](charitable-strategies.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*

@@ -22,17 +22,18 @@ The home office deduction allows self-employed individuals and certain business 
 | Self-employed | Yes | Most common |
 | Independent contractors | Yes | Schedule C filers |
 | Statutory employees | Yes | Certain commissioned employees |
-| Partners | Yes | Through partnership |
+| Partners | Yes, if the partnership agreement requires the partner to bear the cost | As unreimbursed partnership expense on Schedule E, or through partnership reimbursement |
 | S Corp shareholders | Via reimbursement | Through accountable plan |
-| W-2 employees | **No** (2018-2025) | TCJA suspended |
+| W-2 employees | **No** | Suspended by TCJA from 2018; made permanent by OBBBA |
 
 ### Important: W-2 Employee Limitation
 
-**TCJA Impact (2018-2025):**
+**TCJA (2018) and OBBBA (permanent):**
 - Unreimbursed employee expenses eliminated
 - W-2 employees CANNOT deduct home office
 - Workaround: Employer reimburses through accountable plan
-- Returns in 2026 unless extended
+- The deduction does **not** return in 2026. OBBBA permanently eliminated miscellaneous itemized deductions, including unreimbursed employee expenses
+- A few states still allow an employee deduction on the state return; check state rules
 
 ## Requirements
 
@@ -47,7 +48,8 @@ The home office deduction allows self-employed individuals and certain business 
 **Exceptions to Exclusive Use:**
 - Day care facilities
 - Inventory storage (if home is sole business location)
-- Space used by patients/clients/customers
+
+Space where you meet patients, clients or customers is **not** an exception. It can qualify without being your principal place of business (see below), but it must still be used exclusively for business.
 
 **2. Principal Place of Business**
 
@@ -120,8 +122,10 @@ Business Percentage = Number of Office Rooms / Total Rooms
 | Utilities | $4,000 | 15% | $600 |
 | Insurance | $2,000 | 15% | $300 |
 | Repairs (general) | $3,000 | 15% | $450 |
-| Depreciation | $3,500 | 15% | $525 |
+| Depreciation (whole-home annual amount) | $3,500 | 15% | $525 |
 | **Total** | | | **$5,325** |
+
+*Mortgage interest and property tax are shown at the full business share; anything not claimed here may still be itemized on Schedule A within the normal limits.*
 
 ### Method 2: Simplified Method
 
@@ -157,24 +161,25 @@ Business Percentage = Number of Office Rooms / Total Rooms
 
 **Only for homeowners (not renters):**
 - Depreciate business portion of home
-- 39 years for commercial (home office often treated as residential)
-- Use residential rate: 27.5 years for dwelling
+- Use **39 years**, straight-line: a home office is nonresidential real property ([Publication 587](https://www.irs.gov/publications/p587))
+- The 27.5-year residential life is for rental dwellings, not a home office
+- Exclude land from basis, and use the lower of adjusted basis or fair market value when business use began
 
 **Calculation:**
 ```
-Annual Depreciation = (Home Basis × Business %) / 27.5
+Annual Depreciation = (Home Basis excluding land × Business %) / 39
 ```
 
 **Example:**
-- Home basis (improvements only): $300,000
+- Home basis (building only, not land): $300,000
 - Business percentage: 15%
-- Annual depreciation: ($300,000 × 15%) / 27.5 = $1,636
+- Annual depreciation: ($300,000 × 15%) / 39 = $1,154 (full year; the first year is prorated by month)
 
 ### Depreciation Recapture
 
 **Important consideration:**
 - When selling home, must recapture depreciation
-- Taxed at 25% rate (unrecaptured Section 1250 gain)
+- Taxed at up to 25% (unrecaptured Section 1250 gain)
 - Applies whether or not depreciation was claimed
 - One reason simplified method is attractive
 
@@ -276,7 +281,7 @@ Deduction = Expenses × Space % × Time %
 ### Step 4: Complete Form 8829
 
 **Form 8829, Expenses for Business Use of Your Home:**
-- Required for regular method
+- Required for the regular method on Schedule C (farmers and partners use the worksheet in Publication 587)
 - Reports direct and indirect expenses
 - Calculates depreciation
 - Applies income limitation
@@ -310,9 +315,9 @@ Deduction = Expenses × Space % × Time %
 ### Home Sale Implications
 
 **When selling home:**
-- Depreciation must be recaptured (25% rate)
+- Depreciation after May 6, 1997 must be recaptured (up to 25% rate)
 - May affect Section 121 exclusion
-- Business use portion may not qualify for exclusion
+- An office **inside** the home does not reduce the exclusion beyond the depreciation; a **separate structure** used for business (detached studio, barn) generally must have its share of gain taxed (Treas. Reg. 1.121-1(e))
 - Plan carefully before selling
 
 **Example:**
@@ -359,11 +364,15 @@ Maria is a freelance graphic designer:
 
 ### Comparison
 
-| Method | Deduction | Tax Savings (32%) |
-|--------|-----------|-------------------|
-| Regular | $5,330 | $1,706 |
-| Simplified | $1,500 | $480 |
-| **Difference** | **$3,830** | **$1,226** |
+Maria nets $90,000 before the home office, which puts a single filer in the 22% bracket for 2026. The deduction also lowers self-employment tax (15.3% × 92.35%).
+
+| Method | Deduction | Income Tax Savings (22%) | SE Tax Savings | Total |
+|--------|-----------|-------------------|-------------------|-------------------|
+| Regular | $5,330 | $1,173 | $753 | $1,926 |
+| Simplified | $1,500 | $330 | $212 | $542 |
+| **Difference** | **$3,830** | **$843** | **$541** | **$1,384** |
+
+*Before the related effects on the QBI deduction and the deduction for half of SE tax, which reduce the savings somewhat.*
 
 **Recommendation:** Use regular method (significantly higher)
 
@@ -382,7 +391,8 @@ Maria is a freelance graphic designer:
 - [Vehicle Deductions](vehicle-deductions.md)
 - [Entity Structuring](entity-structuring.md)
 - [Section 199A Maximization](199a-maximization.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*

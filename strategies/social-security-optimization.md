@@ -6,10 +6,10 @@ Social Security optimization involves strategic decisions about when and how to 
 
 ## Key Benefits
 
-- Lifetime income guarantee (inflation-adjusted)
-- Delayed credits increase benefits 8% per year (ages 62-70)
+- Lifetime, inflation-adjusted income (the 2026 Trustees Report projects the retirement trust fund reserves run out in late 2032, after which incoming revenue would cover only part of scheduled benefits unless Congress acts; see the [SSA summary](https://www.ssa.gov/OACT/TRSUM/index.html))
+- Delayed retirement credits increase benefits 8% per year from full retirement age to 70 (waiting from 62 to FRA instead avoids early-claiming reductions)
 - Spousal and survivor benefits available
-- Tax-advantaged income (up to 85% taxable)
+- Partly tax-free income (at most 85% is taxable)
 - Coordination with other income can reduce taxes
 - Proper timing can add $100,000+ to lifetime benefits
 
@@ -21,23 +21,24 @@ Social Security optimization involves strategic decisions about when and how to 
 - Based on highest 35 years of earnings
 - Indexed for inflation
 - Subject to bend points formula
-- 2024 maximum PIA at FRA: ~$3,822/month
+- Maximum benefit for someone claiming at FRA: $4,152/month in 2026 (about $4,188 in 2027, not confirmed; check with SSA)
+- 2027 cost-of-living adjustment: 3.6%; taxable wage base $184,500 (2026) and $192,300 (2027) ([SSA](https://www.ssa.gov/oact/cola/cbb.html))
 
 ### Claiming Ages and Impact
 
 | Claiming Age | Benefit % of PIA | Monthly Benefit* |
 |--------------|------------------|------------------|
-| 62 | 70% | $2,675 |
-| 63 | 75% | $2,867 |
-| 64 | 80% | $3,058 |
-| 65 | 86.7% | $3,314 |
-| 66 | 93.3% | $3,566 |
-| 67 (FRA**) | 100% | $3,822 |
-| 68 | 108% | $4,128 |
-| 69 | 116% | $4,434 |
-| 70 | 124% | $4,739 |
+| 62 | 70% | $2,800 |
+| 63 | 75% | $3,000 |
+| 64 | 80% | $3,200 |
+| 65 | 86.7% | $3,467 |
+| 66 | 93.3% | $3,733 |
+| 67 (FRA**) | 100% | $4,000 |
+| 68 | 108% | $4,320 |
+| 69 | 116% | $4,640 |
+| 70 | 124% | $4,960 |
 
-*Based on PIA of $3,822
+*Illustration using a PIA of $4,000, before cost-of-living adjustments
 **Full Retirement Age for those born 1960 or later
 
 ### Delayed Retirement Credits
@@ -52,7 +53,7 @@ Social Security optimization involves strategic decisions about when and how to 
 - 6.67% per year for first 3 years before FRA
 - 5% per year for additional years
 - Permanent reduction
-- Reduction applies to survivor benefits too
+- If you claim early, your survivor's benefit is generally limited to the larger of what you were receiving or 82.5% of your PIA
 
 ## Spousal and Survivor Benefits
 
@@ -61,9 +62,10 @@ Social Security optimization involves strategic decisions about when and how to 
 | Rule | Description |
 |------|-------------|
 | Maximum | 50% of spouse's PIA at FRA |
-| Own benefit required | Must have own benefit (even if $0) |
-| Reduction for early claiming | Same as own benefit |
-| Can't exceed | Greater of own benefit or spousal |
+| Own work record | Not required. If you have one, your own benefit is paid first, then a top-up if half of your spouse's PIA exceeds your own PIA |
+| Worker must have filed | A current spouse gets nothing on your record until you file |
+| Reduction for early claiming | Larger than for your own benefit: 32.5% of the worker's PIA at 62 with an FRA of 67 |
+| Delayed credits | None. Waiting past your FRA does not raise a spousal benefit |
 
 ### Survivor Benefits
 
@@ -73,13 +75,14 @@ Social Security optimization involves strategic decisions about when and how to 
 | Earliest age | 60 (50 if disabled) |
 | Reduction | Reduced if claimed before survivor's FRA |
 | Remarriage | Allowed after age 60 without losing benefit |
+| Government pensions | The WEP and GPO reductions were repealed in January 2025 (Social Security Fairness Act) |
 
 ### Divorced Spouse Benefits
 
 **Requirements:**
 - Marriage lasted 10+ years
-- Currently unmarried (or remarried after 60)
-- Ex-spouse eligible for benefits
+- Currently unmarried (the remarriage-after-60 exception applies to *survivor* benefits, not to divorced-spouse benefits on a living ex)
+- Ex-spouse eligible for benefits (if divorced 2+ years, the ex need not have filed)
 - Does not reduce ex-spouse's benefit
 
 ## Client Fit Criteria
@@ -92,7 +95,7 @@ Social Security optimization involves strategic decisions about when and how to 
 | Higher earner in couple | Maximize survivor benefit |
 | Other income available | Can wait without need |
 | Lower-earning spouse can claim | Use spousal while delaying |
-| Want maximum guaranteed income | 8%/year guaranteed return |
+| Want maximum lifetime income | 8% larger benefit per year of waiting after FRA (not an investment return: you give up payments in the meantime) |
 
 ### Factors Favoring Early Claiming
 
@@ -124,6 +127,8 @@ Compare total benefits at different claiming ages
 - 67 vs. 70: Age 82
 - 62 vs. 70: Age 80
 
+*Simple totals in today's dollars, ignoring taxes and any return on money received earlier.*
+
 **Recommendation:** If healthy and expect to live past 80-82, delay.
 
 ### Strategy 2: Married Couple - Split Strategy
@@ -142,8 +147,10 @@ Compare total benefits at different claiming ages
 | Year | Husband | Wife | Total |
 |------|---------|------|-------|
 | Age 62-69 | $0 | $1,050 | $1,050/mo |
-| Age 70+ | $3,720 | $1,500 | $5,220/mo |
+| Age 70+ | $3,720 | $1,050 | $4,770/mo |
 | After husband dies | $0 | $3,720 (survivor) | $3,720/mo |
+
+*Same-age spouses. The wife's early reduction is permanent, and she gets no spousal top-up because half of his PIA ($1,500) does not exceed her own PIA.*
 
 ### Strategy 3: Spousal Benefit Maximization
 
@@ -152,14 +159,15 @@ Compare total benefits at different claiming ages
 Lower-earning spouse:
 - Claims own benefit at 62 (reduced)
 - Gets spousal top-up when higher earner claims
-- Total = larger of own or 50% of spouse's PIA
+- Total = her reduced own benefit + (50% of spouse's PIA minus her own PIA), with the top-up reduced if it starts before her FRA
 
 **Example:**
 - Wife's own PIA: $800
 - Husband's PIA: $3,000
 - Wife claims at 62: $560
-- When husband claims at 67: Wife's benefit = $1,500 (spousal)
-- Wife's benefit increased from $560 to $1,500
+- When husband claims (wife is also at her FRA of 67): top-up = $1,500 - $800 = $700
+- Wife's total = $560 + $700 = $1,260, not $1,500, because her own early reduction is permanent
+- Had she waited until 67 for both: $1,500
 
 ### Strategy 4: Restricted Application (Limited)
 
@@ -168,7 +176,7 @@ Lower-earning spouse:
 - Let own benefit grow to 70
 - Then switch to own higher benefit
 
-**No longer available for those born 1/2/1954 or later**
+**Not available for those born 1/2/1954 or later.** Everyone eligible had reached 70 by January 2024, so this is now history. Today, filing for one benefit is generally treated as filing for both ("deemed filing"); survivor benefits are the exception.
 
 ### Strategy 5: File and Suspend (Limited)
 
@@ -197,14 +205,14 @@ Lower-earning spouse:
 - Deceased's actual benefit: $3,500
 
 Option A: Claim survivor at 60, switch to own at 70
-- Ages 60-70: $2,485/mo (reduced survivor)
+- Ages 60-70: $2,502.50/mo (survivor reduced to 71.5%)
 - Ages 70+: $2,480/mo (own with delayed credits)
-- **Better to stick with survivor**
+- **No gain from switching; the reduced survivor benefit is about the same**
 
 Option B: Claim own at 62, switch to survivor at FRA
 - Ages 62-67: $1,400/mo (reduced own)
 - Ages 67+: $3,500/mo (full survivor)
-- **Better approach if own benefit is low**
+- **Better approach here, though she gives up income from 60 to 62.** If she still works before FRA, the earnings test applies to either benefit
 
 ## Tax Considerations
 
@@ -216,7 +224,7 @@ Option B: Claim own at 62, switch to survivor at FRA
 | Low range | $25,000-$34,000 | $32,000-$44,000 | Up to 50% |
 | Above threshold | >$34,000 | >$44,000 | Up to 85% |
 
-*Combined income = AGI + non-taxable interest + 50% of SS benefits
+*Combined income = AGI (without SS) + non-taxable interest + 50% of SS benefits. These thresholds are not indexed for inflation.
 
 ### Tax Optimization Strategies
 
@@ -226,35 +234,43 @@ Option B: Claim own at 62, switch to survivor at FRA
 - Reduce SS taxation
 
 **2. Asset Location:**
-- Draw from taxable accounts first
-- Preserve tax-advantaged accounts
+- Coordinate withdrawals from taxable, traditional and Roth accounts
+- Qualified Roth withdrawals are not in combined income
 - Manage income to reduce SS taxation
 
 **3. Municipal Bonds:**
-- Tax-exempt interest not included in combined income
-- Can reduce SS taxation
-- Consider in income planning
+- Tax-exempt interest **is** added back in combined income and in IRMAA MAGI
+- It does not reduce taxation of Social Security compared with the same amount of taxable interest
+- Consider it for its after-tax yield only
 
 **4. Qualified Charitable Distributions:**
 - QCDs from IRA don't count as income
 - Can reduce combined income
 - Must be 70½ or older
+- Limit per person: $111,000 (2026), $114,000 (2027)
+
+**5. Senior Deduction (2025-2028):**
+- $6,000 per person age 65+, reduced by 6% of MAGI above $75,000 single / $150,000 MFJ
+- It lowers taxable income. It does not change the combined-income formula or make Social Security tax-free
 
 ## Medicare IRMAA Interaction
 
-### IRMAA Thresholds (2024)
+### IRMAA Thresholds (2026 premiums, based on 2024 MAGI)
 
 | MAGI (MFJ) | Part B Premium | Part D Surcharge |
 |------------|----------------|------------------|
-| ≤$206,000 | $174.70 | $0 |
-| $206,001-$258,000 | $244.60 | $12.90 |
-| $258,001-$322,000 | $349.40 | $33.30 |
-| $322,001-$386,000 | $454.20 | $53.80 |
-| $386,001-$750,000 | $559.00 | $74.20 |
-| >$750,000 | $594.00 | $81.00 |
+| ≤$218,000 | $202.90 | $0 |
+| $218,001-$274,000 | $284.10 | $14.50 |
+| $274,001-$342,000 | $405.80 | $37.50 |
+| $342,001-$410,000 | $527.50 | $60.40 |
+| $410,001-$749,999 | $649.20 | $83.30 |
+| ≥$750,000 | $689.90 | $91.00 |
+
+Monthly, per person. Confirm in the [CMS 2026 fact sheet](https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles). For 2027 the standard Part B premium is $209.40 and surcharges start above $224,000 MFJ / $112,000 single of 2025 MAGI. One dollar over a line triggers the full surcharge.
 
 ### Coordination Strategy
 - Delaying SS reduces MAGI in early retirement
+- Only the taxable part of Social Security counts in IRMAA MAGI
 - But IRMAA uses 2-year look-back
 - Plan income to stay below thresholds
 - Consider life-changing event exceptions
@@ -267,20 +283,21 @@ If claiming before FRA and still working:
 
 | Year | Earnings Threshold | Reduction |
 |------|-------------------|-----------|
-| Before year of FRA | $22,320 (2024) | $1 for every $2 over |
-| Year of FRA (before FRA month) | $59,520 (2024) | $1 for every $3 over |
+| Before year of FRA | $24,480 (2026) / $25,560 (2027) | $1 for every $2 over |
+| Year of FRA (before FRA month) | $65,160 (2026) / $67,920 (2027) | $1 for every $3 over |
 | At or after FRA | No limit | No reduction |
 
 ### Key Points
-- Withheld benefits are not lost
+- Withheld benefits are credited back through a higher benefit at FRA
+- Only wages and self-employment income count, not pensions, IRA withdrawals or investment income
 - Benefits recalculated at FRA
 - Future benefits increased
 - May make early claiming less attractive for workers
 
 **Example:**
-- Claim at 62, earn $52,320 ($30,000 over limit)
+- 2026: claim at 62, earn $54,480 ($30,000 over the limit)
 - Reduction: $30,000 ÷ 2 = $15,000/year
-- Monthly benefit reduced by $1,250/month
+- SSA generally withholds whole monthly checks until the $15,000 is recovered, rather than trimming $1,250 from each
 - At FRA: Benefit adjusted upward
 
 ## Decision Framework
@@ -330,7 +347,7 @@ If claiming before FRA and still working:
 ## Case Study
 
 ### Scenario
-Tom (66) and Susan (63) are retiring:
+Tom (66, born 1960, FRA 67) and Susan (63, born 1963, FRA 67) are retiring:
 - Tom's PIA: $3,200
 - Susan's PIA: $1,800
 - Both in good health
@@ -340,35 +357,35 @@ Tom (66) and Susan (63) are retiring:
 
 | Age | Tom | Susan | Total Annual |
 |-----|-----|-------|--------------|
-| 66-70 | $3,200 | $1,260 | $53,520 |
-| 70+ | $3,200 | $1,800 | $60,000 |
-| After Tom dies | $0 | $3,200 | $38,400 |
+| From 66 (Tom) / 63 (Susan) | $2,987 | $1,350 | $52,040 |
+| After Tom dies | $0 | $2,987 | $35,840 |
 
-### Option B: Optimized Strategy
+*Tom claims one year early (93.3% of PIA); Susan four years early (75% of PIA). Susan gets no spousal top-up, because half of Tom's PIA ($1,600) is below her own PIA ($1,800). Benefits stay at these levels, apart from cost-of-living increases.*
 
-- Susan claims at 63: $1,260/month
+### Option B: Coordinated Strategy
+
+- Susan claims at 63: $1,350/month
 - Tom delays to 70: $3,968/month
 
-| Age | Tom | Susan | Total Annual |
+| Tom's Age | Tom | Susan | Total Annual |
 |-----|-----|-------|--------------|
-| 63-70 | $0 | $1,260 | $15,120 |
-| 70+ | $3,968 | $1,984* | $71,424 |
+| 66-70 | $0 | $1,350 | $16,200 |
+| 70+ | $3,968 | $1,350 | $63,816 |
 | After Tom dies | $0 | $3,968 | $47,616 |
 
-*Susan gets spousal benefit = 50% of Tom's PIA
-
-### Comparison
+### Comparison (today's dollars)
 
 | Metric | Option A | Option B | Difference |
 |--------|----------|----------|------------|
-| Total benefits (both live to 90) | $1,440,000 | $1,536,000 | +$96,000 |
-| Survivor benefit | $38,400/yr | $47,616/yr | +$9,216/yr |
-| Flexibility | Lower | Higher | |
+| Total benefits through Tom's age 90, both living | $1,248,960 | $1,341,120 | +$92,160 |
+| Survivor benefit | $35,840/yr | $47,616/yr | +$11,776/yr |
+| Income in Tom's ages 66-70 | $52,040/yr | $16,200/yr | -$35,840/yr |
+
+Option B gives up $143,360 over four years and breaks even when Tom is about 82. If Tom dies before then, the larger survivor benefit can still make up the difference over Susan's life. It is weaker if both die early or if they would have to borrow or sell at a loss to cover the gap.
 
 ### Tax Consideration
-- Option B allows Roth conversions during Tom's delay years
-- Lower combined income = less SS taxation later
-- Additional tax savings: ~$50,000+ over lifetime
+- Option B leaves room for Roth conversions during Tom's delay years
+- The larger benefit later is still up to 85% taxable, so the tax effect depends on their other income. Model it; do not assume a saving
 
 ## Key Tax Code References
 
@@ -385,7 +402,8 @@ Tom (66) and Susan (63) are retiring:
 - [Retirement Plan Optimization](retirement-plan-optimization.md)
 - [Charitable Strategies](charitable-strategies.md)
 - [State Tax Residency](state-tax-residency.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*

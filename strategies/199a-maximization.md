@@ -2,52 +2,65 @@
 
 ## Overview
 
-Section 199A provides a deduction of up to **23%** of Qualified Business Income (QBI) from pass-through entities and sole proprietorships. The **One Big Beautiful Bill Act (OBBBA)** of 2025 made this deduction **permanent** and increased it from 20% to 23%, representing one of the most significant tax benefits for business owners.
+Section 199A provides a deduction of up to **20%** of Qualified Business Income (QBI) from pass-through entities and sole proprietorships. The **One Big Beautiful Bill Act (OBBBA, [P.L. 119-21](https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.pdf))** of 2025 made this deduction **permanent at 20%**. A 23% rate appeared in the House version of the bill but [was not enacted](https://www.rsmus.com/insights/services/business-tax/obbba-tax-qbi-deduction).
 
 ## Effective Dates & Key Law Changes (OBBBA Update)
 
-| Provision | TCJA (2018-2025) | OBBBA (2025+) |
+| Provision | TCJA (2018-2025) | OBBBA (2026+) |
 |-----------|------------------|---------------|
-| QBI Deduction Rate | 20% | **23%** (permanent) |
+| QBI Deduction Rate | 20% | **20%** (permanent) |
 | Expiration | December 31, 2025 | **None - Permanent** |
+| Phase-in range above threshold | $50,000 / $100,000 MFJ | **$75,000 / $150,000 MFJ** |
+| Minimum deduction | None | **$400** if active QBI is at least $1,000 (2026) |
 | W-2 Wage/UBIA Limits | Apply above threshold | Apply above threshold |
 | SSTB Rules | Apply above threshold | Apply above threshold |
 
-**OBBBA Made Section 199A Permanent:** The anticipated expiration did not occur. Pass-through business owners can now plan with certainty that this deduction will continue indefinitely.
+**OBBBA Made Section 199A Permanent:** The scheduled 2025 expiration did not occur. "Permanent" means no sunset date is in the statute; Congress can still change it.
 
 ## Key Benefits
 
-- **Up to 23% deduction** on qualified business income (increased from 20%)
-- Effective tax rate reduction from 37% to **28.49%** for top earners
+- **Up to 20% deduction** on qualified business income
+- Effective federal income tax rate on fully eligible QBI falls from 37% to **29.6%** for top earners (37% × 80%)
 - Available to S corporations, partnerships, LLCs, and sole proprietors
-- **Now permanent**—long-term planning certainty
+- **No sunset date** under current law
 - Stacks with other deductions and strategies
 
 ## Deduction Calculation
 
 ### Basic Calculation (Post-OBBBA)
-**QBI Deduction = Lesser of:**
-1. **23%** of QBI, or
-2. Greater of:
-   - 50% of W-2 wages paid, or
-   - 25% of W-2 wages + 2.5% of UBIA (unadjusted basis of qualified property)
 
-### Taxable Income Thresholds (2025-2026)
+**Taxable income at or below the threshold:** the deduction is the lesser of
+1. **20%** of QBI, or
+2. 20% of (taxable income before the deduction - net capital gain)
 
-| Filing Status | Full Deduction Below | Phase-out Range | Fully Limited Above |
-|--------------|---------------------|-----------------|-------------------|
-| Single | $191,950 | $191,950 - $241,950 | $241,950 |
-| MFJ | $383,900 | $383,900 - $483,900 | $483,900 |
+No wage/property limit and no SSTB restriction applies.
 
-*Note: Thresholds are indexed for inflation annually.*
+**Taxable income above the phase-in range:** SSTB income gets no deduction. For other businesses, the 20%-of-QBI amount is capped at the greater of
+- 50% of W-2 wages paid, or
+- 25% of W-2 wages + 2.5% of UBIA (unadjusted basis of qualified property)
 
-### Impact of 23% vs. 20% Rate
+The 20%-of-taxable-income ceiling still applies. Inside the phase-in range, both restrictions phase in proportionally. Qualified REIT dividends and publicly traded partnership income get a separate 20% component with no wage limit.
 
-| QBI Amount | Old Deduction (20%) | New Deduction (23%) | Additional Savings (37% rate) |
-|------------|--------------------|--------------------|------------------------------|
-| $200,000 | $40,000 | $46,000 | $2,220 |
-| $500,000 | $100,000 | $115,000 | $5,550 |
-| $1,000,000 | $200,000 | $230,000 | $11,100 |
+### Taxable Income Thresholds (2025-2027)
+
+| Tax Year | Filing Status | Full Deduction At or Below | Phase-in Range | Fully Limited Above |
+|------|--------------|---------------------|-----------------|-------------------|
+| 2025 | MFJ | $394,600 | $394,600 - $494,600 | $494,600 |
+| 2025 | Other | $197,300 | $197,300 - $247,300 | $247,300 |
+| 2026 | MFJ | $403,500 | $403,500 - $553,500 | $553,500 |
+| 2026 | Other (MFS starts at $201,775) | $201,750 | $201,750 - $276,750 | $276,750 |
+| 2027 | MFJ | $416,600 | $416,600 - $566,600 | $566,600 |
+| 2027 | Other | $208,300 | $208,300 - $283,300 | $283,300 |
+
+*Taxable income is measured before the QBI deduction. Sources: [Form 8995-A instructions](https://www.irs.gov/pub/irs-pdf/i8995a.pdf) (2025), [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) (2026), [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf) (2027). The 2027 upper limits are computed as threshold + $150,000 / $75,000.*
+
+### Value of the 20% Deduction
+
+| Fully Eligible QBI | Deduction (20%) | Federal Tax Savings (37% rate) |
+|------------|--------------------|------------------------------|
+| $200,000 | $40,000 | $14,800 |
+| $500,000 | $100,000 | $37,000 |
+| $1,000,000 | $200,000 | $74,000 |
 
 ## Requirements
 
@@ -58,10 +71,11 @@ Section 199A provides a deduction of up to **23%** of Qualified Business Income 
 - Excludes guaranteed payments to partners
 
 ### Specified Service Trade or Business (SSTB) Rules
-SSTBs face additional limitations above income thresholds:
-- Health, law, accounting, consulting
-- Athletics, financial services, brokerage
-- Any trade where principal asset is owner reputation
+SSTBs lose the deduction as income rises through the phase-in range:
+- Health, law, accounting, actuarial science, performing arts, consulting
+- Athletics, financial services, brokerage (securities)
+- Reputation or skill, which the regulations limit to endorsement, licensing of likeness, and appearance income
+- **Not SSTBs:** architecture, engineering, construction, real estate brokerage, insurance brokerage
 
 ### W-2 Wage and UBIA Requirements
 Above threshold, deduction limited by:
@@ -72,7 +86,7 @@ Above threshold, deduction limited by:
 
 ### Ideal Candidates for Maximization
 - Pass-through business owners with $100,000+ QBI
-- Taxpayers below SSTB threshold with high QBI
+- SSTB owners who can keep taxable income at or below the threshold
 - Real estate investors with rental income
 - Business owners willing to restructure
 
@@ -115,20 +129,22 @@ Above threshold, deduction limited by:
    - Identify optimal wage level
 
 2. **Wage Planning**
-   - Ensure S corporation reasonable compensation is sufficient
-   - Consider increasing wages slightly above minimum
+   - Set S corporation reasonable compensation at a supportable level
+   - Consider whether that range leaves room for more wages
    - Time year-end bonuses strategically
 
-3. **Calculation Example**
+3. **Calculation Example** (non-SSTB S corporation, owner above the phase-in range)
    - QBI: $500,000
    - W-2 wages: $100,000
-   - 23% of QBI: $115,000
+   - 20% of QBI: $100,000
    - 50% of W-2: $50,000
    - **Deduction limited to $50,000**
 
-   After increasing wages to $230,000:
-   - 50% of W-2: $115,000
-   - **Full $115,000 deduction now available**
+   Raising owner wages also **lowers QBI dollar for dollar**. The balance point is where 20% of QBI equals 50% of wages:
+   - Wages up by about $71,430, to $171,430; QBI falls to about $428,570
+   - 20% of QBI and 50% of wages both equal about $85,714
+   - Extra deduction: about $35,714, worth about $13,214 at 37%
+   - **Cost:** if the added wages are below the Social Security wage base, combined payroll tax at 15.3% is about $10,929, so most of the benefit is lost before counting the employer-share deduction. Run the full numbers first.
 
 ### Strategy 3: Property Basis (UBIA) Optimization
 
@@ -138,7 +154,7 @@ Above threshold, deduction limited by:
    - Determine years remaining in depreciable period
 
 2. **UBIA Planning**
-   - Acquire property before placed-in-service deadline
+   - Property must be placed in service, and still held and used, at the close of the tax year
    - Consider purchasing vs. leasing equipment
    - Time asset acquisitions strategically
 
@@ -146,7 +162,7 @@ Above threshold, deduction limited by:
    - UBIA = Original cost basis (not reduced for depreciation)
    - Property qualifies through later of:
      - 10 years after placed in service, or
-     - End of last full depreciation year
+     - The last day of the last full year of its regular MACRS recovery period
 
 ### Strategy 4: Business Restructuring
 
@@ -156,12 +172,12 @@ Above threshold, deduction limited by:
    - Evaluate spin-off opportunities
 
 2. **Restructuring Options**
-   - Separate SSTB from non-SSTB activities
-   - Create management company for non-SSTB income
-   - Establish real estate holding company
+   - Separate genuinely distinct non-SSTB activities that serve unrelated customers
+   - Keep separate books, staff, and pricing
+   - **Do not rely on renting or providing services to your own SSTB.** Under Treas. Reg. 1.199A-5(c)(2), property or services provided to an SSTB with 50% or more common ownership are themselves treated as SSTB income for that portion
 
 3. **Implementation Considerations**
-   - De minimis rules: <10% SSTB revenue (or 5% if gross >$25M)
+   - De minimis rules: SSTB revenue below 10% of gross receipts (below 5% if gross receipts exceed $25M)
    - Arm's length pricing between entities
    - Economic substance requirements
    - Anti-abuse rules awareness
@@ -184,7 +200,10 @@ Above threshold, deduction limited by:
 3. **Documentation**
    - Time logs with dates, hours, activities
    - Property-by-property tracking
-   - Annual certification with tax return
+   - Annual signed statement attached to the tax return
+
+4. **Outside the Safe Harbor**
+   - A rental can still qualify if it rises to a Section 162 trade or business. Failing the safe harbor is not an automatic denial, and meeting it is not required
 
 ## Risks & Considerations
 
@@ -202,9 +221,10 @@ Above threshold, deduction limited by:
 
 ### Aggregation Complexity
 - Optional aggregation of businesses
-- Once aggregated, consistently treated
-- Election made annually
-- Common ownership required (50%+)
+- Once aggregated, must be reported consistently every year (Treas. Reg. 1.199A-4)
+- Disclosure statement attached annually
+- Common ownership required (50% or more)
+- SSTBs cannot be aggregated
 
 ### State Conformity Issues
 - Not all states follow Section 199A
@@ -214,48 +234,45 @@ Above threshold, deduction limited by:
 ## Case Study
 
 ### Scenario
-Medical practice group with $1,000,000 combined QBI. Three physician partners. Taxable income: $400,000 each (MFJ).
+Medical practice (an SSTB) with $1,000,000 combined QBI. Three equal physician partners, each with $333,333 of QBI and 2026 taxable income of $560,000 (MFJ), above the $553,500 limit.
 
 ### Without Planning
-- SSTB rules apply above threshold
-- Deduction phases out completely
+- SSTB rules apply in full
 - **199A deduction: $0**
 
-### With Strategic Planning
+### Plan That Does Not Work: Splitting Out Rent and Equipment
+Moving $200,000 of rent and equipment-lease income into LLCs owned by the same physicians does not help. Because the LLCs have 50% or more common ownership with the practice and serve it, that income is also SSTB income (Treas. Reg. 1.199A-5(c)(2)). The deduction remains **$0**.
 
-**Step 1: Separate Non-SSTB Activities**
-- Create medical office building LLC (real estate)
-- Establish equipment leasing company
-- Non-SSTB income: $200,000 (rent + equipment lease)
+### Plan That Can Work: Lower Taxable Income Below the Threshold
+Each physician contributes $160,000 through a 401(k)/profit-sharing plus cash balance plan (subject to actuarial limits and required staff contributions):
 
-**Step 2: Optimize Structure**
-- Medical practice pays arm's length rent
-- Equipment lease at market rates
-- Proper documentation maintained
+| Per Physician | Before | After |
+|---|---|---|
+| Taxable income before QBI deduction | $560,000 | $400,000 |
+| QBI | $333,333 | $173,333 |
+| 199A deduction (20%) | $0 | $34,667 |
+| Taxable income | $560,000 | $365,333 |
+| 2026 federal income tax (all ordinary income) | $133,539 | $72,876 |
 
-**Step 3: Calculate Results**
-- SSTB QBI: $800,000 (limited above threshold)
-- Non-SSTB QBI: $200,000 (fully eligible)
-- Non-SSTB deduction: $200,000 × 23% = $46,000
-- Assuming adequate W-2 wages/UBIA
-
-**Annual Tax Savings**: $46,000 × 37% = $17,020
+**Current-year federal tax reduction: about $60,660 per physician.** About $52,340 of that comes from the retirement contribution, which is a deferral taxed on withdrawal. About **$8,320** comes from the QBI deduction itself. Plan fees and staff contributions reduce both.
 
 ## Key Tax Code References
 
 - **IRC Section 199A**: Qualified Business Income Deduction
 - **IRC Section 199A(d)**: Specified Service Trade or Business
 - **Treas. Reg. 1.199A-1 through 1.199A-6**: Detailed regulations
-- **Notice 2019-07**: Real estate rental safe harbor
-- **OBBBA (2025)**: Made permanent at 23% deduction rate
+- **Treas. Reg. 1.199A-5(c)(2)**: Services or property provided to a commonly owned SSTB
+- **Rev. Proc. 2019-38**: Real estate rental safe harbor (final version of Notice 2019-07)
+- **OBBBA (2025)**: Made the 20% deduction permanent
 
 ## Related Strategies
 
 - [Entity Structuring](entity-structuring.md)
 - [Real Estate Professional Status](real-estate-professional-status.md)
 - [Retirement Plan Optimization](retirement-plan-optimization.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: November 2025 (Post-OBBBA)*
-*Section 199A Now Permanent at 23%—Maximize Your QBI Deduction!*
+*Last Updated: December 2026*
+*Section 199A Is Permanent at 20%*

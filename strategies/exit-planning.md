@@ -43,7 +43,7 @@ Exit planning encompasses strategies for transitioning out of business ownership
 **Stock/Interest Sale**
 - Seller: Capital gains (generally)
 - Some ordinary income from hot assets
-- Buyer: No basis step-up (unless 338(h)(10) election)
+- Buyer: No basis step-up in S corporation assets without a 338(h)(10) or 336(e) election; a partnership buyer can get one through a Section 754 election
 
 **Asset Sale**
 - Pass-through to owners
@@ -62,23 +62,26 @@ Exit planning encompasses strategies for transitioning out of business ownership
 ### 1. Qualified Small Business Stock (QSBS)
 
 **Requirements:**
-- C corporation stock
-- Held more than 5 years
-- Original issuance to taxpayer
-- $50 million or less in gross assets at issuance
+- C corporation stock, acquired at original issue
+- Holding period: more than 5 years for stock issued by July 4, 2025; at least 3 years for stock issued later
+- Gross assets at issuance: $50 million or less (stock issued by July 4, 2025); **$75 million or less** (stock issued after; $77,390,000 for 2027 issuances)
 - Active business requirement (80%+ active)
+- **Excluded businesses:** health, law, accounting, consulting, financial services, hospitality, farming, and others in Section 1202(e)(3)
 
 **Benefits:**
-- Exclude up to $10 million or 10x basis
+- Exclude up to the greater of $10 million or 10x basis per issuer (stock issued by July 4, 2025), or the greater of **$15 million** ($15,480,000 for 2027 issuances) or 10x basis (stock issued after)
 - Potentially 0% federal tax on sale
-- Remaining gain at 28% (collectibles rate)
+- The non-excluded part of a 50% or 75% exclusion sale is taxed at up to 28%; gain above the cap is taxed at regular capital gain rates
 
 **Exclusion Rates:**
-| Acquisition Date | Exclusion % |
-|-----------------|-------------|
-| Before Feb 18, 2009 | 50% |
-| Feb 18, 2009 - Sep 27, 2010 | 75% |
-| After Sep 27, 2010 | 100% |
+| Stock Issued | Holding Period | Exclusion % |
+|-----------------|------|-------------|
+| Before Feb 18, 2009 | Over 5 years | 50% |
+| Feb 18, 2009 - Sep 27, 2010 | Over 5 years | 75% |
+| Sep 28, 2010 - July 4, 2025 | Over 5 years | 100% |
+| After July 4, 2025 | 3 / 4 / 5 years | 50% / 75% / 100% |
+
+Sources: [Mintz](https://www.mintz.com/insights-center/viewpoints/2906/2025-07-09-qsbs-benefits-expanded-under-one-big-beautiful-bill-act), [Holland & Knight 2027 limits](https://www.hklaw.com/en/insights/publications/2026/11/irs-releases-2027-inflation-adjustments-to-section-1202-qsbs-limits).
 
 ### 2. Installment Sale (Section 453)
 
@@ -92,6 +95,9 @@ Exit planning encompasses strategies for transitioning out of business ownership
 - At least one payment after year of sale
 - Cannot be dealer property
 - Inventory and publicly traded stock excluded
+- Depreciation recapture is taxed in full in the year of sale (Section 453(i))
+- If installment notes from the year exceed $5 million at year-end, an annual interest charge applies (Section 453A)
+- Buyer default risk is real; secure the note
 
 **Calculation:**
 ```
@@ -110,21 +116,23 @@ Taxable Each Year = Payment × Gross Profit Ratio
 
 ### 3. Opportunity Zone Reinvestment
 
-**Strategy:**
-- Reinvest capital gains into Qualified Opportunity Fund
-- Defer recognition until 2026
+**Strategy (investments made after December 31, 2026):**
+- Reinvest capital gains into a Qualified Opportunity Fund within 180 days
+- Defer recognition for up to 5 years from the investment, with a 10% basis increase at 5 years (30% for rural funds)
 - Potential exclusion of QOF appreciation (10+ years)
 
+**Old program:** gain deferred into funds before 2027 is taxed in **2026** (inclusion date December 31, 2026). Set aside cash for the April 2027 payment. See [Opportunity Zones](opportunity-zones.md).
+
 **Planning:**
-- Identify gains before sale
-- Establish QOF or identify investment
-- 180-day reinvestment window
+- Gain from a sale in the second half of 2026 may still be inside its 180-day window in early 2027
+- Judge the investment on its own merits first
 - Long-term hold required for full benefit
 
 ### 4. Charitable Remainder Trust (CRT)
 
 **Strategy:**
-- Transfer appreciated business interest to CRT before sale
+- Transfer appreciated business interest to CRT before any binding sale agreement
+- **S corporation stock cannot be used:** a CRT is not an eligible shareholder, and the transfer ends the S election
 - CRT sells asset (no immediate tax)
 - Receive income stream for life
 - Remainder to charity
@@ -138,26 +146,27 @@ Taxable Each Year = Payment × Gross Profit Ratio
 ### 5. ESOP Sale (Section 1042)
 
 **Requirements:**
-- C corporation
+- C corporation. For sales after December 31, 2027, S corporation owners may defer up to 10% of gain (SECURE 2.0)
 - ESOP owns 30%+ after sale
 - Qualified replacement property purchased
 - Seller held stock 3+ years
 
 **Benefits:**
-- Complete capital gains deferral
-- Basis carries to replacement property
+- Capital gains deferral; permanent if replacement property is held until death
+- Basis carries to replacement property, which must be bought within the 3 months before to 12 months after the sale
 - Employee ownership benefits
 - Potential estate planning advantages
 
 ### 6. Grantor Retained Annuity Trust (GRAT)
 
 **Strategy:**
-- Transfer business to GRAT before sale
+- Transfer business interest to GRAT before sale
 - Receive annuity payments
 - Remainder passes to beneficiaries
 - Leverages growth for estate planning
 
 **Best Used:**
+- When estate is likely to exceed the exemption ($15,000,000 per person in 2026; $15,480,000 in 2027)
 - When business expected to appreciate significantly
 - For estate tax reduction
 - When owner can accept annuity income
@@ -241,68 +250,56 @@ Taxable Each Year = Payment × Gross Profit Ratio
 ## Case Study: Business Sale Optimization
 
 ### Scenario
-Dr. Williams is selling her dental practice for $3,000,000. Basis in practice: $500,000. Age 60, wants to retire.
+Dr. Williams, 60, married filing jointly, is selling her dental practice (S corporation) for $3,000,000. Basis: $500,000. She works in the practice, so the 3.8% NIIT generally does not apply to the gain. Of the $2,500,000 gain, $200,000 is depreciation recapture. She has no other income in the sale years. *2026 brackets and standard deduction ($32,200) are used for every year; state tax and unrecaptured Section 1250 gain are ignored. As a health-care business, the practice could not qualify for QSBS.*
 
-### Option 1: Standard Asset Sale (S Corporation)
+### Option 1: Asset Sale for Cash
 ```
 Sale Price: $3,000,000
 Basis: $500,000
 Gain: $2,500,000
 
 Tax Calculation:
-- Ordinary income (depreciation recapture): $200,000 × 37% = $74,000
-- Capital gain: $2,300,000 × 23.8% = $547,400
-- Total Tax: $621,400
-- Net Proceeds: $2,378,600
+- Ordinary income (recapture): $200,000
+- Capital gain: $2,300,000, mostly at 20%
+- Regular tax: ~$464,000
+- AMT: ~$25,700 (the gain wipes out the 2026 AMT exemption)
+- Total Federal Tax: ~$489,700
+- Net Proceeds: ~$2,510,300
 ```
 
 ### Option 2: Installment Sale Over 5 Years
 ```
-Sale Price: $3,000,000
 Down Payment: $600,000 (Year 1)
-Annual Payments: $600,000 (Years 2-5)
-Interest Rate: 5%
+Annual Principal: $600,000 (Years 2-5)
+Interest Rate: 5% on unpaid balance
 
-Year 1:
-- Taxable gain: $500,000
-- Tax (blended rate ~30%): $150,000
-- Interest income: $0
-- Cash received: $600,000
+Recapture taxed in Year 1:      $200,000
+Installment gain:               $2,300,000 (76.67% of each payment)
+Gain per year:                  $460,000, almost all at 15%
 
-Years 2-5 (each):
-- Taxable gain: $500,000
-- Interest income: ~$100,000
-- Tax: ~$180,000
-- Cash: $700,000
+Tax on the gain, Year 1:        ~$96,000
+Tax on the gain, Years 2-5:     ~$49,300 per year
+Total tax on the gain:          ~$293,000
+Savings vs. Option 1:           ~$196,300
 
-Total Tax Over 5 Years: ~$870,000
-Present Value Benefit: ~$80,000 (time value)
-Spread across lower brackets: Additional savings possible
+Interest received (Years 2-5):  $300,000 ($120,000, $90,000, $60,000, $30,000)
+Tax on interest incl. NIIT:     ~$75,700
 ```
+The savings come from keeping each year's gain below the 20% bracket ($613,700 of joint taxable income in 2026) and below the $1,000,000 point where the AMT exemption starts to phase out. An owner with other high income would see little rate benefit. The trade-off is four years of credit risk on the buyer.
 
-### Option 3: CRT Strategy
+### Option 3: Charitable Remainder Trust
 ```
-Create CRUT before practice sale
-Transfer practice to CRUT
-CRUT sells practice (no immediate tax)
+Her S corporation STOCK cannot go to a CRT.
+The S corporation itself could transfer some assets (such as goodwill)
+to a term-of-years CRUT before any binding sale agreement.
 
-CRUT Terms:
-- 6% annual payout
-- 20-year term
-- Annual income: $180,000
-
-Tax Impact:
-- Charitable deduction: ~$900,000
-- Tax savings on deduction: ~$333,000
-- No capital gains at sale
-- Income taxed as distributed (4-tier rules)
-
-Long-term Result:
-- Lifetime income stream
-- Significant charitable impact
-- Tax-deferred growth
-- Diversified portfolio
+Illustration if $3,000,000 of assets qualified:
+- 6% payout, 20-year term (maximum term)
+- First-year payment: $180,000
+- Charitable deduction: roughly $870,000 before limits
+- Gain taxed to recipients as payments are made (4-tier rules)
 ```
+**Why it often disappoints here:** the deduction is limited to 30% of AGI, and AGI is low because the gain is deferred, so much of the deduction may never be used. It is reduced for ordinary income property. The family gives up the remainder. This route needs specialist counsel and real charitable intent.
 
 ## State Tax Considerations
 
@@ -354,23 +351,24 @@ Long-term Result:
 - [Opportunity Zones](opportunity-zones.md)
 - [Charitable Strategies](charitable-strategies.md)
 - [Defined Benefit Plans](defined-benefit-plans.md)
+- [Capital Gains Planning](capital-gains-planning.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ## Effective Dates
 
 | Strategy | Provision | Effective Date | Status |
 |----------|-----------|---------------|--------|
-| QSBS Exclusion | Section 1202 | 100% exclusion for stock acquired after 9/27/2010 | Permanent |
+| QSBS Exclusion | Section 1202 | 100% for stock acquired after 9/27/2010; tiered 3/4/5-year rule for stock issued after 7/4/2025 | Permanent |
 | Installment Sales | Section 453 | Long-standing | Permanent - Active for 2026 |
-| Opportunity Zone Deferral | Section 1400Z-2 | December 22, 2017 | Deferral ends 12/31/2026 |
+| Opportunity Zone Deferral | Section 1400Z-2 | Old rules: December 22, 2017; new rules: investments after December 31, 2026 | Old deferral ends 12/31/2026; new program permanent |
 | CRT for Business Sales | Section 664 | Long-standing | Permanent - Active for 2026 |
 | ESOP Section 1042 Rollover | Section 1042 | Long-standing | Permanent - Active for 2026 |
 
-**2026 Tax Year Planning**:
-- **Opportunity Zones**: All deferred gains must be recognized by December 31, 2026. Plan for this tax liability.
-- **QSBS**: Remains fully available with 100% exclusion potential.
-- **Section 199A**: Now permanent at 23% deduction under OBBBA (signed July 4, 2025). Increases attractiveness of pass-through entity sales and valuations.
-- Consider accelerating exit planning discussions to maximize 199A benefits on business sale proceeds.
+**2026-2027 Planning**:
+- **Opportunity Zones**: Gains deferred under the old program are included in 2026 income. Plan for this tax liability.
+- **QSBS**: Check the issue date of each block of stock; the rules differ before and after July 4, 2025.
+- **Section 199A**: Permanent at 20%. It applies to business income, not to capital gain on a sale. Ordinary recapture in an asset sale may count as QBI, subject to the usual limits.
 
 ---
 
-*Last Updated: November 2025 (Post-OBBBA)*
+*Last Updated: December 2026*

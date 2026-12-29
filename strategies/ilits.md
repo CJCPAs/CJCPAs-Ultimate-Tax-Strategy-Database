@@ -2,7 +2,7 @@
 
 ## Overview
 
-An Irrevocable Life Insurance Trust (ILIT) is a trust designed to own life insurance policies outside of the insured's estate. When properly structured, the death benefit passes to beneficiaries completely free of estate tax, income tax, and generation-skipping transfer tax. ILITs are one of the most effective tools for creating tax-free wealth for future generations.
+An Irrevocable Life Insurance Trust (ILIT) is a trust designed to own life insurance policies outside of the insured's estate. When properly structured, the death benefit can pass free of estate tax and income tax, and free of generation-skipping transfer tax if GST exemption is allocated to the gifts that fund it. With a $15,000,000 per-person federal exclusion in 2026 ($15,480,000 in 2027), ILITs for federal estate tax mainly matter to larger estates and to residents of states with their own estate tax.
 
 ## Key Benefits
 
@@ -45,6 +45,8 @@ An Irrevocable Life Insurance Trust (ILIT) is a trust designed to own life insur
 
 ## Estate Tax Leverage
 
+Unmarried individual dying in 2026 ([Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf)).
+
 ### Without ILIT
 
 | Item | Amount |
@@ -52,10 +54,10 @@ An Irrevocable Life Insurance Trust (ILIT) is a trust designed to own life insur
 | Estate assets | $15,000,000 |
 | Life insurance (owned personally) | $5,000,000 |
 | Gross estate | $20,000,000 |
-| Estate tax exemption (2024) | ($13,610,000) |
-| Taxable estate | $6,390,000 |
-| Estate tax (40%) | $2,556,000 |
-| Net to heirs | $17,444,000 |
+| Basic exclusion (2026) | ($15,000,000) |
+| Amount taxed | $5,000,000 |
+| Estate tax (40%) | $2,000,000 |
+| Net to heirs | $18,000,000 |
 
 ### With ILIT
 
@@ -64,12 +66,12 @@ An Irrevocable Life Insurance Trust (ILIT) is a trust designed to own life insur
 | Estate assets | $15,000,000 |
 | Life insurance (ILIT-owned) | $0 (excluded) |
 | Gross estate | $15,000,000 |
-| Estate tax exemption (2024) | ($13,610,000) |
-| Taxable estate | $1,390,000 |
-| Estate tax (40%) | $556,000 |
-| Estate to heirs | $14,444,000 |
+| Basic exclusion (2026) | ($15,000,000) |
+| Amount taxed | $0 |
+| Estate tax (40%) | $0 |
+| Estate to heirs | $15,000,000 |
 | ILIT proceeds to heirs | $5,000,000 |
-| **Total to heirs** | **$19,444,000** |
+| **Total to heirs** | **$20,000,000** |
 | **Additional to heirs** | **$2,000,000** |
 
 ## Requirements
@@ -100,7 +102,7 @@ An Irrevocable Life Insurance Trust (ILIT) is a trust designed to own life insur
 - Crummey power gives beneficiary withdrawal right
 - Typically 30-60 day window after contribution
 - Must provide written notice to beneficiaries
-- Lapse of power should not exceed 5% or $5,000
+- A lapse is tax-free to the beneficiary only up to the **greater of $5,000 or 5%** of the trust assets subject to the power; above that, see "Hanging Crummey Powers"
 
 ## Client Fit Criteria
 
@@ -115,7 +117,7 @@ An Irrevocable Life Insurance Trust (ILIT) is a trust designed to own life insur
 ### Common Use Cases
 - **Estate liquidity**: Provide funds to pay estate taxes
 - **Wealth replacement**: Replace assets given to charity
-- **Business succession**: Fund buy-sell agreements
+- **Business succession**: Fund buy-sell agreements (note *Connelly v. United States*, 602 U.S. 257 (2024): company-owned insurance for a redemption can raise the taxable value of the deceased owner's shares)
 - **Income replacement**: Provide for surviving family
 - **Legacy planning**: Create multi-generational wealth
 - **Premium financing**: Leverage for large policies
@@ -182,6 +184,7 @@ An Irrevocable Life Insurance Trust (ILIT) is a trust designed to own life insur
    - Grantor transfers policy to trust
    - Three-year rule applies
    - Gift equal to policy's fair market value
+   - If the policy is sold instead of given, check the transfer-for-value rule (Section 101(a)(2)), which can make the death benefit taxable income
    - Consider term insurance during waiting period
 
 ### Phase 4: Ongoing Administration
@@ -213,7 +216,7 @@ Named after the Crummey v. Commissioner case, these are withdrawal rights that c
 
 **Timeline:**
 ```
-Day 1: Grantor contributes $18,000 to ILIT
+Day 1: Grantor contributes $19,000 per beneficiary to ILIT (2025-2026 exclusion; $20,000 in 2027)
 Day 1-3: Trustee sends Crummey notices
 Day 4-34: 30-day withdrawal window
 Day 35: Withdrawal right lapses
@@ -231,7 +234,7 @@ Day 35+: Trustee pays insurance premium
 > "You are hereby notified that a contribution of $______ has been made to the [Trust Name]. You have the right to withdraw up to $______ from the trust within 30 days of receipt of this notice. If you do not exercise this right, it will lapse."
 
 ### Hanging Crummey Powers
-- Address lapse in excess of 5%/$5,000 limit
+- Address lapse in excess of the greater-of-$5,000-or-5% limit
 - Excess lapse could be gift from beneficiary
 - Hanging power: withdrawal right doesn't fully lapse
 - Carries over to future years
@@ -252,7 +255,7 @@ Day 35+: Trustee pays insurance premium
 
 ### Dynasty ILIT
 - Multi-generational
-- Uses GST exemption
+- Uses GST exemption (Crummey gifts to a multi-beneficiary trust are not GST-exempt on their own; allocate exemption on Form 709)
 - Perpetual or long-term
 - See [Dynasty Trusts](dynasty-trusts.md)
 
@@ -303,11 +306,11 @@ Day 35+: Trustee pays insurance premium
 ## Case Study
 
 ### Scenario
-Michael and Lisa, both age 55, have a $20 million estate. They want to ensure their three children receive maximum inheritance and have liquidity for estate taxes.
+Michael and Lisa, both age 55, have a $40 million estate. (A couple at $20 million would owe no federal estate tax in 2026, because two exclusions total $30 million if portability is elected or both are used.) They want to ensure their three children receive maximum inheritance and have liquidity for estate taxes.
 
 ### Current Situation
-- Taxable estate (post-2025): ~$20M - $14M exemption = $6M taxable
-- Projected estate tax: $2.4 million
+- $40M estate - $30M combined exclusions (2026) = $10M taxed
+- Projected estate tax: $4.0 million
 - No current liquidity planning
 
 ### ILIT Strategy
@@ -319,21 +322,23 @@ Michael and Lisa, both age 55, have a $20 million estate. They want to ensure th
 - Crummey beneficiaries: 3 children
 
 **Funding:**
-- Each child: $18,000 Crummey power (2024)
-- Total annual exclusion coverage: $54,000
-- Remaining premium: gift from exemption (or covered by exclusions)
+- Each child: $19,000 Crummey power (2026)
+- Total annual exclusion coverage: $57,000 from one donor
+- The $30,000 premium ($10,000 per child) is fully covered; the part of each lapse above the greater-of-$5,000-or-5% amount needs a hanging power or similar drafting
 
 ### 20-Year Projection
 
+Estate and exclusion are both held at 2026 levels for simplicity.
+
 | Item | Without ILIT | With ILIT |
 |------|-------------:|----------:|
-| Estate (assumed stable) | $20,000,000 | $20,000,000 |
+| Estate (assumed stable) | $40,000,000 | $40,000,000 |
 | Less: Premiums paid | $0 | ($600,000) |
-| Net estate | $20,000,000 | $19,400,000 |
-| Estate tax (40% on excess) | $2,400,000 | $2,160,000 |
-| Net to children (estate) | $17,600,000 | $17,240,000 |
+| Net estate | $40,000,000 | $39,400,000 |
+| Estate tax (40% of excess over $30M) | $4,000,000 | $3,760,000 |
+| Net to children (estate) | $36,000,000 | $35,640,000 |
 | ILIT proceeds | $0 | $3,000,000 |
-| **Total to children** | **$17,600,000** | **$20,240,000** |
+| **Total to children** | **$36,000,000** | **$38,640,000** |
 | **Net benefit** | — | **$2,640,000** |
 
 ### Additional Benefits
@@ -368,7 +373,8 @@ Michael and Lisa, both age 55, have a $20 million estate. They want to ensure th
 - [Exit Planning](exit-planning.md)
 - [Estate Tax Portability](portability-elections.md)
 - [GRATs](grats.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*

@@ -2,19 +2,19 @@
 
 ## Overview
 
-A Dynasty Trust is a long-term irrevocable trust designed to pass wealth from generation to generation while minimizing or eliminating estate, gift, and generation-skipping transfer (GST) taxes at each generational level. By leveraging the GST tax exemption and establishing the trust in a state without a rule against perpetuities, families can create multi-generational wealth that grows tax-free for centuries.
+A Dynasty Trust is a long-term irrevocable trust designed to pass wealth from generation to generation while minimizing or eliminating estate, gift, and generation-skipping transfer (GST) taxes at each generational level. By using the GST tax exemption and establishing the trust in a state that allows very long trust terms, families can keep assets outside the transfer tax system for generations. **Income tax still applies** each year to the grantor, the trust, or the beneficiaries.
 
 ## Effective Dates & Key Law Changes
 
-| Provision | 2024-2025 | Post-OBBBA (2025+) |
-|-----------|-----------|---------------------|
-| GST Tax Exemption | $13.61M (2024) / ~$13.99M (2025) | $15M permanent (OBBBA) |
-| GST Tax Rate | 40% | 40% |
-| Estate/Gift Exemption | Same as GST | $15M permanent (OBBBA) |
-| Dynasty Trust Rules | Unchanged | Unchanged |
-| State Perpetuity Rules | Varies by state | Varies by state |
+| Provision | 2025 | 2026 | 2027 |
+|-----------|-----------|---------------------|------|
+| GST Tax Exemption | $13,990,000 | **$15,000,000** | $15,480,000 |
+| Estate/Gift Exemption | Same as GST | Same as GST | Same as GST |
+| GST Tax Rate | 40% | 40% | 40% |
+| Annual gift exclusion | $19,000 | $19,000 | $20,000 |
+| State Perpetuity Rules | Varies by state | Varies by state | Varies by state |
 
-**OBBBA Update (July 2025):** The One Big Beautiful Bill Act (OBBBA) permanently set the GST, estate, and gift tax exemption at $15M per person ($30M married). The previously scheduled 2026 sunset to ~$7M has been eliminated.
+**OBBBA Update:** The One Big Beautiful Bill Act (P.L. 119-21) set the GST, estate, and gift tax exemption at $15M per person ($30M married) for transfers **after December 31, 2025**, indexed for inflation with no sunset date. The previously scheduled 2026 drop to roughly half was eliminated. A future Congress can change it. Sources: [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf), [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf).
 
 ## Key Benefits
 
@@ -40,6 +40,8 @@ Generation 3: $7.2M (grows to $14.4M) → 40% tax → $8.64M to Gen 4
 After 3 generations: $8.64M (multiple tax events)
 ```
 
+*Simplified: ignores each generation's own exemption, income tax, and spending. With exemptions of $15M or more per person, many families would owe no estate tax at these amounts.*
+
 **With Dynasty Trust (No Generation Taxes):**
 ```
 Generation 1: $10M → Dynasty Trust (GST exempt)
@@ -54,13 +56,13 @@ After 3 generations: $80M+ available for family (no transfer tax)
 
 | Allocation | Result |
 |------------|--------|
-| Full GST exemption allocated | Trust is "GST exempt" forever |
+| Full GST exemption allocated | Inclusion ratio of zero, unless later non-exempt additions are made |
 | No GST exemption allocated | 40% GST tax at each generation |
 | Partial allocation | Mixed—track inclusion ratio |
 
 ### State Selection for Dynasty Trusts
 
-**Best Dynasty Trust States (No Rule Against Perpetuities):**
+**Commonly Used States (long or unlimited trust terms; confirm current statute):**
 
 | State | Perpetuity Period | Other Benefits |
 |-------|-------------------|----------------|
@@ -218,7 +220,7 @@ After 3 generations: $80M+ available for family (no transfer tax)
 **After Grantor's Death:**
 - Becomes non-grantor trust
 - Trust or beneficiaries pay income tax
-- Stepped-up basis? (No—transferred assets)
+- Stepped-up basis? No for assets outside the estate (Rev. Rul. 2023-2). The heirs keep the grantor's basis, which can offset part of the estate tax saving
 
 ### Dynasty Trust with Life Insurance
 
@@ -228,11 +230,10 @@ After 3 generations: $80M+ available for family (no transfer tax)
 3. Death benefit greatly multiplies GST-exempt fund
 4. Proceeds grow for generations
 
-**Example:**
+**Example (hypothetical; actual death benefit depends on age, health, and policy type):**
 - GST exemption used: $13,000,000
 - Premiums fund $50,000,000 policy
-- At death: $50,000,000 GST-exempt
-- Multi-generational benefit: hundreds of millions
+- At death: $50,000,000 GST-exempt, if the policy performs and stays in force
 
 ### Dynasty Trust with FLP/IDGT
 
@@ -246,8 +247,10 @@ After 3 generations: $80M+ available for family (no transfer tax)
 - $20M of assets in FLP
 - 35% valuation discount
 - Transfer value: $13M
-- Use full GST exemption
+- Uses $13M of the $15M 2026 GST exemption
 - $20M+ (and growth) in dynasty trust
+
+*Valuation discounts are often challenged. An audit that raises the value uses more exemption or triggers gift tax.*
 
 ## Tax Considerations
 
@@ -260,13 +263,15 @@ After 3 generations: $80M+ available for family (no transfer tax)
 | Distributed income | Beneficiary pays |
 | Accumulated income | Trust pays (compressed brackets) |
 
-**2026 Trust Tax Rates:**
-| Taxable Income | Rate |
-|----------------|------|
-| $0 - $3,150 | 10% |
-| $3,151 - $11,450 | 24% |
-| $11,451 - $15,650 | 35% |
-| Over $15,650 | 37% |
+**Trust Tax Rates:**
+| Rate | 2026 Taxable Income | 2027 Taxable Income |
+|------|----------------|------|
+| 10% | $0 - $3,300 | $0 - $3,400 |
+| 24% | $3,301 - $11,700 | $3,401 - $12,100 |
+| 35% | $11,701 - $16,000 | $12,101 - $16,500 |
+| 37% | Over $16,000 | Over $16,500 |
+
+*The 3.8% NIIT on undistributed investment income starts at the top bracket amount.*
 
 *Trusts hit highest bracket quickly—consider distributions*
 
@@ -310,16 +315,16 @@ After 3 generations: $80M+ available for family (no transfer tax)
 - Record keeping for 100+ years
 
 ### Tax Law Change Risks
-- GST exemption could be reduced further
+- GST exemption could be reduced in the future
 - Dynasty trusts could be targeted
 - State law changes
-- *However: existing exempt trusts likely grandfathered*
+- Past law changes have often protected existing trusts, but nothing guarantees it
 
 ## Case Study
 
 ### Scenario
 Robert and Susan, both 60:
-- Combined estate: $40,000,000
+- Combined estate: $60,000,000
 - Four children, eight grandchildren
 - Goal: Multi-generational wealth preservation
 
@@ -327,37 +332,31 @@ Robert and Susan, both 60:
 
 **Structure:**
 - Each spouse creates dynasty trust
-- Fund with $15,000,000 each (full exemption under OBBBA)
+- Fund with $15,000,000 of gift value each (full 2026 exemption)
 - Allocate full GST exemption to each
 - Total GST-exempt corpus: $30,000,000
 
 **Assets Transferred:**
 - FLP interests (with 30% discount)
-- Actual value transferred: ~$42,850,000
+- Underlying asset value transferred: ~$42,857,000
 - Gift/GST value: $30,000,000
 
 ### Projected Growth (No Additional Contributions)
 
-| Generation | Years | Value (6% growth) | Estate Tax Saved |
-|------------|-------|-------------------|------------------|
-| Children (Year 25) | 25 | $129M | $51M |
-| Grandchildren (Year 50) | 50 | $552M | $221M |
-| Great-grandchildren (Year 75) | 75 | $2.4B | $960M |
-| Great-great-grandchildren (Year 100) | 100 | $10.3B | $4.1B |
+*Starts from the $30M gift value. Assumes 6% growth after all income tax and fees, **no distributions**, and a 40% estate tax at a single point. Real trusts make distributions, so treat this as an upper-end illustration.*
 
-**Multi-Generational Tax Savings: BILLIONS**
+| Generation | Years | Value (6% growth) | Value in Today's Dollars (2.5% inflation) | 40% Estate Tax on Nominal Value |
+|------------|-------|-------------------|------|------------------|
+| Children | 25 | $129M | $69M | $52M |
+| Grandchildren | 50 | $553M | $161M | $221M |
+| Great-grandchildren | 75 | $2.4B | $372M | $949M |
+| Great-great-grandchildren | 100 | $10.2B | $862M | $4.1B |
 
-### Comparison: Pre-OBBBA vs. Post-OBBBA Planning
+### Pre-OBBBA vs. Current Planning
 
-**Pre-OBBBA Scenario (2024-2025):**
-- Combined exemption: ~$27.98M (2025)
-- Feared 2026 reduction: ~$14M (sunset to ~$7M each)
-- Urgency: Critical planning before 12/31/2025
-
-**Post-OBBBA Outcome (July 2025):**
-- Permanent exemption: $30M ($15M per person)
-- No sunset risk
-- Planning timeline: More flexible, but still valuable for high-net-worth families
+- **2025:** combined exemption $27.98M, with a scheduled cut to roughly half in 2026
+- **2026 onward:** $30M combined ($30.96M in 2027), indexed, no scheduled cut
+- Urgency to act before a deadline is gone, but early gifts still move future growth out of the estate
 
 ## Dynasty Trust vs. Other Strategies
 
@@ -372,11 +371,13 @@ Robert and Susan, both 60:
 ## Key Tax Code References
 
 - **IRC Section 2601**: GST tax imposed
-- **IRC Section 2602**: GST tax rate
+- **IRC Section 2602**: Amount of GST tax
+- **IRC Section 2613**: Skip person definition
 - **IRC Section 2631**: GST exemption
 - **IRC Section 2632**: Allocation of exemption
 - **IRC Section 2642**: Inclusion ratio
-- **IRC Section 2652**: Definitions (skip person, etc.)
+- **IRC Section 2641**: Applicable rate
+- **IRC Section 2652**: Other definitions (transferor, trust, trustee)
 - **Treas. Reg. 26.2601-1**: GST regulations
 - **State perpetuity statutes**: Vary by state
 
@@ -388,7 +389,8 @@ Robert and Susan, both 60:
 - [IDGTs](idgts.md)
 - [Family Limited Partnerships](family-limited-partnerships.md)
 - [ILITs](ilits.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: November 2025 (Post-OBBBA)*
+*Last Updated: December 2026*

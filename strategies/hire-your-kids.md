@@ -22,7 +22,7 @@ Employing your children in a legitimate family business provides powerful tax be
 | 32% | $15,000 | $4,800 | $0 | $4,800 |
 | 24% | $15,000 | $3,600 | $0 | $3,600 |
 
-*2026 projected figures; standard deduction projected at approximately $15,000 (indexed for inflation)*
+*Assumes the child has no other income, so $15,000 of wages is below the 2026 standard deduction of $16,100. Income tax only: ignores self-employment tax savings and the smaller QBI deduction the parent gets when wages reduce business income.*
 
 ## Effective Dates
 
@@ -30,10 +30,10 @@ Employing your children in a legitimate family business provides powerful tax be
 |-----------|---------------|--------|
 | FICA Exemption (Child Under 18) | Section 3121(b)(3)(A) | Permanent |
 | FUTA Exemption (Child Under 21) | Section 3306(c)(5) | Permanent |
-| Standard Deduction (Dependents) | Indexed annually | ~$15,000 projected for 2026 |
+| Standard Deduction (single) | Indexed annually | $15,750 (2025); $16,100 (2026); $16,600 (2027) |
 | Kiddie Tax Rules | Tax Reform Act 1986 (modified 2018) | Permanent |
 
-**2026 Tax Year**: This strategy remains fully available for 2026. The standard deduction is indexed for inflation, projected at approximately $15,000. FICA and FUTA exemptions for children employed by sole proprietor/partnership parents are permanent provisions.
+**2026 and 2027**: This strategy remains available. A dependent's standard deduction is the *greater* of a small minimum ($1,350 for 2026) or earned income plus a small add-on ($450 for 2025), up to the regular single amount: $16,100 for 2026 and $16,600 for 2027 ([Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf), [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf)). It shelters wages, not investment income. FICA and FUTA exemptions for children employed by sole proprietor/partnership parents are permanent provisions.
 
 ## Requirements
 
@@ -52,7 +52,7 @@ Employing your children in a legitimate family business provides powerful tax be
 
 #### Partnership (Both Parents Partners)
 - Same FICA/FUTA exemptions as sole proprietorship
-- Must be owned entirely by parents
+- Must be owned entirely by the child's parents (a grandparent or other partner ends the exemption)
 
 #### S Corporation or C Corporation
 - **Full FICA applies** regardless of child's age
@@ -101,7 +101,7 @@ Employing your children in a legitimate family business provides powerful tax be
 2. **Optimal Structure**
    - Sole proprietorship or spousal partnership ideal
    - Single-member LLC disregarded for tax purposes
-   - If S Corp, evaluate converting some income
+   - If S Corp, wages paid by the corporation bear full FICA. Routing them through a separate family sole proprietorship works only if that business does real work for a real fee; get advice first
 
 ### Step 2: Identify Legitimate Work
 
@@ -149,7 +149,7 @@ Employing your children in a legitimate family business provides powerful tax be
    - Generally $10-20/hour reasonable
 
 3. **Annual Target**
-   - Standard deduction amount optimal ($14,600 for 2024)
+   - Wages up to the standard deduction are free of federal income tax ($16,100 for 2026; $16,600 for 2027) if the work supports that pay
    - Above this, child pays income tax
    - Can exceed if justified by work performed
 
@@ -159,7 +159,7 @@ Employing your children in a legitimate family business provides powerful tax be
    - Written job description
    - Employment agreement
    - W-4 form completed
-   - I-9 form (for 18+)
+   - I-9 form (required at any age; special document rules apply for minors)
 
 2. **Time Tracking**
    - Time sheets signed by child
@@ -181,14 +181,14 @@ Employing your children in a legitimate family business provides powerful tax be
 
 2. **Filing Requirements**
    - File W-2 for each child annually
-   - Include on Form 941 if applicable
+   - Report wages on Form 941 or 944 (exempt wages are left off the Social Security and Medicare lines)
    - File FUTA (Form 940) if applicable
 
 ### Step 6: Roth IRA Contribution (Optional Enhancement)
 
 1. **Eligibility**
    - Child must have earned income
-   - Can contribute up to lesser of earnings or $7,000 (2024)
+   - Can contribute up to lesser of earnings or $7,500 (2026 and 2027; $7,000 for 2025)
 
 2. **Implementation**
    - Open custodial Roth IRA
@@ -214,11 +214,11 @@ Employing your children in a legitimate family business provides powerful tax be
 ### Child Labor Law Compliance
 - Federal FLSA restrictions on hours and occupations
 - State laws may be more restrictive
-- Parental exemption for family business
+- Federal parental exemption applies only when the business is owned **solely** by the parent(s). It does not cover manufacturing, mining or occupations the Labor Department lists as hazardous
 - Hazardous occupation restrictions apply
 
 ### Kiddie Tax Considerations
-- Unearned income over $2,500 taxed at parent's rate
+- Unearned income over $2,700 (2025 and 2026) or $2,800 (2027) taxed at parent's rate
 - Earned income not subject to kiddie tax
 - Ensure wages are for actual work performed
 
@@ -242,7 +242,7 @@ The Martinez family owns a landscaping sole proprietorship. Net income: $300,000
 - Annual wages: $4,500
 
 **Child 3 (Age 17)**
-- Job: Equipment maintenance, crew assistance, administrative
+- Job: Equipment cleaning, crew assistance, administrative (check federal hazardous-occupation and state rules before allowing powered equipment)
 - Hours: 10 hours/week, 50 weeks
 - Rate: $18/hour
 - Annual wages: $9,000
@@ -251,10 +251,14 @@ The Martinez family owns a landscaping sole proprietorship. Net income: $300,000
 
 **Total Wages Paid**: $15,900
 
-**Business Deduction**:
-- Income tax savings (37% bracket): $5,883
-- SE tax savings (15.3%): $2,433
-- **Total parent savings: $8,316**
+**Business Deduction** (2026, married filing jointly, no other income, standard deduction; after the SE tax and QBI deductions this puts the parents in the 22% bracket):
+- Income tax savings: $15,900 × 22% = $3,498
+- SE tax savings: $15,900 × 92.35% × 3.8% = $558. Only Medicare tax is saved (2.9% plus the 0.9% Additional Medicare Tax), because net earnings stay above both the $184,500 Social Security wage base and the $250,000 joint threshold
+- Less: smaller QBI deduction, $15,900 × 20% × 22% = ($700)
+- Less: smaller deduction for half of SE tax, about ($37)
+- **Total parent savings: about $3,319**
+
+*A parent whose net earnings are below the wage base saves the full 15.3% SE tax, about $2,247 on the same wages.*
 
 **Children's Tax**:
 - All wages below standard deduction
@@ -263,22 +267,22 @@ The Martinez family owns a landscaping sole proprietorship. Net income: $300,000
 
 **Additional Benefits**:
 - Each child can contribute to Roth IRA
-- Total Roth contributions possible: $15,900
-- Future tax-free growth: Potentially $500,000+ by age 65
+- Total Roth contributions possible: $14,400 ($2,400 + $4,500 + $7,500; the oldest child is capped at the $7,500 IRA limit)
+- One year of these contributions could grow to roughly $434,000 by the time each child is 65, if returns averaged 7% a year (hypothetical, not adjusted for inflation)
 
-**Net Family Tax Savings**: $8,316 annually
+**Net Family Tax Savings**: about $3,319 annually
 
 ## Roth IRA Enhancement Strategy
 
 ### The Power of Early Roth Contributions
 
-| Age Started | Annual Contribution | Years to 65 | Value at 65 (7% return) |
+| Age Contributed | One-Time Contribution | Years to 65 | Value at 65 (7% return) |
 |-------------|--------------------|-----------:|------------------------:|
-| 10 | $5,000 | 55 | $214,000 |
-| 14 | $5,000 | 51 | $152,000 |
-| 17 | $5,000 | 48 | $124,000 |
+| 10 | $5,000 | 55 | $206,575 |
+| 14 | $5,000 | 51 | $157,595 |
+| 17 | $5,000 | 48 | $128,645 |
 
-*Single year contribution; imagine multiple years!*
+*One year's contribution only. Hypothetical constant 7% return, not adjusted for inflation.*
 
 ### Implementation
 1. Child earns wages from family business
@@ -294,14 +298,16 @@ The Martinez family owns a landscaping sole proprietorship. Net income: $300,000
 - **IRC Section 3306(c)(5)**: FUTA exemption for child under 21
 - **IRC Section 1(g)**: Kiddie tax rules
 - **FLSA**: Child labor law restrictions
-- **Publication 929**: Tax rules for children
+- **Form 8615 instructions**: Kiddie tax
+- **[Publication 15 (Circular E)](https://www.irs.gov/publications/p15)**: Family employees section
 
 ## Related Strategies
 
 - [Entity Structuring](entity-structuring.md)
 - [Augusta Rule](augusta-rule.md)
 - [Retirement Plan Optimization](retirement-plan-optimization.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 11.27.25*
+*Last Updated: December 2026*

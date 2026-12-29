@@ -6,17 +6,18 @@ Cryptocurrency is treated as property for U.S. federal tax purposes, meaning eve
 
 ## Effective Dates & Key Law Changes
 
-| Provision | Current (2024-2025) | 2026 and Beyond |
-|-----------|---------------------|-----------------|
-| Property Classification | Yes | Yes (no change) |
-| Capital Gains Rates | 0%/15%/20% + 3.8% NIIT | Same rates |
-| Wash Sale Rules | **Not applicable** | May apply (proposed) |
-| Broker Reporting (1099-DA) | Phased in 2025-2026 | Full reporting 2027+ |
-| Cost Basis Reporting | Required for brokers 2026 | Full requirement |
-| Digital Asset Definition | Expanded (IRA 2022) | Continues |
-| Staking Income | Taxable when received | Same |
+| Provision | 2025 | 2026 | 2027 |
+|-----------|---------------------|-----------------|------|
+| Property Classification | Yes | Yes | Yes |
+| Capital Gains Rates | 0%/15%/20% + 3.8% NIIT | Same | Same |
+| Wash Sale Rules | **Not applicable** | **Not applicable** under enacted law | Watch H.R. 10357 |
+| Broker Reporting (1099-DA) | Gross proceeds | Gross proceeds **and basis** for covered assets | Same |
+| Basis tracking | Wallet by wallet from January 1, 2025 | Same | Same |
+| Staking Income | Taxable when you gain control | Same | Same |
 
-**2026 Alert:** New broker reporting requirements take effect. Form 1099-DA will report crypto transactions starting 2025 (some brokers) with full implementation by 2027.
+**Year-End 2026 Alert:** H.R. 10357, which would apply wash-sale rules to digital assets, cleared committee on September 16, 2026 and as reported would reach back to about **September 14, 2026**. It had not been enacted as of late December 2026. A same-day sell-and-rebuy is lawful today but carries real retroactivity risk. [Status summary](https://cryptocpadirectory.com/crypto-wash-sale-rule/).
+
+**Form 1099-DA:** Brokers report gross proceeds for 2025 sales and add basis for covered assets (generally acquired in the account from 2026) sold in 2026. [Form 1099-DA instructions](https://www.irs.gov/instructions/i1099da). Rules that would have treated many DeFi front ends as brokers were repealed by Congress in 2025. You owe tax whether or not a form arrives.
 
 ## Key Concepts
 
@@ -50,13 +51,15 @@ Cryptocurrency is treated as property for U.S. federal tax purposes, meaning eve
 
 | Method | Description | Best For |
 |--------|-------------|----------|
-| **Specific Identification** | Choose which lots to sell | Tax optimization |
-| **FIFO** | First in, first out | Simple tracking |
-| **LIFO** | Last in, first out | May minimize gain |
-| **HIFO** | Highest in, first out | Minimize gain |
-| **Average Cost** | Average of all purchases | Not generally allowed |
+| **Specific Identification** | Choose which lots to sell, recorded **before** the sale | Tax optimization |
+| **FIFO** | First in, first out | Default if you do not identify lots |
+| **LIFO** | Allowed only as a form of specific identification | May minimize gain |
+| **HIFO** | Allowed only as a form of specific identification | Minimize gain |
+| **Average Cost** | Average of all purchases | Not allowed |
 
-**Note:** IRS requires adequate identification for specific ID method
+**Notes:**
+- Since January 1, 2025, basis is tracked **separately for each wallet or account** (Rev. Proc. 2024-28). A "universal" pool across wallets is no longer allowed.
+- For assets held at a broker, identification normally must be given to the broker. [Notice 2026-20](https://www.irs.gov/pub/irs-drop/n-26-20.pdf) lets taxpayers identify lots in their own records through **December 31, 2026**. After that, plan on giving instructions to the broker before each sale.
 
 ## Requirements
 
@@ -78,9 +81,10 @@ Cryptocurrency is treated as property for U.S. federal tax purposes, meaning eve
 |------|---------|-----------|
 | Schedule D | Capital gains/losses summary | All with gains/losses |
 | Form 8949 | Transaction details | All with sales |
-| Schedule 1 | Crypto income question | All taxpayers |
+| Form 1040, page 1 | Digital asset question (Yes/No) | All taxpayers |
+| Schedule 1 | Staking, airdrop, hobby mining income | Those with such income |
 | Schedule C | Mining as business | Miners |
-| FBAR | Foreign exchange accounts | If >$10K foreign |
+| FBAR (FinCEN 114) | Foreign accounts over $10K in total | Accounts holding reportable assets. FinCEN has said an account holding **only** virtual currency is not currently reportable (Notice 2020-2) but intends to change this |
 | Form 8938 | Foreign assets (FATCA) | If threshold met |
 
 ### Form 8949 Reporting
@@ -93,11 +97,10 @@ Cryptocurrency is treated as property for U.S. federal tax purposes, meaning eve
 - Cost basis
 - Gain or loss
 
-**Box A/B/C Categories:**
-- A: Short-term, reported on 1099-B
-- B: Short-term, not reported on 1099-B
-- C: Short-term, no 1099-B received
-- D/E/F: Long-term equivalents
+**Boxes for digital assets (Form 8949 from 2025):**
+- G / H / I: Short-term, by whether a 1099-DA was received and basis was reported to the IRS
+- J / K / L: Long-term equivalents
+- Boxes A-F are for securities and other property. Check the form instructions for the exact match
 
 ## Client Fit Criteria
 
@@ -117,10 +120,10 @@ Cryptocurrency is treated as property for U.S. federal tax purposes, meaning eve
 
 | Indicator | Risk Level |
 |-----------|------------|
-| Not reporting virtual currency question | High |
+| Not answering the digital asset question correctly | High |
 | Large Coinbase user (1099 issued) | Moderate |
 | Major gains not reported | Very High |
-| Foreign exchange use only | Moderate (FBAR) |
+| Foreign exchange use only | Moderate (Form 8938 / FBAR analysis) |
 | Inconsistent reporting | High |
 
 ## Planning Strategies
@@ -139,9 +142,12 @@ Cryptocurrency is treated as property for U.S. federal tax purposes, meaning eve
 | Buy 1 BTC | Jan 1 | $50,000 | Basis established |
 | Sell 1 BTC | Dec 15 | $35,000 | $15,000 loss |
 | Buy 1 BTC | Dec 15 | $35,000 | New basis $35,000 |
-| Net effect | | | $15,000 deduction + same position |
+| Net effect | | | $15,000 capital loss + same position |
 
-**Warning:** Proposed legislation may add wash sale rules—monitor for changes
+- The loss is short-term here and offsets capital gains first, then up to **$3,000** a year of other income; the rest carries forward
+- The new lot starts a new holding period and has a lower basis, so part of the benefit is deferral
+
+**Warning:** H.R. 10357 could disallow this retroactively for sales after about September 14, 2026 if enacted as reported. Even without it, a repurchase within seconds with no market exposure invites an economic-substance challenge.
 
 ### Strategy 2: Specific Identification (HIFO)
 
@@ -168,11 +174,13 @@ Cryptocurrency is treated as property for U.S. federal tax purposes, meaning eve
 
 **Hold more than 1 year for lower rates:**
 
-| Income Level (Single) | Short-Term Rate | Long-Term Rate | Savings |
+| 2026 Taxable Income (Single) | Short-Term Rate | Long-Term Rate | Savings |
 |-----------------------|-----------------|----------------|---------|
-| Under $47,025 | Up to 22% | 0% | Up to 22% |
-| $47,025-$518,900 | Up to 37% | 15% | Up to 22% |
-| Over $518,900 | 37% | 20% | 17% |
+| Up to $49,450 | 10%-12% | 0% | 10%-12% |
+| $49,451-$545,500 | 12%-35% | 15% | Up to 20% (little or none in the 12% bracket) |
+| Over $545,500 | 35%-37% | 20% | 15%-17% |
+
+*2027 long-term breakpoints (single): $51,050 and $563,200. Source: [IRS Topic 409](https://www.irs.gov/taxtopics/tc409).*
 
 **Strategy:** Time sales after 1-year holding period when possible
 
@@ -185,6 +193,8 @@ Cryptocurrency is treated as property for U.S. federal tax purposes, meaning eve
 - No capital gains tax
 - Must hold >1 year for full benefit
 - Donor-advised funds accept crypto
+- **A qualified appraisal is required for crypto gifts over $5,000.** An exchange price is not enough (IRS Chief Counsel Advice 202302012); without the appraisal the deduction can be lost
+- Deduction limit is 30% of AGI, above a 0.5%-of-AGI floor from 2026
 
 **Example:**
 | Item | Cash Donation | Crypto Donation |
@@ -193,15 +203,18 @@ Cryptocurrency is treated as property for U.S. federal tax purposes, meaning eve
 | Cost basis | N/A | $10,000 |
 | Capital gains avoided | $0 | $40,000 |
 | Deduction | $50,000 | $50,000 |
-| Tax savings (37%+23.8%) | $18,500 | $18,500 + $9,520 = **$28,020** |
+| Tax savings (2026: 35% cap on deduction value; 23.8% on gain; floor ignored) | $17,500 | $17,500 + $9,520 = **$27,020** |
 
 ### Strategy 5: Opportunity Zone Investment
 
-**Defer crypto gains:**
+**Different rules apply to investments made after December 31, 2026:**
 1. Realize capital gain from crypto sale
-2. Invest proceeds in Qualified Opportunity Fund within 180 days
-3. Defer gain until 2026 (or earlier sale)
-4. Hold QOF 10+ years for exclusion of appreciation
+2. Invest the gain in a Qualified Opportunity Fund within 180 days
+3. **Investment made by December 31, 2026:** the deferred gain is taxed in 2026 anyway, so there is no real deferral
+4. **Investment made after December 31, 2026:** gain deferred for up to 5 years, with a 10% basis increase at 5 years (30% for rural funds)
+5. Hold QOF 10+ years for exclusion of appreciation
+
+A gain realized in the second half of 2026 may still be inside its 180-day window in early 2027.
 
 **See [Opportunity Zones](opportunity-zones.md) for details**
 
@@ -213,9 +226,9 @@ Cryptocurrency is treated as property for U.S. federal tax purposes, meaning eve
 |-----------|----------|---------|
 | Child over 18 | Their rate | If lower bracket |
 | Parents | Their rate | If lower bracket |
-| Kiddie tax applies | Parent's rate | No benefit |
+| Under 19 (or student under 24) with kiddie tax | Parent's rate above a small threshold | Little benefit |
 
-**Annual Exclusion:** $18,000 (2024) / $19,000 (2025)
+**Annual Exclusion:** $19,000 (2025 and 2026) / $20,000 (2027). The recipient takes your basis and holding period. Do not gift crypto worth less than its basis; the loss can be wasted.
 
 ### Strategy 7: Mining/Staking Structure
 
@@ -229,7 +242,7 @@ Cryptocurrency is treated as property for U.S. federal tax purposes, meaning eve
 **Income Classification:**
 | Activity | Classification | SE Tax? |
 |----------|----------------|---------|
-| Hobby mining | Other income | No |
+| Hobby mining | Other income; hobby expenses not deductible | No |
 | Business mining | Self-employment | Yes |
 | Staking (passive) | Other income | Likely no |
 | Staking (active business) | Self-employment | Possibly |
@@ -256,7 +269,7 @@ Cryptocurrency is treated as property for U.S. federal tax purposes, meaning eve
 | Position | Tax Treatment |
 |----------|---------------|
 | Conservative | Taxable exchange |
-| Aggressive | Like-kind (not supported) |
+| Unsupported | Like-kind exchange (not available for crypto after 2017) |
 | Practical | Similar to exchange |
 
 **Recommendation:** Treat as taxable until IRS clarifies
@@ -270,27 +283,26 @@ Cryptocurrency is treated as property for U.S. federal tax purposes, meaning eve
 | Buy NFT with crypto | Crypto sale + NFT purchase |
 | Receive NFT as payment | Ordinary income |
 
-**Collectibles Issue:** If NFT is art, may be taxed at 28% (vs. 20% max)
+**Collectibles Issue:** Some NFTs may be collectibles taxed at up to 28% (vs. 20% max). Notice 2023-27 looks through to the underlying asset.
 
 ## Compliance & Reporting
 
-### The Virtual Currency Question
+### The Digital Asset Question
 
-**Form 1040 asks:**
-"At any time during [year], did you receive, sell, exchange, or otherwise dispose of any financial interest in any virtual currency?"
+**Form 1040 asks, in substance:**
+Whether at any time during the year you received a digital asset as a reward, award, or payment for property or services, or sold, exchanged, or otherwise disposed of a digital asset (or a financial interest in one).
 
 **Must Answer:**
-- Criminal penalty for false statement
-- Yes triggers further review
-- Must report even if only received payment
+- The return is signed under penalties of perjury
+- Answer "Yes" if you only received payment in crypto
+- Buying with dollars and holding, or moving between your own wallets, is generally a "No"
 
 ### Software Solutions
 
-**Recommended Tax Software:**
+**Examples of Tax Software (not endorsements; confirm current features and pricing):**
 - CoinTracker
 - Koinly
-- TaxBit
-- CryptoTrader.Tax
+- CoinLedger (formerly CryptoTrader.Tax)
 - ZenLedger
 
 **Features Needed:**
@@ -305,8 +317,7 @@ Cryptocurrency is treated as property for U.S. federal tax purposes, meaning eve
 **Recent Actions:**
 - John Doe summons to exchanges
 - Operation Hidden Treasure
-- Form 1099-DA requirements coming
-- AI detection of unreported transactions
+- Form 1099-DA matching, starting with 2025 sales
 
 **Voluntary Disclosure:** Consider if prior years unreported
 
@@ -314,7 +325,7 @@ Cryptocurrency is treated as property for U.S. federal tax purposes, meaning eve
 
 ### Scenario
 
-Sarah, active crypto trader in 2025:
+Sarah, single, active crypto trader in **2025** (standard deduction $15,750):
 - Salary: $150,000
 - 150+ crypto transactions
 - Mix of short and long-term
@@ -335,29 +346,31 @@ Sarah, active crypto trader in 2025:
 **Capital Gains:**
 | Type | Amount | Rate | Tax |
 |------|--------|------|-----|
-| Net short-term | $30,000 | 32% | $9,600 |
-| Net long-term | $75,000 | 15% + 3.8% | $14,100 |
-| **Total capital gains tax** | | | **$23,700** |
+| Net short-term | $30,000 | 24% | $7,200 |
+| Net long-term | $75,000 | 15% | $11,250 |
+| **Total** | | | **$18,450** |
 
-**Mining Income:**
+**Mining Income (treated as a business):**
 | Item | Amount | Rate | Tax |
 |------|--------|------|-----|
-| Mining income | $10,000 | 32% | $3,200 |
-| SE tax (15.3%) | $10,000 | 15.3% | $1,530 |
-| **Total mining tax** | | | **$4,730** |
+| Income tax (net of half of SE tax) | $9,294 | 24% | $2,230 |
+| SE tax | $10,000 × 92.35% | 15.3% | $1,413 |
+| **Total mining tax** | | | **$3,643** |
 
-**Total Crypto Tax:** $28,430
+**Net Investment Income Tax:** MAGI of $264,294 exceeds $200,000 by $64,294, which is less than her $105,000 of investment income: $64,294 × 3.8% = **$2,443**
+
+**Total Crypto Tax:** about $24,536 (QBI deduction and mining expenses ignored)
 
 ### Tax-Loss Harvesting Opportunity
 
 **Before Year-End:**
 - Identify positions with unrealized losses
-- Sell to realize losses (can rebuy immediately)
+- Sell to realize losses (an immediate rebuy is lawful under enacted law, but see the H.R. 10357 warning above)
 - Offset short-term gains first
 
 **If harvest additional $30,000 short-term loss:**
 - Net short-term: $0 (vs. $30,000)
-- Saves: $30,000 × 32% = **$9,600**
+- Saves: $30,000 × (24% + 3.8% NIIT) = **$8,340**
 
 ## Common Mistakes
 
@@ -368,7 +381,7 @@ Sarah, active crypto trader in 2025:
 | Ignoring staking/mining | Unreported income | Track all receipts |
 | Lost records | Can't prove basis | Use tracking software |
 | Treating like-kind | Incorrect | Crypto-to-crypto is taxable |
-| Missing FBAR | $10,000+ penalties | Report foreign accounts |
+| Missing FBAR or Form 8938 | $10,000 or higher penalties | Review foreign accounts each year |
 | Ignoring DeFi | Unreported transactions | Track all protocols |
 
 ## Key Tax Code References
@@ -379,7 +392,10 @@ Sarah, active crypto trader in 2025:
 - **IRC Section 170**: Charitable contributions
 - **IRS Notice 2014-21**: Crypto as property
 - **Rev. Rul. 2019-24**: Hard forks, airdrops
-- **IR-2024-18**: Digital asset reporting
+- **Rev. Rul. 2023-14**: Staking rewards taxed on dominion and control
+- **Rev. Proc. 2024-28**: Move to wallet-by-wallet basis
+- **Notice 2026-20**: Temporary lot-identification relief through December 31, 2026
+- **T.D. 10000 (2024)**: Broker reporting regulations
 - **Infrastructure Act 2021**: Broker reporting requirements
 
 ## Related Strategies
@@ -389,8 +405,9 @@ Sarah, active crypto trader in 2025:
 - [Charitable Strategies](charitable-strategies.md)
 - [Capital Gains Planning](capital-gains-planning.md)
 - [International Tax Compliance](international-tax-compliance.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
-*New Broker Reporting (Form 1099-DA) Begins 2025-2026*
+*Last Updated: December 2026*
+*Form 1099-DA: Gross Proceeds From 2025 Sales, Basis From 2026 Sales*

@@ -25,7 +25,7 @@ IRC Section 121 allows homeowners to exclude up to $250,000 ($500,000 for marrie
 - Partial exclusion for hardship situations
 - Combines with other strategies (1031 conversion, etc.)
 - Applies regardless of age (unlike old rollover rules)
-- Gain doesn't count for Medicare IRMAA or other income tests
+- Excluded gain is not in AGI, so it does not count for Medicare IRMAA (any gain above the exclusion does)
 
 ## How Section 121 Works
 
@@ -60,7 +60,7 @@ IRC Section 121 allows homeowners to exclude up to $250,000 ($500,000 for marrie
 |---------------|-------------------|
 | Single | $250,000 |
 | Married Filing Jointly | $500,000 |
-| Married Filing Separately | $250,000 each (if each qualifies) |
+| Married Filing Separately | $250,000 each (if each qualifies on their own) |
 | Head of Household | $250,000 |
 
 ### MFJ $500,000 Requirements
@@ -86,8 +86,8 @@ IRC Section 121 allows homeowners to exclude up to $250,000 ($500,000 for marrie
 
 | Situation | Ownership Treatment |
 |-----------|---------------------|
-| Inherited property | Include decedent's ownership |
-| Gift | Include donor's ownership |
+| Inherited property | Your own ownership and use only. Exception: an unmarried surviving spouse counts the deceased spouse's ownership and use |
+| Gift | Your own ownership and use only; the donor's period does not carry over (transfers between spouses are different) |
 | Divorce property transfer | Include ex-spouse's ownership |
 | Trust ownership | Complex—depends on trust type |
 
@@ -102,9 +102,11 @@ IRC Section 121 allows homeowners to exclude up to $250,000 ($500,000 for marrie
 **What Counts:**
 | Counts as Use | Doesn't Count |
 |---------------|---------------|
-| Living in home | Vacation use |
-| Short temporary absences | Business travel (usually) |
-| Home while on military orders | Rental periods (usually) |
+| Living in home as your main home | Use as a second or vacation home |
+| Short temporary absences, such as vacations or business trips, even if the home is rented while you are away | Long absences, such as a one-year sabbatical |
+| Time in a licensed care facility while you still own the home, if you cannot care for yourself and lived in the home at least 1 of the 5 years (Section 121(d)(7)) | Longer rental periods |
+
+Time away on military orders does not count as use, but the 5-year window can be suspended (see [Military Service Exception](#military-service-exception)).
 
 ### Documentation Recommended
 
@@ -145,7 +147,7 @@ IRC Section 121 allows homeowners to exclude up to $250,000 ($500,000 for marrie
 **If FULL tests not met, partial exclusion available for:**
 
 1. **Employment Change**
-   - New job location 50+ miles further
+   - Safe harbor: new workplace is at least 50 miles farther from the home than the old one was
    - Applies to you, spouse, or co-owner
 
 2. **Health Reasons**
@@ -166,6 +168,8 @@ IRC Section 121 allows homeowners to exclude up to $250,000 ($500,000 for marrie
 Partial Exclusion = Full Exclusion × (Months Qualified / 24 Months)
 ```
 
+"Months qualified" is the **shortest** of: time owned, time used as your main home, or time since your last excluded sale (each within the 5-year window). Days ÷ 730 may be used instead. The result caps the exclusion; if your gain is below the cap, all of it is excluded.
+
 **Example:**
 - Sold after 15 months due to job relocation
 - Single taxpayer
@@ -180,10 +184,12 @@ Partial Exclusion = Full Exclusion × (Months Qualified / 24 Months)
 
 **Depreciation Recapture Warning:**
 - Depreciation claimed while rental is NOT excludable
-- Taxed at 25% regardless of Section 121
+- Taxed at up to 25% regardless of Section 121 (applies to depreciation allowed or allowable after May 6, 1997)
 - Plan accordingly
 
-**Example:**
+**Also watch nonqualified use:** rental or other non-residence periods after 2008 and *before* you move in make part of the gain ineligible, whatever the size of your exclusion.
+
+**Example (single owner, bought after 2008, rented 5 years, then lived in 3 years):**
 | Item | Amount |
 |------|--------|
 | Sale price | $800,000 |
@@ -191,24 +197,29 @@ Partial Exclusion = Full Exclusion × (Months Qualified / 24 Months)
 | Depreciation taken | $100,000 |
 | Adjusted basis | $300,000 |
 | Total gain | $500,000 |
-| Depreciation recapture | $100,000 (25% = $25,000 tax) |
+| Depreciation recapture, not excludable | $100,000 (at 25% = $25,000 tax) |
 | Remaining gain | $400,000 |
-| Section 121 exclusion | ($250,000) |
-| **Taxable gain** | **$150,000** |
+| Nonqualified use share (5 of 8 years = 62.5%), taxable | $250,000 |
+| Eligible gain | $150,000 |
+| Section 121 exclusion (limit $250,000) | ($150,000) |
+| **Taxable long-term gain (besides recapture)** | **$250,000** |
+| **Total taxable gain** | **$350,000** |
 
 ### Section 121 After 1031 Exchange
 
 **Post-2008 Rules (Qualified Use):**
 
 If property was acquired in 1031 exchange, special rules limit Section 121:
-- Must own for 5 years after exchange
+- Must own for more than 5 years after acquiring it in the exchange
 - Non-qualified use periods reduce exclusion
 - Non-qualified use = periods property NOT used as residence
 
 **Non-Qualified Use Ratio:**
 ```
-Taxable Gain = Total Gain × (Non-Qualified Use / Total Ownership)
+Taxable Gain = Gain (after removing depreciation recapture) × (Non-Qualified Use after 2008 / Total Ownership)
 ```
+
+This applies to any home with nonqualified use, not only 1031 property.
 
 **Exception:** Non-qualified use AFTER residence period doesn't count
 
@@ -221,31 +232,31 @@ Taxable Gain = Total Gain × (Non-Qualified Use / Total Ownership)
 **After Divorce (Incident to Divorce):**
 - Transferee spouse counts transferor's ownership
 - Can still claim exclusion if tests met
-- Former spouse living in home may count for use
+- You are treated as using the home while a former spouse lives there under a divorce or separation instrument
 
 **Settlement Planning:**
 - Consider who should get home
 - Time sale for maximum exclusion
-- Account for only one $250,000 exclusion
+- After divorce each ex-spouse has a separate $250,000 exclusion for their own share of the gain if they meet the tests
 
 ### Military Service Exception
 
 **If couldn't live in home due to qualified official extended duty:**
 - Suspend 5-year period for up to 10 years
 - Effectively get 15-year lookback
-- Applies to uniformed services members
+- Applies to uniformed services, Foreign Service, intelligence community and certain Peace Corps personnel
 - Must have used as residence before duty
 
 ### Deceased Taxpayer
 
 **Sale by Estate:**
-- Estate can claim exclusion if decedent met tests
-- Must sell within 2 years of death (use test)
-- Stepped-up basis may make exclusion unnecessary
+- An estate or heir generally **cannot** use the decedent's exclusion (a special rule covered only 2010 deaths where the executor elected out of the estate tax)
+- Property included in the estate generally takes a basis equal to its date-of-death value (Section 1014), which often removes most of the gain
+- An heir who later lives in the home can qualify on their own ownership and use
 
 **Surviving Spouse:**
-- Can claim $500,000 if sell within 2 years of death
-- Sale must occur in year of death or 2 years after
+- Can claim $500,000 if unmarried and the sale is no later than 2 years after the **date** of death, and the $500,000 tests were met immediately before death
+- Also receives a basis step-up on the decedent's share (both halves in community property states)
 - After 2 years, limited to $250,000
 
 ## Advanced Strategies
@@ -258,10 +269,11 @@ Taxable Gain = Total Gain × (Non-Qualified Use / Total Ownership)
 - Document primary residence use
 
 **Example:**
-- 22 months of ownership/use
+- Married couple, 22 months of ownership/use, no special circumstance
 - $300,000 gain
-- If sell now: $50,000 taxable (no exclusion)
-- If wait 2 months: $0 taxable
+- If sell now: $300,000 taxable (no exclusion)
+- If wait 2 months: $0 taxable ($500,000 exclusion)
+- A single owner who waits would still have $50,000 taxable
 
 ### Strategy 2: Convert Second Home
 
@@ -295,7 +307,7 @@ Taxable Gain = Total Gain × (Non-Qualified Use / Total Ownership)
 | Total gain | $700,000 |
 | Section 121 exclusion | ($500,000) |
 | Taxable gain | $200,000 |
-| Installment over 5 years | $40,000/year taxable |
+| Installment over 5 years | $40,000/year taxable (plus interest income; you carry the buyer's credit risk) |
 
 ### Strategy 5: Multiple Property Planning
 
@@ -345,7 +357,7 @@ Tom and Lisa, married, sell their home in 2026:
 | **Taxable gain** | **$100,000** |
 
 **Tax on $100,000:**
-- Federal (20% + 3.8%): $23,800
+- Federal (20% + 3.8%, assumes the couple's other income already puts them in the top capital gain bracket): $23,800
 - State (est. 5%): $5,000
 - **Total tax: $28,800**
 
@@ -364,33 +376,36 @@ Tom and Lisa, married, sell their home in 2026:
 
 | Item | Amount |
 |------|--------|
-| Total gain | $600,000 |
+| Adjusted basis ($600,000 - $50,000) | $550,000 |
+| Total gain ($1,200,000 - $550,000) | $650,000 |
 | Depreciation recapture | $50,000 (NOT excludable) |
-| Remaining gain | $550,000 |
+| Remaining gain | $600,000 |
 
 **Non-Qualified Use Calculation:**
 - Total ownership: 8 years
 - Non-qualified use (rental before residence): 4 years
 - Ratio: 4/8 = 50%
 
-**BUT:** Under IRS rules, rental use BEFORE residence period creates non-qualified use
-
 | Item | Amount |
 |------|--------|
-| Remaining gain | $550,000 |
-| Non-qualified use portion | $275,000 |
-| Qualified use portion | $275,000 |
-| Section 121 exclusion | ($275,000) |
-| **Taxable (non-qualified)** | **$275,000** |
+| Remaining gain | $600,000 |
+| Non-qualified use portion | $300,000 |
+| Eligible portion | $300,000 |
+| Section 121 exclusion (limit $500,000) | ($300,000) |
+| **Taxable (non-qualified)** | **$300,000** |
 | Plus depreciation recapture | $50,000 |
-| **Total taxable** | **$325,000** |
+| **Total taxable** | **$350,000** |
 
 ## Key Tax Code References
 
 - **IRC Section 121**: Exclusion of gain from sale of principal residence
-- **IRC Section 121(b)(3)**: MFJ requirements
+- **IRC Section 121(b)(2)**: MFJ requirements
+- **IRC Section 121(b)(3)**: Once-every-2-years limit
+- **IRC Section 121(b)(4)**: Surviving spouse
+- **IRC Section 121(b)(5)**: Nonqualified use
 - **IRC Section 121(c)**: Partial exclusion (safe harbor)
-- **IRC Section 121(d)(6)**: Military exception
+- **IRC Section 121(d)(6)**: Depreciation recapture
+- **IRC Section 121(d)(9)**: Military and other official extended duty
 - **IRC Section 121(d)(10)**: Property from 1031 exchange
 - **Treas. Reg. 1.121-1**: Primary residence definition
 - **Treas. Reg. 1.121-3**: Partial exclusion rules
@@ -402,8 +417,11 @@ Tom and Lisa, married, sell their home in 2026:
 - [Installment Sales](installment-sales.md)
 - [Short-Term Rentals](short-term-rentals.md)
 - [State Tax Residency](state-tax-residency.md)
+- [Capital Gains Planning](capital-gains-planning.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*
+*See also: [IRS Topic 701](https://www.irs.gov/taxtopics/tc701) and [Publication 523](https://www.irs.gov/publications/p523)*
 *$250,000/$500,000 Exclusion Available Every 2 Years*

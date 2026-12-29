@@ -4,6 +4,10 @@
 
 Family Limited Partnerships (FLPs) and Family Limited Liability Companies (Family LLCs) are entity structures that allow families to consolidate assets, facilitate wealth transfer at discounted values, maintain control over assets, and provide asset protection. These entities are cornerstone strategies for sophisticated estate planning, enabling significant transfer tax savings through valuation discounts.
 
+## Who This Is For in 2026-2027
+
+The estate and gift tax exemption is **$15,000,000 per person** ($30,000,000 per couple) for 2026 and $15,480,000 for 2027. For families expected to stay below it, an FLP discount usually saves **no estate tax** and can raise income tax, because discounted or gifted interests get less basis step-up at death. Asset protection and management may still justify the entity.
+
 ## Key Benefits
 
 - Transfer wealth at discounted values (20-40% discounts typical)
@@ -11,7 +15,7 @@ Family Limited Partnerships (FLPs) and Family Limited Liability Companies (Famil
 - Centralized asset management across generations
 - Asset protection from creditors and divorcing spouses
 - Facilitate family governance and succession planning
-- Income splitting among family members
+- Income splitting among family members (limited by the kiddie tax and Section 704(e))
 - Avoid probate on transferred interests
 
 ## How FLPs and Family LLCs Work
@@ -48,7 +52,7 @@ Family Limited Partnerships (FLPs) and Family Limited Liability Companies (Famil
 | Feature | FLP | Family LLC |
 |---------|-----|------------|
 | Liability | GP has unlimited liability | All members have limited liability |
-| State law | Uniform Partnership Act | State LLC acts vary |
+| State law | Uniform Limited Partnership Act (as adopted by the state) | State LLC acts vary |
 | Charging order | Strong in most states | Varies by state |
 | Flexibility | Less flexible | More flexible |
 | Formalities | Partnership agreement | Operating agreement |
@@ -126,7 +130,7 @@ Family Limited Partnerships (FLPs) and Family Limited Liability Companies (Famil
 ## Client Fit Criteria
 
 ### Ideal Candidates
-- Families with $5+ million in transferable assets
+- Families whose combined estate is likely to exceed the exemption
 - Those with concentrated real estate holdings
 - Business owners planning succession
 - Multi-generational families
@@ -151,10 +155,11 @@ Family Limited Partnerships (FLPs) and Family Limited Liability Companies (Famil
 
 ### Assets to AVOID in FLPs
 - Personal residence (use QPRT instead)
-- S corporation stock (special rules)
+- S corporation stock (a partnership is not an eligible shareholder; the transfer **terminates the S election**)
 - Retirement accounts
 - Active business inventory
 - Assets with significant liabilities
+- Marketable securities pooled by different owners without advice: Section 721(b) can tax the contribution if the partnership is an investment company and the transfer diversifies the contributors
 
 ## Implementation Steps
 
@@ -217,7 +222,7 @@ Family Limited Partnerships (FLPs) and Family Limited Liability Companies (Famil
    - Transfer to children or trusts
    - File Form 709 (gift tax return)
    - Adequate disclosure for statute of limitations
-   - Consider annual exclusion gifts
+   - Annual exclusion gifts ($19,000 in 2026; $20,000 in 2027) may fail the present-interest test if the partner cannot sell or receive distributions (*Hackl v. Commissioner*, 118 T.C. 279)
 
 3. **Sale Strategies (Alternative)**
    - Sell interests to IDGT
@@ -249,7 +254,7 @@ Family Limited Partnerships (FLPs) and Family Limited Liability Companies (Famil
 - Bona fide sale exception requires:
   - Legitimate business purpose
   - Full and adequate consideration
-- *Estate of Powell*, *Estate of Strangi* demonstrate risks
+- *Estate of Powell*, 148 T.C. 392 (2017), and *Estate of Strangi* demonstrate risks. *Powell* applied these rules even where the decedent held only a limited partner interest
 
 **IRC Section 2703 - Buy-Sell Agreements**
 - Restrictions ignored unless:
@@ -287,13 +292,18 @@ Family Limited Partnerships (FLPs) and Family Limited Liability Companies (Famil
 - Some states have weak charging order protection
 - Insider transfers scrutinized
 
+### Income Tax Cost of Discounts
+- Gifted interests keep the donor's basis (no step-up at death)
+- Interests held at death are stepped up only to the **discounted** value
+- Compare 40% estate tax saved with up to 23.8% (plus state) capital gains tax added
+
 ## Case Study
 
 ### Scenario
-William and Martha, both age 68, own $25 million in assets including:
-- Investment real estate: $15 million
-- Marketable securities: $8 million
-- Primary residence: $2 million
+William and Martha, both age 68, own $50 million in assets including:
+- Investment real estate: $30 million
+- Marketable securities: $16 million
+- Primary residence: $4 million
 
 They want to transfer wealth to their four children while maintaining control and minimizing estate taxes.
 
@@ -302,13 +312,13 @@ They want to transfer wealth to their four children while maintaining control an
 **Structure:**
 - Form ABC Family Partners, LP
 - William and Martha's LLC as 1% General Partner
-- William and Martha as 49% Limited Partners initially
-- Gift limited partnership interests over time
+- William and Martha each hold 49.5% as Limited Partners initially
+- Gift limited partnership interests over time to an irrevocable trust or the children
 
 **Assets Contributed:**
-- Investment real estate: $15 million
-- Securities: $5 million
-- Total: $20 million
+- Investment real estate: $30 million
+- Securities: $10 million
+- Total: $40 million
 
 **Interest Allocation:**
 - GP (W&M's LLC): 1%
@@ -318,38 +328,44 @@ They want to transfer wealth to their four children while maintaining control an
 ### Gifting Program
 
 **Valuation Analysis:**
-- 10% LP interest pro rata value: $2,000,000
-- Combined discount (40%): ($800,000)
-- Discounted value: $1,200,000
+- 10% LP interest pro rata value: $4,000,000
+- Combined discount (40%, if it survives audit): ($1,600,000)
+- Discounted value: $2,400,000
 
-**Annual Gifting (Using Exemption):**
+**Gifting Program (Using Exemption):**
 
 | Year | Interest Gifted | Pro Rata Value | Discounted Value | Gift Tax |
 |------|---------------:|---------------:|----------------:|----------|
-| 2024 | 20% | $4,000,000 | $2,400,000 | $0 (exemption) |
-| 2025 | 20% | $4,000,000 | $2,400,000 | $0 (exemption) |
-| 2026 | 10% | $2,000,000 | $1,200,000 | $0 (exemption) |
+| 2025 | 20% | $8,000,000 | $4,800,000 | $0 (exemption) |
+| 2026 | 20% | $8,000,000 | $4,800,000 | $0 (exemption) |
+| 2027 | 10% | $4,000,000 | $2,400,000 | $0 (exemption) |
 
 **Total Transferred (3 years):**
 - 50% limited partnership interest
-- Pro rata value: $10,000,000
-- Gift tax value: $6,000,000
-- Exemption used: $6,000,000
+- Pro rata value: $20,000,000
+- Gift tax value: $12,000,000
+- Exemption used: $12,000,000
 - Gift tax paid: $0
 
 ### Results
 
-| Without FLP | With FLP |
-|------------:|----------:|
-| Estate: $25M | Estate: $15M + 50% FLP |
-| Taxable: $25M - $27.22M exemption = $0 | (Assets removed from estate) |
-| *If exemption drops to $14M in 2026:* | |
-| Taxable: $25M - $14M = $11M | Taxable: $15M - $14M = $1M |
-| Estate tax: $4.4M | Estate tax: $400,000 |
-| **Savings with FLP:** | **$4,000,000** |
+*Uses the 2026 exemption of $30 million for the couple and assumes no growth.*
+
+| | Without FLP Gifts | With FLP Gifts |
+|--|------------:|----------:|
+| Assets left in estate | $50,000,000 | $30,000,000 |
+| Add: prior taxable gifts | $0 | $12,000,000 |
+| Less: exemption | ($30,000,000) | ($30,000,000) |
+| Taxable | $20,000,000 | $12,000,000 |
+| Estate tax (40%) | $8,000,000 | $4,800,000 |
+| **Estate tax saved** | | **$3,200,000** |
+
+**Offset:** the $20,000,000 given away gets no basis step-up. If it carries $12,000,000 of built-in gain, heirs who sell would owe up to about $2,856,000 (23.8%). The net benefit then comes mainly from growth after the gift, which also escapes estate tax.
+
+**If their estate were $25 million instead:** it would be under the $30 million exemption, estate tax would be $0 with or without the FLP, and the lost step-up would make the gifts a net cost.
 
 ### Additional Benefits
-- Control retained through GP interest
+- Management kept through the GP interest (too much retained control invites Section 2036)
 - Asset protection for children
 - Centralized management
 - Future appreciation excluded from estate
@@ -384,7 +400,8 @@ They want to transfer wealth to their four children while maintaining control an
 - [Dynasty Trusts](dynasty-trusts.md)
 - [Entity Structuring](entity-structuring.md)
 - [Exit Planning](exit-planning.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*

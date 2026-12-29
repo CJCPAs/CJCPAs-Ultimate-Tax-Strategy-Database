@@ -2,7 +2,7 @@
 
 ## Overview
 
-The oil and gas industry enjoys unique tax incentives designed to encourage domestic energy production. These include intangible drilling costs (IDC) deductions, depletion allowances, and various credits. For investors and operators, these incentives can provide significant tax benefits, often allowing deductions that exceed the cash investment in the first year.
+The oil and gas industry enjoys unique tax incentives designed to encourage domestic energy production. These include intangible drilling costs (IDC) deductions, depletion allowances, and various credits. For investors and operators, these incentives can provide significant tax benefits, often allowing most of the investment to be deducted in the first year. Deductions are limited to the amount at risk. These are speculative investments with a history of promoter fraud: the tax benefit does not make a bad well a good investment.
 
 ## Effective Dates & Key Law Changes
 
@@ -10,10 +10,12 @@ The oil and gas industry enjoys unique tax incentives designed to encourage dome
 |-----------|-------------|-----------------|
 | IDC Deduction | 100% current deduction (individuals) | Same |
 | Percentage Depletion | Available for independents | Same |
-| Passive Loss Rules | Generally passive | Same |
+| Passive Loss Rules | Working interests without limited liability are not passive; most other interests are | Same |
 | At-Risk Rules | Apply | Same |
 | Alternative Minimum Tax | IDC preference item | Same |
-| Section 199A | May qualify | Expires (unless extended) |
+| Section 199A | May qualify (20%) | Permanent at 20% under OBBBA |
+| Bonus Depreciation (tangible equipment) | 100% if acquired after January 19, 2025 | Same, permanent |
+| Corporate AMT (15%, very large corporations) | IDC added back | IDC deductible in computing it from 2026 ([Baker Tilly](https://www.bakertilly.com/insights/how-new-tax-laws-benefit-oil-and-gas)) |
 
 **Note:** Oil & gas incentives are longstanding and not affected by TCJA sunset. However, political pressure for changes exists.
 
@@ -24,11 +26,11 @@ The oil and gas industry enjoys unique tax incentives designed to encourage dome
 | Benefit | Description | Who Qualifies |
 |---------|-------------|---------------|
 | **Intangible Drilling Costs (IDC)** | Deduct 100% of non-salvageable costs | Operators, working interest |
-| **Tangible Equipment** | Depreciation/Section 179 | Operators, working interest |
+| **Tangible Equipment** | 100% bonus depreciation, Section 179 or MACRS | Operators, working interest |
 | **Percentage Depletion** | 15% of gross income | Independent producers |
 | **Cost Depletion** | Return of basis | All producers |
-| **Geological & Geophysical (G&G)** | Amortization over 24 months | All |
-| **Passive Loss Exception** | Working interest not passive | General partners |
+| **Geological & Geophysical (G&G)** | Amortization over 24 months | Independents (7 years for major integrated companies) |
+| **Passive Loss Exception** | Working interest not passive | Direct owners and general partners with unlimited liability |
 
 ### Tax Impact Example
 
@@ -37,11 +39,11 @@ The oil and gas industry enjoys unique tax incentives designed to encourage dome
 | Cost Category | Amount | Deduction Timing |
 |---------------|--------|------------------|
 | Intangible Drilling Costs | $65,000 | 100% Year 1 |
-| Tangible Equipment | $20,000 | Depreciation |
+| Tangible Equipment | $20,000 | Year 1 with 100% bonus, once placed in service |
 | Lease Costs | $15,000 | Depletion over life |
-| **Year 1 Deduction** | | **~$70,000-$80,000** |
+| **Year 1 Deduction** | | **$65,000-$85,000** |
 
-**At 37% bracket:** $28,000+ tax savings on $100,000 investment
+**At 37% bracket:** about $24,000-$31,000 of tax savings on a $100,000 investment
 
 ## Intangible Drilling Costs (IDC)
 
@@ -75,15 +77,15 @@ The oil and gas industry enjoys unique tax incentives designed to encourage dome
 ### AMT Considerations
 
 **IDC as Preference Item:**
-- Excess IDC over 10-year amortization is AMT preference
-- May trigger AMT
-- Corporate AMT eliminated (but watch for restoration)
-- Individual AMT still applies
+- Excess IDC (over 10-year amortization, less 65% of oil and gas net income) can be an AMT preference
+- For independent producers the preference applies only to the extent it would cut AMT income by more than 40%
+- Individual AMT bites sooner from 2026: the exemption ($90,100 single / $140,200 joint) phases out from $500,000 / $1,000,000 at 50 cents per dollar ([Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf))
+- The corporate AMT returned in 2023 at 15%, but only for corporations averaging over $1 billion of book income
 
 **Planning:**
 - Calculate AMT impact before electing
 - Consider 60-month amortization if AMT issue
-- Integrated companies must capitalize
+- Integrated companies must capitalize 30% of IDC and amortize it over 60 months
 
 ## Depletion
 
@@ -97,7 +99,7 @@ The oil and gas industry enjoys unique tax incentives designed to encourage dome
 
 **Limitations:**
 - Not available to major integrated companies
-- 1,000 barrels/day or 6 MCF gas limitation
+- Limited to 1,000 barrels of oil per day, or 6,000,000 cubic feet (6,000 Mcf) of gas per day
 - Related party rules
 
 ### Cost Depletion
@@ -123,19 +125,20 @@ The oil and gas industry enjoys unique tax incentives designed to encourage dome
 
 ### Passive Activity Rules
 
-**General Rule:** Rental activities are passive
+**General Rule:** A business activity is passive if the owner does not materially participate, and passive losses offset only passive income
 
 **Working Interest Exception:**
 - Working interest in oil/gas is NOT passive
-- If held directly (not LP)
-- Can deduct against any income
-- Huge planning opportunity
+- If held directly or through an entity that does not limit liability
+- Losses can offset wages and other income, subject to at-risk rules and the excess business loss limit ($256,000 single / $512,000 joint for 2026)
+- Once losses are treated as nonpassive, later net income from that property is nonpassive too
+- **Self-employment tax** generally applies to working interest net income
 
 **Requirements:**
 - General partner or direct ownership
 - Not limited partner
 - Not S-Corp shareholder
-- Unlimited liability required
+- Unlimited liability required. This is real exposure: a blowout, spill or injury claim can reach personal assets. Review the operator's insurance
 
 ### Structure Comparison
 
@@ -144,8 +147,8 @@ The oil and gas industry enjoys unique tax incentives designed to encourage dome
 | General Partner | No | Active losses |
 | Working Interest (direct) | No | Active losses |
 | Limited Partner | Yes | Passive losses |
-| LLC Member (manager) | No | Active losses |
-| S-Corp Shareholder | Yes | Passive losses |
+| LLC Member or Manager | Exception not available, because an LLC limits liability | Passive unless the member materially participates |
+| S-Corp Shareholder | Exception not available | Passive unless the shareholder materially participates |
 
 ## Client Fit Criteria
 
@@ -158,9 +161,11 @@ The oil and gas industry enjoys unique tax incentives designed to encourage dome
 | Risk tolerant | Oil/gas is speculative |
 | Long-term investment horizon | Multi-year returns |
 | Understanding of industry | Complex investments |
-| Not in AMT | IDC not AMT preference |
+| Not in AMT | IDC preference does not reduce the benefit |
 
 ### Investment Amounts
+
+*Illustrative opinion only, not a rule or individual investment advice.*
 
 | Income Level | Suggested Maximum | Rationale |
 |--------------|-------------------|-----------|
@@ -206,7 +211,7 @@ The oil and gas industry enjoys unique tax incentives designed to encourage dome
 1. **Ownership Form**
    - Direct working interest (best tax)
    - General partnership (good tax)
-   - LLC (check manager status)
+   - LLC (limits liability, so the working interest exception does not apply)
    - Avoid LP and S-Corp for working interest
 
 2. **Investment Type**
@@ -247,9 +252,9 @@ The oil and gas industry enjoys unique tax incentives designed to encourage dome
 
 | Item | Schedule K-1 Line | Form 1040 |
 |------|-------------------|-----------|
-| IDC | Various | Schedule E or C |
+| IDC | Separately stated | Schedule E (partnership) or Schedule C (direct) |
 | Depletion | Separately stated | Schedule E |
-| Section 1231 gain | Line 10 | Form 4797 |
+| Section 1231 gain | Line 10 (Form 1065) | Form 4797 |
 | Interest income | Line 5 | Schedule B |
 | Royalty income | Line 7 | Schedule E |
 
@@ -266,7 +271,7 @@ The oil and gas industry enjoys unique tax incentives designed to encourage dome
 ### Scenario
 
 Dr. Williams, surgeon earning $800,000/year:
-- 37% federal bracket
+- Single, 37% federal bracket (2026)
 - No AMT issues
 - Risk tolerant, long-term investor
 - Seeking tax deferral
@@ -288,10 +293,10 @@ Dr. Williams, surgeon earning $800,000/year:
 | Deduction | Amount | Tax Savings (37%) |
 |-----------|--------|-------------------|
 | IDC (100%) | $105,000 | $38,850 |
-| Tangible (MACRS Year 1) | $10,000 | $3,700 |
-| **Year 1 Total** | **$115,000** | **$42,550** |
+| Tangible (100% bonus) | $22,500 | $8,325 |
+| **Year 1 Total** | **$127,500** | **$47,175** |
 
-**Effective Investment:** $150,000 - $42,550 = **$107,450** after-tax
+**Effective Investment:** $150,000 - $47,175 = **$102,825** after-tax
 
 ### Ongoing Production (Hypothetical)
 
@@ -307,12 +312,12 @@ Dr. Williams, surgeon earning $800,000/year:
 | Item | Amount |
 |------|--------|
 | Initial investment | ($150,000) |
-| Year 1 tax savings | $42,550 |
-| Net revenue (Years 1-5) | $43,000 |
-| Tax on revenue (37%) | ($15,910) |
-| **Net Position (Year 5)** | **($80,360)** |
+| Year 1 tax savings | $47,175 |
+| Cash from production (Years 1-5: $100,000 revenue - $42,000 expenses) | $58,000 |
+| Tax on $43,000 taxable after depletion (37%) | ($15,910) |
+| **Net Position (Year 5)** | **($60,735)** |
 
-**Additional years of production improve returns**
+**After five years Dr. Williams is still about $60,700 behind, even after the deductions.** Later production may improve that, but output is falling each year in this example. Self-employment (Medicare) tax on the net income would reduce the result a little further.
 
 ## Common Mistakes
 
@@ -343,8 +348,9 @@ Dr. Williams, surgeon earning $800,000/year:
 - [Energy Tax Credits](energy-tax-credits.md)
 - [Passive Activity Rules](passive-activity-rules.md)
 - [Entity Structuring](entity-structuring.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*
 *Working Interest Exception Requires Unlimited Liability Structure*

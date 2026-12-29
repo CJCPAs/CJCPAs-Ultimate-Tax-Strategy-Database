@@ -11,11 +11,11 @@ A Section 754 election allows a partnership to adjust the basis of partnership p
 | Section 754 Election | Available | No change expected |
 | Section 743(b) Adjustment | Transfer of interest | No change expected |
 | Section 734(b) Adjustment | Distribution of property | No change expected |
-| Mandatory Adjustment | $250K+ built-in loss | No change expected |
+| Mandatory Adjustment | More than $250K built-in loss (partnership-level or, since 2018, transferee-level) | No change expected |
 | Estate Step-Up (1014) | Available | Available (no change scheduled) |
 | Capital Gains Rate | 0%/15%/20% + 3.8% | Same expected |
 
-**Note:** Section 754 rules are established provisions not affected by TCJA sunset. However, proposals to limit stepped-up basis could impact planning significantly.
+**Note:** Section 754 rules are established provisions not affected by TCJA sunset. Related-party basis-shifting transactions drew heavy IRS scrutiny: January 2025 regulations (T.D. 10028, Treas. Reg. 1.6011-18) made some of them reportable transactions of interest, Notice 2025-23 gave penalty relief, and [March 2026 proposed regulations](https://www.govinfo.gov/content/pkg/FR-2026-03-06/pdf/2026-04432.pdf) would remove the rule retroactively. Confirm current status, and expect the economic substance doctrine to apply either way.
 
 ## Key Concepts
 
@@ -44,6 +44,7 @@ A Section 754 election allows a partnership to adjust the basis of partnership p
 │  - Partner B's share of gain: $200,000                           │
 │  - But B already paid for that gain!                             │
 │  - Without 754: B pays tax on $200,000 "phantom" gain            │
+│    (offset later by a loss when B sells or liquidates)           │
 │                                                                  │
 └─────────────────────────────────────────────────────────────────┘
 ```
@@ -76,13 +77,13 @@ A Section 754 election allows a partnership to adjust the basis of partnership p
 ### Section 734(b) Adjustment (Distribution)
 
 **Triggers:**
-1. Distribution of money exceeding partner's basis
-2. Distribution of property with basis different from FMV
+1. A distribution causes the partner to recognize gain (money exceeding outside basis) or loss (certain liquidating distributions)
+2. The partner takes distributed property with a basis different from the partnership's basis in it
 
 **Example:**
 | Scenario | Adjustment |
 |----------|------------|
-| Partner receives $100,000 cash, basis was $80,000 | Partnership gets -$20,000 adjustment |
+| Partner receives $100,000 cash, basis was $80,000 | Partner recognizes $20,000 gain; partnership gets **+$20,000** adjustment |
 | Partner receives property with $60,000 basis, takes $40,000 basis | Partnership gets +$20,000 adjustment |
 
 ### Allocation of 743(b) Adjustment
@@ -91,8 +92,8 @@ A Section 754 election allows a partnership to adjust the basis of partnership p
 
 | Class | Assets | Allocation Method |
 |-------|--------|-------------------|
-| **Capital/1231** | Real estate, equipment, goodwill | Proportionate to gain/loss |
-| **Ordinary** | Inventory, unrealized receivables | Proportionate to gain/loss |
+| **Capital/1231** | Real estate, equipment (above recapture), goodwill | Proportionate to gain/loss |
+| **Ordinary** | Inventory, unrealized receivables, depreciation recapture on equipment | Proportionate to gain/loss |
 
 **Within each class:** Allocate adjustment proportionally based on built-in gain/loss
 
@@ -102,28 +103,29 @@ A Section 754 election allows a partnership to adjust the basis of partnership p
 
 **How to Elect:**
 - Written statement attached to partnership return
-- For tax year of transfer/distribution (or subsequent year if late)
-- Signed by partner or authorized representative
+- Filed with a **timely return (including extensions)** for the tax year of the transfer or distribution
+- If missed, automatic relief is available for 12 months after the extended due date (Treas. Reg. 301.9100-2); after that, a private letter ruling is needed
+- A partner's signature on the statement has not been required since final regulations in 2022
 - States partnership elects under Section 754
 
 **Required Statement Contents:**
 1. Name and address of partnership
 2. Statement that partnership elects under Section 754
-3. Signature of partner authorized to sign
+3. No separate signature is needed on the statement; the return itself is signed as usual
 
 ### Once Made, Election is Binding
 
 **Critical Point:**
 - Election applies to ALL future transfers and distributions
-- Cannot be revoked without IRS consent
+- Cannot be revoked without IRS consent (requested on Form 15254)
 - Applies to positive AND negative adjustments
 - Consider carefully before electing
 
-### Mandatory Adjustments (Section 743(d))
+### Mandatory Adjustments (Sections 743(d) and 734(d))
 
 **No Election Needed If:**
-- Partnership has "substantial built-in loss" (>$250,000)
-- Section 743(b) adjustment is mandatory
+- The partnership's property has a net built-in loss over $250,000, **or** the transferee would be allocated a loss over $250,000 on a hypothetical sale: the Section 743(b) adjustment is mandatory
+- A distribution would cause a downward adjustment over $250,000: the Section 734(b) adjustment is mandatory
 - Prevents loss trafficking
 
 ### Required Reporting
@@ -132,6 +134,7 @@ A Section 754 election allows a partnership to adjust the basis of partnership p
 |------|-------------|
 | Schedule K-1 | Report partner's share of basis adjustment |
 | Form 1065 | Report election and adjustments |
+| Transferee's written notice to partnership | Within 30 days of a purchase, or within 1 year of a partner's death |
 | Partner records | Track adjustments annually |
 
 ## Client Fit Criteria
@@ -202,16 +205,12 @@ A Section 754 election allows a partnership to adjust the basis of partnership p
 
    This election is effective for the taxable year
    ending [date] and all subsequent taxable years.
-
-   ___________________________
-   [Signature of authorized partner]
-   [Date]
    ```
 
 2. **Attach to Tax Return**
    - File with Form 1065
-   - For year of first qualifying event
-   - Or any subsequent year
+   - Timely filed for the year of the first event you want covered
+   - A later-year election covers only events in that year and after; it does not reach back
 
 3. **Document Calculations**
    - Basis adjustment computation
@@ -276,6 +275,8 @@ A Section 754 election allows a partnership to adjust the basis of partnership p
 
 **Total Adjustment:** $56,667 + $10,000 = $66,667 ✓
 
+*Simplification: equipment gain that is Section 1245 recapture belongs in the ordinary class, which changes the class split but not the total here.*
+
 **Result for Partner D:**
 - Building basis: $50,000 (1/3 of $150K) + $50,000 adj = $100,000
 - Equipment basis: $33,333 (1/3 of $100K) + $6,667 adj = $40,000
@@ -299,7 +300,9 @@ A Section 754 election allows a partnership to adjust the basis of partnership p
 | Building | $50,000 | 39 years | $1,282 |
 | Equipment | $6,667 | 5 years | $1,333 |
 
-**Tax Savings (37% rate):** ~$967/year additional depreciation
+*Straight-line for illustration. An upward Section 743(b) adjustment is depreciated as newly placed in service property. It may also qualify for bonus depreciation (100% if acquired after January 19, 2025) on purchased interests; interests received from a decedent do not qualify because the basis comes from Section 1014.*
+
+**Tax Savings (37% rate):** ~$968/year on $2,615 of additional depreciation
 
 ## Special Situations
 
@@ -314,9 +317,9 @@ A Section 754 election allows a partnership to adjust the basis of partnership p
 ### Substantial Built-in Loss
 
 **Mandatory Adjustment (No Election Needed):**
-- If transferee would have >$250,000 loss
+- If the partnership has a net built-in loss over $250,000, or the transferee would be allocated more than $250,000 of loss
 - Based on hypothetical sale of all assets
-- Applies to transfers after 10/22/2004
+- Partnership-level test applies to transfers after 10/22/2004; transferee-level test to transfers of interests after 12/31/2017
 - Cannot avoid with no election
 
 ### Hot Assets (Section 751)
@@ -347,7 +350,7 @@ Real Estate Partnership:
 - Accumulated depreciation: $1,500,000
 - Current basis: $2,500,000
 
-**Partner A dies, interest passes to son (Heir):**
+**Partner A dies, interest passes to son (Heir).** For simplicity the interest is valued at 25% of asset value with no land; in practice estates often claim valuation discounts, which shrink the step-up:
 
 ### Without Section 754 Election
 
@@ -364,7 +367,12 @@ Real Estate Partnership:
 | Share of basis | $625,000 |
 | Taxable gain | **$1,375,000** |
 
-**Tax on "phantom" gain:** $1,375,000 × 23.8% = **$327,250**
+**Tax on "phantom" gain:**
+- Unrecaptured Section 1250 gain: $375,000 (25% of $1,500,000 depreciation) × 28.8% = $108,000
+- Remaining gain: $1,000,000 × 23.8% = $238,000
+- **Total: $346,000**
+
+If the partnership then liquidates in the same year, the heir's $1,375,000 capital loss on the interest can offset the gain. If the partnership continues, that loss is deferred, possibly for many years.
 
 ### With Section 754 Election
 
@@ -387,7 +395,7 @@ Real Estate Partnership:
 | Effective basis | $2,000,000 |
 | **Taxable gain** | **$0** |
 
-**Tax Savings: $327,250**
+**Tax Savings: $346,000** (a timing benefit to the extent a later loss would have offset it)
 
 ### Additional Depreciation Benefit
 
@@ -395,9 +403,9 @@ Real Estate Partnership:
 | Item | Amount |
 |------|--------|
 | Adjustment to building | $1,375,000 |
-| Remaining life | 30 years |
-| Annual depreciation | $45,833 |
-| Tax savings (37%) | $16,958/year |
+| Recovery period (residential, new property for the step-up) | 27.5 years |
+| Annual depreciation | $50,000 |
+| Tax savings (37%) | $18,500/year, if the heir can use the deductions (passive loss limits apply) |
 
 ## Common Mistakes
 
@@ -429,8 +437,10 @@ Real Estate Partnership:
 - [Estate Planning Strategies](lifetime-gift-tax-strategies.md)
 - [Real Estate Professional Status](real-estate-professional-status.md)
 - [Cost Segregation](cost-segregation.md)
+- [Listed and Reportable Transactions](reportable-transactions.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
-*Section 754 Election is Irrevocable—Analyze Carefully Before Electing*
+*Last Updated: December 2026*
+*Section 754 Election Can Be Revoked Only With IRS Consent—Analyze Carefully Before Electing*

@@ -4,7 +4,11 @@
 
 A captive insurance company is a licensed insurance company owned by a business (or group of businesses) that insures the risks of its owner(s). Captive insurance allows businesses to deduct insurance premiums for risks that may be uninsurable or expensive in the commercial market, while building a reserve fund that may be accessed in the future.
 
+> **Aggressive-strategy warning.** Small "831(b)" or "micro-captive" arrangements are among the most litigated tax structures in the country. The IRS has won repeatedly in Tax Court, and many arrangements are **reportable transactions** that must be disclosed on Form 8886 even if you believe they are valid. See [IRS Scrutiny](#irs-scrutiny). Do not enter one because of the tax deduction, and get independent tax counsel who is not paid by the promoter.
+
 ## Key Benefits
+
+*These apply only if the arrangement is insurance for federal tax purposes and premiums reflect real risk.*
 
 - Tax deduction for insurance premiums paid
 - Coverage for risks not available commercially
@@ -16,18 +20,18 @@ A captive insurance company is a licensed insurance company owned by a business 
 ## Small Insurance Company Election (831(b))
 
 ### Overview
-- Premium income up to $2.80 million (2026 projected, indexed for inflation) can elect 831(b) status
+- Premium income up to $2.9 million (2026; $2.85 million in 2025, $3.0 million in 2027) can elect 831(b) status
 - Only investment income taxed (not underwriting profits)
-- Creates significant tax deferral opportunity
-- Popular structure for closely-held businesses
+- Creates tax deferral if the arrangement is respected
+- The captive cannot deduct underwriting losses while the election applies
 
 ### Key Features
 | Feature | 831(b) Captive | Regular Captive |
 |---------|---------------|-----------------|
-| Max Premiums | $2.80M (2026 projected) | Unlimited |
+| Max Premiums | $2.9M (2026) / $3.0M (2027) | Unlimited |
 | Taxed On | Investment income only | Underwriting + investment |
 | Complexity | Moderate | Higher |
-| IRS Scrutiny | High | Moderate |
+| IRS Scrutiny | Very high | Moderate |
 
 ## Effective Dates
 
@@ -37,9 +41,10 @@ A captive insurance company is a licensed insurance company owned by a business 
 | Premium Limit Increase to $2.2M | January 1, 2017 (PATH Act) | Active |
 | Annual Inflation Indexing | January 1, 2017 | Ongoing |
 | Diversification Requirement | December 18, 2015 | Active |
-| Notice 2016-66 Listed Transaction Reporting | November 1, 2016 | Active |
+| Notice 2016-66 (transaction of interest) | November 1, 2016 | Replaced by T.D. 10029 |
+| Final regulations, T.D. 10029 (Treas. Reg. 1.6011-10 and -11) | January 14, 2025 | Transaction-of-interest rule in effect; listed-transaction rule vacated by one court (below) |
 
-**2026 Tax Year**: The 831(b) premium limit is indexed for inflation. The projected 2026 limit is approximately $2.80 million (subject to IRS annual announcement). This strategy remains available but continues to face heightened IRS scrutiny.
+**Premium limits:** 2025 $2,850,000; 2026 $2,900,000; 2027 $3,000,000 ([Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf)). The limit is on net written premiums (or direct written premiums, if greater), and staying under it does not make the arrangement insurance.
 
 ## Requirements
 
@@ -50,14 +55,15 @@ A captive insurance company is a licensed insurance company owned by a business 
 - Professional management required
 
 ### Insurance Validity Requirements
-- **Risk Distribution**: Cover multiple unrelated risks
+- **Risk Distribution**: Enough independent exposures for the law of large numbers to work. Thinly capitalized premium "pools" have failed this test in court
 - **Risk Shifting**: Transfer risk to different entity
+- **Insurance in the commonly accepted sense**: Real policies, real claims handling, adequate capital
 - **Commonly Controlled Entities**: Need brother-sister arrangements
 - **Arm's Length Premiums**: Actuarially determined
 
 ### 831(b) Specific Requirements
-- Annual premiums not exceeding $2.65 million
-- Diversification requirement (no more than 20% from any one policyholder)
+- Annual premiums not exceeding the limit for the year ($2.9 million for 2026)
+- Diversification requirement (no more than 20% of premiums from any one policyholder), or the alternative test aimed at captives owned by the insured's heirs
 - Related party limitation rules
 - Must be properly licensed insurance company
 
@@ -214,11 +220,20 @@ A captive insurance company is a licensed insurance company owned by a business 
 - Actuarial support essential
 - Documentation critical
 
-### Aviva and Micro-Captive Cases
-- Multiple Tax Court cases against abusive structures
-- Micro-captive arrangements are listed transactions under Notice 2016-66
-- Penalties for reportable transactions (Form 8886 required)
-- Heightened disclosure requirements
+**Reportable transaction status (as of December 2026)** under [T.D. 10029](https://rsmus.com/insights/tax-alerts/2025/final-regulations-on-micro-captive-insurance.html):
+
+| Category | Trigger (related-party 831(b) captives) | Status |
+|---|---|---|
+| Listed transaction (Treas. Reg. 1.6011-10) | Loss ratio **under 30%** **and** a loan-back or similar financing | [Vacated April 15, 2026](https://www.captive.com/news/texas-court-partially-strikes-irs-micro-captive-rule) by a Texas federal court (*Drake Plastics*); the government [cross-appealed](https://www.mealeys.com/mealeys/articles/2493951/irs-cross-appeals-ruling-that-vacated-microcaptive-listed-transaction-rule) to the 5th Circuit |
+| Transaction of interest (Treas. Reg. 1.6011-11) | Loss ratio **under 60%** **or** financing | In effect; [upheld](https://www.captive.com/news/federal-court-upholds-irs-micro-captive-transactions-of-interest-rule), and the taxpayers appealed |
+
+- Disclosure is on Form 8886 with the return **and** a copy to the IRS Office of Tax Shelter Analysis. Penalties for not filing apply even if the tax treatment is correct (IRC Section 6707A)
+- Because the vacatur could be reversed, ask counsel about a protective filing
+- Prior participants who still have open years may also have to file
+
+### Micro-Captive Court Cases
+- The IRS has won most reported cases, starting with *Avrahami v. Commissioner*, 149 T.C. 144 (2017), and including *Syzygy* (T.C. Memo. 2019-34) and *Reserve Mechanical* (T.C. Memo. 2018-86, affirmed by the 10th Circuit)
+- Common reasons: no risk distribution, premiums set to hit the deduction target, few or no claims, money loaned back to owners
 
 ### Red Flags That Attract Audit
 - Premium-to-policy ratio analysis
@@ -226,6 +241,9 @@ A captive insurance company is a licensed insurance company owned by a business 
 - No claims ever paid
 - Circular cash flows
 - Unreasonable premium amounts
+- Premiums far above commercial rates for the same coverage
+- Loans from the captive to owners or affiliates
+- Policies for implausible or duplicate risks
 
 ### Compliance Costs
 - Annual actuarial fees ($15,000-$30,000)
@@ -243,16 +261,16 @@ A captive insurance company is a licensed insurance company owned by a business 
 ## Case Study
 
 ### Scenario
-ABC Construction, LLC generates $10 million annual revenue. Current commercial insurance: $250,000/year. Identified uninsured risks: $800,000 in potential exposures.
+ABC Construction, LLC generates $10 million annual revenue. Current commercial insurance: $250,000/year. A promoter proposes an 831(b) captive covering $800,000 of potential exposures for $400,000 a year.
 
-### Captive Structure
+### The Proposal
 
 **Formation**
 - 831(b) captive domiciled in Delaware
 - Initial capitalization: $300,000
 - Annual premiums: $400,000
 
-**Coverage Provided**
+**Coverage Proposed**
 | Risk | Annual Premium |
 |------|---------------:|
 | Construction defect | $120,000 |
@@ -263,28 +281,24 @@ ABC Construction, LLC generates $10 million annual revenue. Current commercial i
 | Key person | $30,000 |
 | **Total** | **$400,000** |
 
-### Tax Analysis
+### The Promoter's Math
 
-**Year 1**
-- Premium deduction to operating company: $400,000
+- Premium deduction: $400,000
 - Tax savings (37% + 5% state): $168,000
-- Captive investment income tax: ~$5,000
-- Net tax benefit: **$163,000**
+- Less captive tax on investment income: ~$5,000
+- Less running costs (management $25,000, actuarial $20,000, audit $12,000, legal $8,000): $65,000
+- **Claimed net annual benefit: ~$98,000**, or ~$490,000 over 5 years
 
-**Less: Ongoing Costs**
-- Captive management: $25,000
-- Actuarial: $20,000
-- Audit: $12,000
-- Legal/regulatory: $8,000
-- Total costs: $65,000
+### What the Pitch Leaves Out
 
-**Net Annual Benefit**: ~$98,000
+- **Price of the coverage:** $400,000 a year to insure $800,000 of exposure means the premium equals the full loss every two years. Few buyers would pay that to an unrelated insurer, and it is the kind of fact courts cite
+- **Exit tax:** surplus is taxed when distributed or on liquidation, so part of the savings is deferral
+- **If the deduction is disallowed:** $168,000 of tax a year is owed back, plus interest, plus a 20% penalty ($33,600 a year), or 40% ($67,200 a year) if an undisclosed transaction lacks economic substance. Over 5 years: $840,000 of tax plus $168,000-$336,000 of penalties, before interest and professional fees
+- **Disclosure:** with no claims paid, the loss ratio is under 60%, so Form 8886 is required
 
-**5-Year Projection**
-- Cumulative premiums paid: $2,000,000
-- Cumulative tax savings: ~$490,000
-- If no major claims, surplus accumulates
-- Potential distribution as dividends at lower rates
+### A Defensible Version
+
+Start with the insurance need. Get commercial quotes for the same coverage, have an independent actuary price the captive's policies, retain real risk, pay real claims, keep surplus out of loans to owners, and proceed only if the captive makes sense **without** the 831(b) benefit.
 
 ## Best Practices
 
@@ -316,14 +330,17 @@ ABC Construction, LLC generates $10 million annual revenue. Current commercial i
 - **IRC Section 162**: Premium deductibility
 - **IRC Section 832**: Insurance company income
 - **IRC Section 846**: Insurance reserves
-- **Notice 2016-66**: Listed transaction reporting
+- **Treas. Reg. 1.6011-10 and 1.6011-11 (T.D. 10029)**: Micro-captive listed transactions and transactions of interest
+- **IRC Section 6707A**: Penalty for failure to disclose a reportable transaction
 
 ## Related Strategies
 
 - [Entity Structuring](entity-structuring.md)
 - [Exit Planning](exit-planning.md)
 - [199A Maximization](199a-maximization.md)
+- [Listed and Reportable Transactions](reportable-transactions.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 11.27.25*
+*Last Updated: December 2026*

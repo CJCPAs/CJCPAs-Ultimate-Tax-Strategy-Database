@@ -6,7 +6,7 @@ Non-Qualified Deferred Compensation (NQDC) plans allow executives and key employ
 
 ## Key Benefits
 
-- Defer unlimited amounts of compensation
+- Defer amounts with no statutory cap (the plan sets its own limits)
 - Reduce current year taxable income
 - Tax-deferred growth on deferrals
 - Supplement qualified retirement savings
@@ -22,7 +22,7 @@ Non-Qualified Deferred Compensation (NQDC) plans allow executives and key employ
 ┌──────────────┐    Deferral     ┌──────────────────┐    Distribution    ┌──────────────┐
 │   Employee   │ ──────────────► │   NQDC Account   │ ─────────────────► │   Employee   │
 │  (Earns $1M) │   $200,000      │  (Bookkeeping)   │    At retirement   │  (Receives)  │
-│              │   Before tax    │  Grows tax-free  │    or termination  │   + Growth   │
+│              │   Before tax    │  Tax-deferred    │    or termination  │   + Growth   │
 └──────────────┘                 └──────────────────┘                    └──────────────┘
          │                                │                                      │
          │                                │                                      │
@@ -36,8 +36,8 @@ Non-Qualified Deferred Compensation (NQDC) plans allow executives and key employ
 
 | Feature | NQDC Plan | Qualified Plan (401k) |
 |---------|-----------|----------------------|
-| Contribution limits | None | $23,000 (2024) |
-| ERISA protection | No | Yes |
+| Contribution limits | None in the statute | $24,500 (2026), $25,500 (2027) in deferrals, plus catch-up |
+| ERISA protection | Mostly no (top-hat plans are exempt from funding, vesting and fiduciary rules) | Yes |
 | Employer deduction | When paid | When contributed |
 | Creditor protection | Limited | Strong |
 | Funding | Unfunded (general creditor) | Trust assets |
@@ -47,10 +47,11 @@ Non-Qualified Deferred Compensation (NQDC) plans allow executives and key employ
 
 ### The 409A Framework
 
-Section 409A, enacted in 2004, governs ALL nonqualified deferred compensation. Non-compliance triggers:
-- Immediate income inclusion
-- 20% penalty tax
-- Interest penalty (underpayment rate + 1%)
+Section 409A, enacted in 2004, governs most nonqualified deferred compensation (short-term deferrals, qualifying stock options and some severance are exempt). Non-compliance falls on the **employee** and triggers:
+- Immediate income inclusion of vested amounts
+- 20% additional federal tax
+- Interest at the underpayment rate + 1%
+- In California, a further 5% state tax
 
 ### Core 409A Requirements
 
@@ -59,7 +60,7 @@ Section 409A, enacted in 2004, governs ALL nonqualified deferred compensation. N
 | Compensation Type | Election Deadline |
 |-------------------|-------------------|
 | Salary | Before year begins |
-| Bonus (performance-based) | 6 months before period ends |
+| Bonus (performance-based, 12+ month period) | 6 months before period ends, while the amount is still uncertain |
 | Bonus (non-performance) | Before year begins |
 | Commissions | Before year begins |
 | First year of eligibility | Within 30 days (for services after election) |
@@ -74,12 +75,12 @@ Section 409A, enacted in 2004, governs ALL nonqualified deferred compensation. N
 
 **3. Subsequent Deferral Changes**
 - Must be made 12+ months before original payment date
-- Must delay payment by 5+ years (from original date)
-- Election must be made 12+ months before effective
+- Must delay payment by 5+ years (from original date; not required for death, disability or emergency)
+- Election cannot take effect for 12 months
 
 **4. Specified Employee Rule**
-- Top 50 officers by compensation
-- Key employees of public companies
+- Applies only if the employer's stock is publicly traded
+- Officers (up to 50) paid more than $235,000 for 2026 ($245,000 for 2027), 5% owners, and 1% owners paid over $150,000
 - Must wait 6 months after separation for payment
 - Applies to separation from service payments only
 
@@ -103,7 +104,7 @@ Section 409A, enacted in 2004, governs ALL nonqualified deferred compensation. N
 
 ### Bonus Deferral Plans
 - Defer annual or long-term bonuses
-- Performance-based: elect by June 30
+- Performance-based: elect by June 30 (calendar-year performance period)
 - Non-performance: elect before year begins
 - Can defer all or portion
 
@@ -163,6 +164,8 @@ Section 409A, enacted in 2004, governs ALL nonqualified deferred compensation. N
 3. Design investment options
 4. Establish distribution triggers and forms
 5. Address specified employee rules (if public)
+6. Limit eligibility to a select group of management or highly compensated employees, and file the one-time top-hat statement with the Department of Labor within 120 days of adoption. Missing either can subject the plan to full ERISA rules
+7. Tax-exempt and governmental employers: Section 457(b)/(f) rules apply too, and 457(f) amounts are taxed when vested
 
 **Phase 2: Documentation**
 1. Draft plan document (409A compliant)
@@ -204,9 +207,9 @@ Section 409A, enacted in 2004, governs ALL nonqualified deferred compensation. N
 **Example:**
 | Year | Scenario | Marginal Rate | Action |
 |------|----------|---------------|--------|
-| 2024 | Working, high income | 37% | Defer $200,000 |
-| 2025 | Working, high income | 37% | Defer $200,000 |
-| 2030 | Retired | 24% | Receive distributions |
+| 2027 | Working, high income | 37% | Defer $200,000 |
+| 2028 | Working, high income | 37% | Defer $200,000 |
+| 2033 | Retired | 24% | Receive distributions |
 
 **Savings**: $200,000 × (37% - 24%) × 2 years = $52,000
 
@@ -215,21 +218,18 @@ Section 409A, enacted in 2004, governs ALL nonqualified deferred compensation. N
 **High-Tax to Low-Tax State:**
 - Work in CA (13.3% state tax), defer compensation
 - Retire to FL (0% state tax)
-- Receive distributions tax-free (state level)
+- Receive distributions free of state tax, **if the payout form qualifies**
 
-**Caution**: Some states have "source" rules that may tax deferred comp based on where earned.
+**Caution**: The state where you earned the pay can tax it after you move unless federal law blocks it. Under 4 U.S.C. 114, the protected forms are substantially equal payments over life or life expectancy, or **over at least 10 years**, and payments from excess benefit plans after retirement. A lump sum or five-year payout can still be taxed by California or New York.
 
 ### Strategy 3: Social Security Optimization
 
-**Defer to Reduce Current FICA:**
-- Social Security wage base: $168,600 (2024)
-- Deferring salary above base = no SS savings
-- But Medicare tax (2.35%) still applies
-
-**Defer to Increase Benefits:**
-- Lower current wages = lower SS benefits
-- Consider trade-off
-- Model impact on lifetime benefits
+**Deferral does not avoid FICA. It changes when FICA applies (Section 3121(v)(2)):**
+- Deferred pay is FICA wages when earned or vested, whichever is later, even though income tax waits
+- Social Security wage base: $184,500 (2026), $192,300 (2027). An executive already above the base owes only Medicare tax on the deferral (1.45% plus the 0.9% additional tax)
+- Amounts taxed under this rule, **and the later growth on them, are not taxed for FICA again** when paid
+- Because deferrals still count as FICA wages, they do not reduce Social Security benefits
+- If the employer misses this timing, the whole payout, growth included, can become FICA wages. Ask payroll to confirm it was applied
 
 ### Strategy 4: Estate Planning Integration
 
@@ -257,8 +257,7 @@ Section 409A, enacted in 2004, governs ALL nonqualified deferred compensation. N
 
 ### 409A Compliance Risk
 - 20% penalty + interest is severe
-- Documentary failures can be corrected
-- Operational failures more problematic
+- Some documentary and operational failures can be corrected, with less relief the later they are found
 - Annual compliance review recommended
 
 ### Tax Rate Risk
@@ -286,13 +285,13 @@ Jennifer, age 50, is a senior executive at a Fortune 500 company:
 - Base salary: $600,000
 - Annual bonus: $400,000
 - Total compensation: $1,000,000
-- Current tax bracket: 37% federal + 9.3% state = 46.3%
+- Assumed marginal rate: 37% federal + 9.3% state = 46.3% (California's rate is higher than 9.3% at this income, so this is conservative)
 
 She plans to retire at age 62 and move from California to Texas.
 
 ### Current Situation (No NQDC)
-- Annual federal/state tax on full income: ~$400,000
-- Maxing 401(k): $30,500 (with catch-up)
+- Annual federal/state tax on full income: roughly $400,000 (estimate)
+- Maxing 401(k): $32,500 for 2026 ($24,500 + $8,000 catch-up, which must be Roth at her pay level; [IRS](https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500)); $34,000 for 2027 ([IRS](https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500))
 - Limited ability to reduce current taxes
 
 ### With NQDC Strategy
@@ -305,44 +304,45 @@ She plans to retire at age 62 and move from California to Texas.
 | **Total** | **$300,000** | **$138,900/year** |
 
 **12-Year Accumulation (ages 50-62):**
-- Total deferrals: $3,600,000
-- Assumed growth (6%): ~$2,100,000
-- Account balance at 62: ~$5,700,000
+- Total deferrals: $3,600,000 (12 year-end deferrals of $300,000)
+- Assumed growth (6%): about $1,461,000
+- Account balance at 62: about $5,061,000
 
-**Distribution Phase:**
-- 15-year installments: ~$450,000/year
-- Texas resident: 0% state tax
-- Federal tax (24% bracket): ~$108,000/year
-- Medicare IRMAA: Managed through installment sizing
+**Distribution Phase (balance keeps earning 6%):**
+- 15-year level installments: about $521,000/year
+- Texas has no state income tax, and California is blocked from taxing the payments because they are level and run at least 10 years (4 U.S.C. 114)
+- Federal tax: about $109,000/year (about 21% of each payment), if she files jointly, takes the standard deduction, has no other income, and 2026 brackets apply. Social Security, a pension or investment income would raise this
+- Medicare IRMAA: payments of this size put her in an upper IRMAA tier once she is on Medicare
 
-### Tax Savings Analysis
+### Comparison With Taking the Cash
 
-| Without NQDC | With NQDC |
-|--------------|-----------|
-| Tax on $3.6M earned: $1,666,800 | Tax on $3.6M distributed: $864,000 |
-| Tax on growth: ~$500,000 | Tax on growth: ~$500,000 |
-| **Total tax**: ~$2,166,800 | **Total tax**: ~$1,364,000 |
-| | **Savings**: ~$802,800 |
+| Item | Without NQDC | With NQDC |
+|--------------|-----------|-----------|
+| Invested each year | $161,100 (after 46.3% tax) | $300,000 |
+| Yearly return kept | 4.01% while in California (growth taxed at 33.1%) | 6% (tax deferred) |
+| Value at age 62 | about $2,423,000, already taxed | about $5,061,000, not yet taxed |
+| Level spending for 15 years, after tax | about $227,000/year | about $412,000/year |
+
+If her payout rate were 37% instead of 21%, the NQDC figure would be about $328,000/year. The advantage comes from three things: a lower rate at payout, leaving California, and untaxed growth. It disappears if the employer fails, because she is an unsecured creditor for the whole balance.
 
 ### Risks Acknowledged
 - Employer bankruptcy risk (mitigated by company size/stability)
 - Tax rate increases (hedged by partial current taxation)
-- State sourcing rules (verify Texas won't tax CA-earned income)
+- State sourcing rules (California is the state to check, since the pay was earned there; keep the 10-year-or-longer installment form)
 
 ## Document Correction Programs
 
 ### IRS Correction Programs
 
-**Documentary Failures:**
-- Self-correction available if corrected by end of year
-- Can cure most plan document defects
-- Must act before IRS discovery
+**Documentary Failures (Notice 2010-6):**
+- Many plan document defects can be amended, some with partial income inclusion
+- Generally not available once the plan or participant is under examination for the issue
 
-**Operational Failures:**
-- More complex correction required
-- May require including income
-- Penalty relief may be available
-- Section 409A(a) income inclusion may be required
+**Operational Failures (Notice 2008-113):**
+- Full relief for many errors fixed in the same tax year
+- Relief narrows for errors fixed in the next one or two years
+- Later corrections may require income inclusion and some of the 20% tax
+- The employer and employee may both need to attach statements
 
 ### Common 409A Pitfalls
 
@@ -359,9 +359,10 @@ She plans to retire at age 62 and move from California to Texas.
 - **IRC Section 3121**: FICA wage definition
 - **IRC Section 451**: Year of income inclusion
 - **Treas. Reg. 1.409A-1 through 1.409A-6**: Detailed 409A regulations
-- **Notice 2008-113**: Documentary correction program
-- **Notice 2010-6**: Operational correction program
-- **Notice 2010-80**: Income inclusion rules
+- **Notice 2008-113**: Operational failure correction
+- **Notice 2010-6**: Documentary failure correction
+- **Notice 2010-80**: Changes to both correction notices
+- **4 U.S.C. 114**: Limits on state taxation of former residents' retirement income
 
 ## Related Strategies
 
@@ -370,7 +371,8 @@ She plans to retire at age 62 and move from California to Texas.
 - [RSUs](rsus.md)
 - [Exit Planning](exit-planning.md)
 - [State Tax Residency](state-tax-residency.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*

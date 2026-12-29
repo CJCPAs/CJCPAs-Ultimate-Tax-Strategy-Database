@@ -2,23 +2,31 @@
 
 ## Overview
 
-The Inflation Reduction Act of 2022 (IRA) dramatically expanded and extended energy tax credits, creating unprecedented opportunities for businesses and individuals to reduce tax liability through clean energy investments. These credits are now available through at least 2032, with many provisions potentially lasting until 2050 based on emission reduction targets.
+The Inflation Reduction Act of 2022 (IRA) expanded energy tax credits, but the **OBBBA (P.L. 119-21, July 4, 2025) ended most of them early**. As of December 2026, homeowners and vehicle buyers generally cannot earn new credits. Business solar and wind projects that had not begun construction by July 4, 2026 qualify only if placed in service by December 31, 2027. This page is now mainly for projects that met a deadline, carryforwards, amended returns, and technologies that still qualify.
 
 ## Effective Dates & Key Law Changes
 
-| Credit | Pre-IRA | Post-IRA (2023+) | Duration |
-|--------|---------|-----------------|----------|
-| Solar ITC | 26% (declining) | 30% base | Through 2032+ |
-| Wind PTC | Expiring | $0.0275/kWh (2024) | Through 2032+ |
-| Residential Clean Energy | 26% | 30% | Through 2032 |
-| Clean Vehicle | $7,500 max | $7,500 (new rules) | Through 2032 |
-| Energy Efficient Home | $2,000 max | $3,200 max | Permanent |
-| Commercial EV | 10% | 30% | Through 2032 |
-| Section 45X Manufacturing | None | New credit | Through 2032 |
+| Credit | Last Qualifying Date | Status, December 2026 |
+|--------|---------|----------|
+| 25C home efficiency | Placed in service by December 31, 2025 | **Ended** |
+| 25D residential solar, battery, geothermal | Installation complete by December 31, 2025 | **Ended** (unused credit carries forward) |
+| 30D new / 25E used / 45W commercial vehicles | Acquired by September 30, 2025 | **Ended** |
+| 30C charging equipment | Placed in service by June 30, 2026 | **Ended** |
+| 45L new energy-efficient homes | Acquired by buyer or lessee by June 30, 2026 | **Ended** |
+| 179D commercial building deduction | Construction begun by June 30, 2026 | Ended for new projects |
+| 48E / 45Y **wind and solar** | Construction begun by July 4, 2026; otherwise placed in service by December 31, 2027 | Closing |
+| 48E / 45Y storage, geothermal, nuclear, hydropower, fuel cells | Construction begun through 2033, then phase-down | Open, with foreign-entity limits |
+| 45X manufacturing | Phases out by component | Open; wind components end after 2027 |
 
-**2026 Note:** Unlike TCJA provisions, IRA energy credits are NOT sunsetting. They remain through 2032 (or longer based on emission targets).
+Sources: [IRS FAQ FS-2025-05](https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb), [RSM summary](https://rsmus.com/insights/services/business-tax/obbba-tax-clean-energy.html).
 
-## Investment Tax Credit (ITC) - Section 48
+**Beginning of construction is unsettled.** Notice 2025-42, which removed the 5% cost safe harbor for most wind and solar, was [vacated by a D.C. federal court on June 6, 2026](https://www.hklaw.com/en/insights/publications/2026/06/court-vacates-irs-notice-2025-42). Get counsel's opinion before relying on a start date.
+
+**Foreign-entity rules.** Projects beginning construction after 2025 must pass material-assistance limits on components from certain foreign entities. See [Notice 2026-15](https://www.irs.gov/pub/irs-drop/n-26-15.pdf).
+
+## Investment Tax Credit (ITC) - Sections 48 and 48E
+
+*Section 48 covers projects that began construction before 2025. Section 48E covers projects placed in service after 2024 that are not under Section 48. The rates below are similar under both.*
 
 ### Base Credit Rates
 
@@ -50,7 +58,7 @@ The Inflation Reduction Act of 2022 (IRA) dramatically expanded and extended ene
 
 **Prevailing Wage Requirements:**
 - Pay Department of Labor prevailing wage rates
-- During construction AND for 5 years after placed in service
+- During construction AND for 5 years after placed in service (ITC) or 10 years (PTC)
 - Applies to all laborers and mechanics
 - Cure period available for good faith errors
 
@@ -76,20 +84,15 @@ The Inflation Reduction Act of 2022 (IRA) dramatically expanded and extended ene
 | PWA + Energy Community | 40% | $800,000 |
 | PWA + Domestic + Energy | 50% | $1,000,000 |
 
-## Production Tax Credit (PTC) - Section 45
+## Production Tax Credit (PTC) - Sections 45 and 45Y
 
-### Base Credit Rates (2024)
+### Approximate Credit Rates
 
-| Technology | Base Credit | Bonus Credit |
+| Technology | Base Credit | With Prevailing Wage and Apprenticeship |
 |------------|-------------|--------------|
-| Wind | $0.55/kWh | $2.75/kWh |
-| Solar (if elected) | $0.55/kWh | $2.75/kWh |
-| Geothermal | $0.55/kWh | $2.75/kWh |
-| Closed-loop biomass | $0.55/kWh | $2.75/kWh |
-| Hydropower | $0.55/kWh | $2.75/kWh |
-| Marine/hydrokinetic | $0.55/kWh | $2.75/kWh |
+| Wind, solar, geothermal, closed-loop biomass, and most others | about 0.55-0.6 **cents**/kWh | about 2.75-3 **cents**/kWh |
 
-*Credits indexed annually for inflation
+*Rates are in cents, not dollars, and are indexed each year. Use the rate in the current Form 8835 instructions.*
 
 ### ITC vs. PTC Election
 
@@ -107,18 +110,18 @@ The Inflation Reduction Act of 2022 (IRA) dramatically expanded and extended ene
 - Wind: Often PTC better
 - Depends on production estimates
 
-## Residential Clean Energy Credit (Section 25D)
+## Residential Clean Energy Credit (Section 25D): Ended December 31, 2025
 
 ### Credit Rates
 
-| Year | Credit Rate |
+| Installation Completed | Credit Rate |
 |------|-------------|
-| 2022-2032 | 30% |
-| 2033 | 26% |
-| 2034 | 22% |
-| 2035+ | Expires |
+| 2022 through December 31, 2025 | 30% |
+| **After December 31, 2025** | **0%** |
 
-### Eligible Expenditures
+Paying a deposit in 2025 is not enough; installation had to be finished by December 31, 2025. Beware of sales pitches that still quote a 30% homeowner credit.
+
+### Eligible Expenditures (installed by December 31, 2025)
 
 | Item | Eligible? | Credit |
 |------|-----------|--------|
@@ -131,7 +134,7 @@ The Inflation Reduction Act of 2022 (IRA) dramatically expanded and extended ene
 
 ### Example Calculation
 
-**Homeowner installs:**
+**Homeowner who finished installation in 2025:**
 | Item | Cost | Credit (30%) |
 |------|------|--------------|
 | Solar panels | $25,000 | $7,500 |
@@ -139,21 +142,23 @@ The Inflation Reduction Act of 2022 (IRA) dramatically expanded and extended ene
 | Installation | $5,000 | $1,500 |
 | **Total** | **$40,000** | **$12,000** |
 
-**Carryforward:** Unused credit carries forward to future years
+**Carryforward:** Unused 25D credit from 2025 or earlier carries forward to later years on Form 5695
 
-## Clean Vehicle Credits (Section 30D & 45W)
+## Clean Vehicle Credits (Sections 30D, 25E & 45W): Ended for Vehicles Acquired After September 30, 2025
+
+*A vehicle counts as acquired by that date if there was a binding written contract and a payment by September 30, 2025, even if delivery came later. The rules below apply to those vehicles.*
 
 ### New Clean Vehicle Credit (Section 30D)
 
-**Credit Amount:** Up to $7,500
+**Credit Amount:** Up to $7,500, with final assembly in North America required for any credit
 
 **Two Components:**
 | Component | Amount | Requirement |
 |-----------|--------|-------------|
-| Battery | $3,750 | Critical minerals from US/FTA |
-| Assembly | $3,750 | Final assembly in North America |
+| Critical minerals | $3,750 | Share extracted or processed in the US or an FTA country |
+| Battery components | $3,750 | Share manufactured or assembled in North America |
 
-**Income Limitations:**
+**Income Limitations (current or prior year, whichever is lower):**
 | Filing Status | AGI Limit |
 |---------------|-----------|
 | Single | $150,000 |
@@ -179,14 +184,14 @@ The Inflation Reduction Act of 2022 (IRA) dramatically expanded and extended ene
 **Credit Amount:**
 | Vehicle Type | Credit |
 |--------------|--------|
-| <14,000 lbs GVW | Lesser of $7,500 or 15% of cost |
-| ≥14,000 lbs GVW | Lesser of $40,000 or 15% of cost |
+| <14,000 lbs GVW | Up to $7,500: 15% of cost (30% if not gas or diesel powered), or incremental cost if less |
+| ≥14,000 lbs GVW | Up to $40,000: same percentages |
 
 **No income limits for businesses**
 
-## Energy Efficient Home Credit (Section 25C)
+## Energy Efficient Home Credit (Section 25C): Ended December 31, 2025
 
-### Annual Credit Limits (2023+)
+### Annual Credit Limits (2023-2025)
 
 | Category | Annual Limit |
 |----------|-------------|
@@ -204,10 +209,12 @@ The Inflation Reduction Act of 2022 (IRA) dramatically expanded and extended ene
 | Central A/C | 30% | $600 |
 | Furnace/boiler | 30% | $600 |
 | Windows | 30% | $600 |
-| Doors (exterior) | 30% | $500 |
+| Doors (exterior) | 30% | $250 each, $500 total |
 | Insulation | 30% | $1,200 (combined) |
 | Electrical panel upgrade | 30% | $600 |
 | Home energy audit | 30% | $150 |
+
+*No carryforward: 25C credit not used in the year placed in service is lost. A missed 2023-2025 credit can be claimed on an amended return within the normal refund period.*
 
 ## Transferability & Direct Pay
 
@@ -231,7 +238,9 @@ The Inflation Reduction Act of 2022 (IRA) dramatically expanded and extended ene
 - Any eligible taxpayer
 - Sell credit for cash
 - Buyer uses credit against their liability
-- Typically 85-95 cents per dollar
+- Pricing is set by the market and is below face value
+- Credits cannot be sold to certain prohibited foreign entities
+- The IRS can recapture excess credits from the **buyer**, plus 20%, so buyers need due diligence and indemnities
 
 **Process:**
 1. Complete project
@@ -252,7 +261,7 @@ The Inflation Reduction Act of 2022 (IRA) dramatically expanded and extended ene
 | Suitable property | Roof, land, etc. |
 | Cash/financing available | Upfront investment |
 
-### Residential Credit Candidates
+### Residential Credit Candidates (2025 and Earlier Installations)
 
 | Characteristic | Benefit |
 |----------------|---------|
@@ -262,9 +271,12 @@ The Inflation Reduction Act of 2022 (IRA) dramatically expanded and extended ene
 | High energy costs | Additional ROI |
 | Sufficient income | Finance investment |
 
+### Investor Caution
+Solar credit and "tax equity" deals sold to individuals are usually **passive activities**. Passive credits offset only tax on passive income, so a W-2 earner may get no current benefit. Inflated equipment prices and guaranteed-credit pitches are audit triggers.
+
 ## Planning Strategies
 
-### Strategy 1: Stack Multiple Credits
+### Strategy 1: Stack Multiple Credits (Qualifying Projects)
 
 **Example Commercial Building:**
 | Credit | Amount |
@@ -274,7 +286,7 @@ The Inflation Reduction Act of 2022 (IRA) dramatically expanded and extended ene
 | Domestic content bonus (+10%) | $100,000 |
 | **Total Credit** | **$500,000** |
 
-On $1,000,000 solar installation = **50% credit**
+On $1,000,000 solar installation = **50% credit**, if construction began by July 4, 2026 or the project is in service by December 31, 2027
 
 ### Strategy 2: Pair with Depreciation
 
@@ -284,14 +296,14 @@ On $1,000,000 solar installation = **50% credit**
 | Cost | $1,000,000 |
 | ITC (30%) | ($300,000) credit |
 | Basis for depreciation | $850,000* |
-| Bonus depreciation (60% in 2024) | $510,000 deduction |
+| Bonus depreciation (100% if acquired after January 19, 2025) | $850,000 deduction |
 
-*Basis reduced by 50% of ITC
+*Basis reduced by 50% of ITC. Confirm the recovery period: the OBBBA changed five-year treatment for some energy property that began construction after 2024.*
 
-**Combined Year 1 Benefit:**
+**Combined Year 1 Benefit (owner can use both in full):**
 - $300,000 credit
-- $510,000 × 37% = $188,700 tax savings
-- **Total: ~$488,700 benefit**
+- $850,000 × 37% = $314,500 tax savings
+- **Total: ~$614,500 benefit**
 
 ### Strategy 3: Credit Transfer
 
@@ -299,32 +311,27 @@ On $1,000,000 solar installation = **50% credit**
 1. Complete qualifying project
 2. Register transfer with IRS
 3. Sell credit to third party
-4. Receive 85-95% of credit value in cash
+4. Receive cash at a negotiated discount
 
 **Example:**
 - $100,000 credit earned
 - Sell at 90 cents
 - Receive $90,000 cash
 
-### Strategy 4: Time Projects for Maximum Bonus
+### Strategy 4: Work Backward from the Deadlines
 
-**Bonus Depreciation Schedule:**
-| Year | Bonus Depreciation |
+| Project Status (December 2026) | What to Do |
 |------|-------------------|
-| 2024 | 60% |
-| 2025 | 40% |
-| 2026 | 20% |
-| 2027+ | 0% |
+| Solar or wind, construction begun by July 4, 2026 | Document physical work and keep continuous progress |
+| Solar or wind, not begun by July 4, 2026 | Must be **placed in service by December 31, 2027**; build schedule slack |
+| Storage, geothermal, and other 48E/45Y technologies | Still open; test foreign-entity rules before ordering equipment |
+| 179D building, construction begun by June 30, 2026 | Deduction claimed when placed in service |
 
-**Strategy:** Complete energy projects in 2024-2025 for best combined benefit
+### Strategy 5: Residential Clean-Up
 
-### Strategy 5: Residential Credit Stacking
-
-**Annual Strategy:**
-- 2024: Heat pump + battery ($5,000+ credit)
-- 2025: Windows + insulation ($1,800 credit)
-- 2026: Solar installation ($7,500+ credit)
-- Each year maximizes annual limits
+- File Form 5695 for work finished by December 31, 2025, and carry forward unused 25D credit
+- Review 2023-2025 returns for missed 25C credits
+- For 2026 and later, check **state and utility** programs instead; there is no federal homeowner credit
 
 ## Case Study
 
@@ -334,8 +341,9 @@ On $1,000,000 solar installation = **50% credit**
 - Installing 500 kW solar array
 - Cost: $1,250,000
 - Energy community location
-- Will meet PWA requirements
-- 35% marginal tax rate
+- Construction began before July 4, 2026
+- Under 1 MW, so exempt from PWA and eligible for the 30% rate
+- Pass-through owner, 35% marginal tax rate, active in the business with enough tax to use the credit
 
 ### Credit Calculation
 
@@ -352,18 +360,18 @@ On $1,000,000 solar installation = **50% credit**
 | Cost | | $1,250,000 |
 | Less: 50% of ITC | $500,000 × 50% | ($250,000) |
 | Depreciable Basis | | $1,000,000 |
-| Bonus Depreciation (60%) | $1,000,000 × 60% | $600,000 |
-| Year 1 Tax Savings | $600,000 × 35% | $210,000 |
+| Bonus Depreciation (100%) | $1,000,000 × 100% | $1,000,000 |
+| Year 1 Tax Savings | $1,000,000 × 35% | $350,000 |
 
 ### Total Year 1 Benefit
 
 | Benefit | Amount |
 |---------|--------|
 | ITC | $500,000 |
-| Depreciation tax savings | $210,000 |
-| **Total Year 1** | **$710,000** |
+| Depreciation tax savings | $350,000 |
+| **Total Year 1** | **$850,000** |
 
-**Effective Cost:** $1,250,000 - $710,000 = **$540,000** (57% reduction)
+**Effective Cost:** $1,250,000 - $850,000 = **$400,000** (68% reduction). If the same project started after July 4, 2026 and missed the December 31, 2027 in-service date, the credit would be **$0**.
 
 ## Common Mistakes
 
@@ -374,12 +382,12 @@ On $1,000,000 solar installation = **50% credit**
 | Insufficient tax liability | Unused credit | Consider transfer |
 | Missing registration | Cannot transfer | Register timely |
 | Recapture on sale | Credit clawback | Plan holding period |
-| Wrong vehicle requirements | No credit | Verify before purchase |
+| Assuming a pre-OBBBA credit still exists | No credit | Check the deadline table first |
 
 ## Key Tax Code References
 
-- **IRC Section 48**: Investment Tax Credit
-- **IRC Section 45**: Production Tax Credit
+- **IRC Sections 48 and 48E**: Investment Tax Credit
+- **IRC Sections 45 and 45Y**: Production Tax Credit
 - **IRC Section 25D**: Residential Clean Energy
 - **IRC Section 30D**: Clean Vehicle Credit
 - **IRC Section 45W**: Commercial Clean Vehicle
@@ -394,8 +402,11 @@ On $1,000,000 solar installation = **50% credit**
 - [Cost Segregation](cost-segregation.md)
 - [Oil & Gas Tax Incentives](oil-gas-tax-incentives.md)
 - [Real Estate Professional Status](real-estate-professional-status.md)
+- [Passive Activity Rules](passive-activity-rules.md)
+- [Listed and Reportable Transactions](reportable-transactions.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
-*IRA Credits Extended Through 2032—Major Planning Opportunity*
+*Last Updated: December 2026*
+*Most Residential and Vehicle Credits Have Ended: Check the Deadline Table*
