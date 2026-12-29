@@ -54,7 +54,7 @@ A Grantor Retained Annuity Trust (GRAT) is an irrevocable trust that allows a gr
 | December 2026 | 6.0% |
 | January 2027 | 6.0% |
 
-*The rate is 120% of the federal mid-term rate, rounded to the nearest 0.2%, and changes monthly. Sources: [IRS prior-year rates](https://www.irs.gov/Businesses/Small-Businesses-&-Self-Employed/Section-7520-Interest-Rates-for-Prior-Years); [Rev. Rul. 2027-2 summary](https://www.crowdfundedwealth.com/articles/applicable-federal-rate-afr-2027).*
+*The rate is 120% of the federal mid-term rate, rounded to the nearest 0.2%, and changes monthly. Sources: [IRS prior-year rates](https://www.irs.gov/Businesses/Small-Businesses-&-Self-Employed/Section-7520-Interest-Rates-for-Prior-Years); [Rev. Rul. 2027-2](https://www.irs.gov/pub/irs-drop/rr-27-02.pdf).*
 
 *The examples below use an illustrative 5.0%. At 6.0% the hurdle is higher and the remainder smaller.*
 

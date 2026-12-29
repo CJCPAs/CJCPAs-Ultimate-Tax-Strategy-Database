@@ -2,7 +2,7 @@
 
 ## Overview
 
-One page for the indexed federal amounts the strategy documents rely on. Use the column for the **tax year of the transaction**, not the year you file. Figures were compiled in December 2026 from IRS and SSA releases and published summaries. Follow the link next to a table before relying on a number, because figures can be corrected or changed by new law.
+One page for the indexed federal amounts the strategy documents rely on. Use the column for the **tax year of the transaction**, not the year you file. The IRS amounts were checked against the revenue procedures, notices and form instructions in December 2026. The Social Security, Medicare, SALT, and GILTI/FDII/BEAT figures come from the sources linked next to them and were not rechecked that way. Follow the link before relying on a number, because figures can be corrected or changed by new law.
 
 Main sources: [Rev. Proc. 2024-40](https://www.irs.gov/pub/irs-drop/rp-24-40.pdf) (2025), [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) (2026, and OBBBA changes to 2025), [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf) (2027), [P.L. 119-21](https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.pdf) (OBBBA).
 
@@ -32,7 +32,7 @@ Rates of 10, 12, 22, 24, 32, 35 and 37% are permanent. The table shows the **top
 | 35% ends (37% above) | $751,600 | $768,700 | $793,650 |
 | Child tax credit (refundable part) | $2,200 ($1,700) | $2,200 ($1,700) | $2,300 ($1,800) |
 
-Also see: [Tax Foundation 2026 brackets](https://taxfoundation.org/data/all/federal/2026-tax-brackets/), [IRS 2027 release](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts), [Thomson Reuters 2027 figures](https://tax.thomsonreuters.com/news/key-2027-figures-calculated-by-thomson-reuters-checkpoint-based-on-inflation-data-now-available/) (extra standard deduction). 2025 bracket tops below the 35% line and 2026 joint figures computed as twice the single amount should be confirmed against the revenue procedures.
+Also see: [Tax Foundation 2026 brackets](https://taxfoundation.org/data/all/federal/2026-tax-brackets/), [IRS 2027 release](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts), [Thomson Reuters 2027 figures](https://tax.thomsonreuters.com/news/key-2027-figures-calculated-by-thomson-reuters-checkpoint-based-on-inflation-data-now-available/) (extra standard deduction).
 
 ## Capital Gains and NIIT
 
@@ -97,7 +97,7 @@ The SALT cap is $41,212 for 2028 and $41,624 for 2029, then $10,000 from 2030.
 | Form 1099-NEC and most 1099-MISC threshold | $600 | $2,000 | $2,100 |
 | Business mileage, cents | 70 | 72.5 (Jan-Jun), 76 (Jul-Dec) | 76.5 |
 
-Sources: revenue procedures above; [Form 4562 instructions](https://www.irs.gov/instructions/i4562); [Form 8995-A instructions](https://www.irs.gov/pub/irs-pdf/i8995a.pdf); [2027 QSBS limits](https://www.hklaw.com/en/insights/publications/2026/11/irs-releases-2027-inflation-adjustments-to-section-1202-qsbs-limits); [excess business loss table](https://www.taxnotes.com/research/federal/reference-tables/threshold-excess-business-loss/2zdpt); [Publication 15](https://www.irs.gov/publications/p15) (1099 threshold); [2027 mileage](https://www.irs.gov/pub/irs-drop/n-27-02.pdf) and [2026 mid-year change](https://www.irs.gov/irb/2026-29_irb). The 2027 QBI upper limits are computed. Section 448(c) uses average receipts for the **three prior years**, and a business exactly at the limit passes.
+Sources: revenue procedures above; [Form 4562 instructions](https://www.irs.gov/instructions/i4562); [Form 8995-A instructions](https://www.irs.gov/pub/irs-pdf/i8995a.pdf); [Publication 15](https://www.irs.gov/publications/p15) (1099 threshold); [2027 mileage](https://www.irs.gov/pub/irs-drop/n-27-02.pdf) and [2026 mid-year change](https://www.irs.gov/irb/2026-29_irb). Section 448(c) uses average receipts for the **three prior years**, and a business exactly at the limit passes.
 
 ## Retirement Plans
 
@@ -128,7 +128,7 @@ Sources: IRS releases for [2026](https://www.irs.gov/newsroom/401k-limit-increas
 | Dependent care FSA | $5,000 | $7,500 | $7,500 |
 | Parking or transit, per month | $325 | $340 | $350 |
 
-Sources: [2026 HSA](https://taxnews.ey.com/news/2025-1435-irs-releases-health-savings-account-limits-for-2026), [2027 HSA](https://healthcosttools.com/blog-irs-2027-hsa-hdhp-limits-rev-proc-2026-24.html), [2027 FSA](https://www.crowdfundedwealth.com/articles/health-fsa-2027-limit-3500-carryover-700-dependent-care-qsehra-rev-proc-2026-35).
+Sources: HSA and HDHP, [Rev. Proc. 2024-25](https://www.irs.gov/pub/irs-drop/rp-24-25.pdf) (2025), [Rev. Proc. 2025-19](https://www.irs.gov/pub/irs-drop/rp-25-19.pdf) (2026), [Rev. Proc. 2026-24](https://www.irs.gov/pub/irs-drop/rp-26-24.pdf) (2027); FSA and transit, the revenue procedures at the top of this page.
 
 ## Social Security and Medicare
 
@@ -149,7 +149,6 @@ Sources: [SSA wage base](https://www.ssa.gov/oact/cola/cbb.html), [CMS 2025](htt
 | Gifts to a non-citizen spouse | $190,000 | $194,000 | $201,000 |
 | Trust and estate income taxed at 37% above | $15,650 | $16,000 | $16,500 |
 
-The 2025 non-citizen spouse amount was not confirmed in the sources used; check Rev. Proc. 2024-40.
 
 ## International
 
@@ -179,7 +178,7 @@ These stay the same each year unless Congress acts:
 ## Interest Rates
 
 - Section 7520 rate: 6.00% for December 2026 and January 2027
-- Applicable federal rates, January 2027 (Rev. Rul. 2027-2): short-term 4.71%, mid-term 4.91%, long-term 5.36%. [Summary](https://www.crowdfundedwealth.com/articles/applicable-federal-rate-afr-2027)
+- Applicable federal rates, January 2027 (Rev. Rul. 2027-2): short-term 4.71%, mid-term 4.91%, long-term 5.36%. [Rev. Rul. 2027-2](https://www.irs.gov/pub/irs-drop/rr-27-02.pdf)
 - IRS underpayment rate, individuals: 7% for the fourth quarter of 2026, 8% for the first quarter of 2027. [IRS](https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027)
 
 ## Related Strategies

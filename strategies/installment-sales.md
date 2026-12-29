@@ -316,7 +316,7 @@ Promoters offer to route a sale through an intermediary that gives you a long-te
 - On deferred tax attributable to obligations over $5M
 - Interest rate = Section 6621 underpayment rate for the month the year ends (7% for Q4 2026; [8% for Q1 2027](https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027))
 - Reported annually while the obligation is outstanding
-- Source: [IRS practice unit](https://www.irs.gov/pub/fatca/int_practice_units/interest-on-deferred-tax-liability.pdf)
+- Source, with a worked example: [IRS Publication 537](https://www.irs.gov/publications/p537)
 
 **Planning:** Sales closed in different tax years, or notes held by separate owners, are tested separately. Splitting one sale artificially does not work
 

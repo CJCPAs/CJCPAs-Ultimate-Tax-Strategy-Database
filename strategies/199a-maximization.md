@@ -52,7 +52,7 @@ The 20%-of-taxable-income ceiling still applies. Inside the phase-in range, both
 | 2027 | MFJ | $416,600 | $416,600 - $566,600 | $566,600 |
 | 2027 | Other | $208,300 | $208,300 - $283,300 | $283,300 |
 
-*Taxable income is measured before the QBI deduction. Sources: [Form 8995-A instructions](https://www.irs.gov/pub/irs-pdf/i8995a.pdf) (2025), [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) (2026), [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf) (2027). The 2027 upper limits are computed as threshold + $150,000 / $75,000.*
+*Taxable income is measured before the QBI deduction. Sources: [Form 8995-A instructions](https://www.irs.gov/pub/irs-pdf/i8995a.pdf) (2025), [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) (2026), [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf) (2027).*
 
 ### Value of the 20% Deduction
 

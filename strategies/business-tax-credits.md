@@ -14,7 +14,7 @@ Business tax credits provide dollar-for-dollar reduction of tax liability, makin
 | Paid Family and Medical Leave Credit (Section 45S) | Permanent (OBBBA) | No expiration |
 | Small Employer Health Insurance Credit | Permanent | No expiration (2-year limit per employer) |
 | Empowerment Zone Credit | Expired | Ended December 31, 2025 |
-| Indian Employment Credit | **Expired** | Ended with tax years beginning after December 31, 2021 ([Form 8845 instructions](https://www.irs.gov/instructions/i8845)) |
+| Indian Employment Credit | **Expired** | Ended with tax years beginning after December 31, 2021 ([IRC §45A(f)](https://www.law.cornell.edu/uscode/text/26/45A)) |
 | Employer Differential Pay Credit | Permanent | No expiration |
 
 **WOTC status (December 2026):** No renewal was found. Wages paid in 2026 to employees hired by December 31, 2025 can still earn the credit. Past lapses were often renewed retroactively, so some employers keep collecting Form 8850 within 28 days of hire, but a renewal is not guaranteed and should not be budgeted. [Status summary](https://clearstarttax.com/lame-duck-tax-deal-2026-expired-provisions/)
@@ -193,7 +193,7 @@ Small employers who provide health insurance coverage to employees may qualify f
 ### Phase-Out
 
 **Credit phases out as:**
-- Average wages exceed $34,100 (2026, [secondary summary of Rev. Proc. 2025-32](https://ourtaxpartner.com/small-employer-health-credit-average-wage-limit-2026/); indexed)
+- Average wages exceed $34,100 for 2026 ([Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf)) or $35,162.04 for 2027 ([Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf))
 - FTEs exceed 10
 
 **Full credit requires:**
