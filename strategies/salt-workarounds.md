@@ -1,5 +1,7 @@
 # SALT Workarounds: Pass-Through Entity Tax Elections
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The Tax Cuts and Jobs Act (TCJA) of 2017 originally capped the State and Local Tax (SALT) deduction at $10,000 for individuals. The **One Big Beautiful Bill Act (OBBBA)** of 2025 increased this cap to **$40,000 for 2025** (indexed 1% a year through 2029, then back to $10,000 in 2030), reduced for higher incomes but **never below $10,000**. Despite the higher cap, Pass-Through Entity (PTE) tax elections remain valuable for high-income business owners, particularly those whose cap has been cut back. PTE elections allow S corporations, partnerships, and LLCs to pay state income tax at the entity level, effectively bypassing the SALT cap entirely.

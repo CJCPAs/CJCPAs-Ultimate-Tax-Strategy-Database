@@ -1,5 +1,7 @@
 # Alternative Minimum Tax (AMT) Planning
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The Alternative Minimum Tax (AMT) is a parallel tax system designed to ensure high-income taxpayers pay at least a minimum amount of tax by limiting certain deductions and preferences. While the Tax Cuts and Jobs Act (TCJA) of 2017 significantly reduced the number of taxpayers subject to AMT, it remains a concern for certain situations, particularly those involving incentive stock options (ISOs), large state tax deductions, and significant itemized deductions.

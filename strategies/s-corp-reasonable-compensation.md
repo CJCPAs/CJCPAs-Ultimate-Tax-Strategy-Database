@@ -1,5 +1,7 @@
 # S-Corporation Reasonable Compensation
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 S-Corporation shareholder-employees must receive "reasonable compensation" for services rendered to the corporation before taking distributions. This is one of the most frequently audited areas for S-Corps because shareholders are incentivized to minimize salary (subject to payroll taxes) and maximize distributions (not subject to payroll taxes). Understanding what constitutes reasonable compensation and documenting it properly is essential for every S-Corp owner.

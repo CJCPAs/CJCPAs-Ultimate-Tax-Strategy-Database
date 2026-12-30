@@ -1,5 +1,7 @@
 # Qualified Small Business Stock (QSBS) - Section 1202
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Section 1202 allows the exclusion of up to 100% of capital gains on the sale of Qualified Small Business Stock (QSBS). For founders, early employees, and investors in qualifying C-corporations, this can mean $10 million or more of gain free of federal income tax ($15 million or more for stock issued after July 4, 2025). Understanding QSBS requirements is essential for startup planning and exit strategies.

@@ -1,5 +1,7 @@
 # Net Unrealized Appreciation (NUA) Strategy
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Net Unrealized Appreciation (NUA) is a tax strategy that allows employees to pay long-term capital gains tax rates (instead of ordinary income rates) on the appreciation of employer stock held in a qualified retirement plan. When executed properly, NUA can save hundreds of thousands of dollars in taxes on highly appreciated company stock.

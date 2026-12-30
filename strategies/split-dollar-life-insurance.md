@@ -1,5 +1,7 @@
 # Split-Dollar Life Insurance
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Split-dollar life insurance is an arrangement where two parties (typically an employer and employee, or a family member and trust) share the costs, benefits, and ownership of a life insurance policy. These arrangements are used in executive compensation and estate planning. They are complex, are often sold with optimistic illustrations, and aggressive family versions have been litigated heavily (see [IRS scrutiny](#irs-scrutiny-of-intergenerational-split-dollar)). The IRS provides two regulatory regimes—economic benefit and loan—each with different tax consequences.

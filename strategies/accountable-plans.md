@@ -1,5 +1,7 @@
 # Accountable Plans
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 An accountable plan is an arrangement, meeting the rules of IRC Section 62(c) and Treas. Reg. 1.62-2, that allows employers to reimburse employees for business expenses without the reimbursements being treated as taxable wages. The IRS does not pre-approve these plans. When properly structured, accountable plans provide tax-free reimbursements to employees while the employer deducts the expenses under the normal rules. This is particularly valuable because the deduction for unreimbursed employee business expenses, suspended by the TCJA in 2018, was **permanently eliminated** by the OBBBA in 2025.

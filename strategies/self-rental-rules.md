@@ -1,5 +1,7 @@
 # Self-Rental Rules and Recharacterization
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The self-rental rules under IRC Section 469 recharacterize rental income as non-passive when a taxpayer rents property to a business in which they materially participate. This rule was designed to prevent taxpayers from generating passive income to absorb passive losses. Understanding these rules is essential for business owners who rent property to their own businesses.

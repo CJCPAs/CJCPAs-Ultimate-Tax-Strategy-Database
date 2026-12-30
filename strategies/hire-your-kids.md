@@ -1,5 +1,7 @@
 # Hire Your Kids Strategy
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Employing your children in a legitimate family business provides powerful tax benefits. When structured properly, wages paid to children are deductible by the business while potentially being tax-free to the child, creating significant family tax savings. This strategy also teaches financial responsibility and work ethic.

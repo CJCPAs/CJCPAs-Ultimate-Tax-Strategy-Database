@@ -1,5 +1,7 @@
 # Foreign Tax Credit
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The Foreign Tax Credit (FTC) allows U.S. taxpayers to reduce their federal income tax liability by the amount of income taxes paid or accrued to foreign countries. Since U.S. citizens and residents are taxed on worldwide income, the FTC prevents double taxation of foreign-source income. Proper planning can maximize credit utilization and minimize overall tax burden.

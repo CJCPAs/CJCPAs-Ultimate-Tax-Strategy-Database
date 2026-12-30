@@ -1,5 +1,7 @@
 # Oil & Gas Tax Incentives
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The oil and gas industry enjoys unique tax incentives designed to encourage domestic energy production. These include intangible drilling costs (IDC) deductions, depletion allowances, and various credits. For investors and operators, these incentives can provide significant tax benefits, often allowing most of the investment to be deducted in the first year. Deductions are limited to the amount at risk. These are speculative investments with a history of promoter fraud: the tax benefit does not make a bad well a good investment.

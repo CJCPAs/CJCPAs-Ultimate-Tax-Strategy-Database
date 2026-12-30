@@ -1,5 +1,7 @@
 # Charitable Strategies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Strategic charitable giving provides tax benefits while supporting causes important to donors. This guide covers three powerful charitable strategies: Charitable Remainder Trusts (CRTs), Donor Advised Funds (DAFs), and charitable bunching—each offering unique tax advantages for different situations.

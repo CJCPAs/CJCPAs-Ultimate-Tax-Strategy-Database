@@ -1,5 +1,7 @@
 # Spousal Lifetime Access Trusts (SLATs)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 A Spousal Lifetime Access Trust (SLAT) is an irrevocable trust created by one spouse for the benefit of the other spouse (and often descendants). The SLAT allows couples to use their gift tax exemption to remove assets from their combined estates while maintaining indirect access to the transferred assets through the beneficiary spouse. With the **$15 million exemption** for gifts and deaths after 2025 (permanent and indexed; $15.48 million for 2027), SLATs are mainly useful for married couples whose estates exceed, or are likely to grow past, about $30 million, or for asset protection. A SLAT does not shrink the taxable estate by the amount given away: lifetime taxable gifts are added back in the estate tax calculation. What it removes is **future growth**.

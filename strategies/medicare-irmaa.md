@@ -1,5 +1,7 @@
 # Medicare IRMAA Planning
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Income-Related Monthly Adjustment Amount (IRMAA) is a surcharge added to Medicare Part B and Part D premiums for higher-income beneficiaries. IRMAA is based on Modified Adjusted Gross Income (MAGI) from two years prior, creating planning opportunities to manage income and reduce or avoid these significant additional costs. For high-income retirees, IRMAA adds from about $1,150 to $6,940 per person for 2026, so up to about $13,900 for a couple in the top tier.

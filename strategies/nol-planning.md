@@ -1,5 +1,7 @@
 # Net Operating Loss (NOL) Planning
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 A Net Operating Loss (NOL) occurs when a taxpayer's tax deductions exceed taxable income in a given year. NOLs can be valuable tax assets, allowing businesses and individuals to offset income in other years. However, the Tax Cuts and Jobs Act of 2017 significantly changed NOL rules, limiting carrybacks and imposing an 80% taxable income limitation. Understanding post-TCJA NOL rules is essential for effective tax planning.

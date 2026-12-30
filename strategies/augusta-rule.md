@@ -1,5 +1,7 @@
 # Augusta Rule (Section 280A)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The Augusta Rule, named after the Masters golf tournament practice of homeowners renting their homes during the event, allows individuals to rent a dwelling they use as a residence for **fewer than 15 days** per year and exclude all rental income from taxation. Some business owners rent their homes to their businesses for meetings and events, creating a business deduction while generating tax-free personal income. The exclusion itself is in the statute; the **business deduction** is where taxpayers lose, because rent must be ordinary, necessary, reasonable, and documented.

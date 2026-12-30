@@ -1,5 +1,7 @@
 # Family Limited Partnerships (FLPs) and Family LLCs
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Family Limited Partnerships (FLPs) and Family Limited Liability Companies (Family LLCs) are entity structures that allow families to consolidate assets, facilitate wealth transfer at discounted values, maintain control over assets, and provide asset protection. These entities are cornerstone strategies for sophisticated estate planning, enabling significant transfer tax savings through valuation discounts.

@@ -1,5 +1,7 @@
 # Entity Structuring
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Entity structuring involves selecting and organizing the optimal legal business structure to minimize tax liability while achieving business objectives. The choice of entity affects income taxes, self-employment taxes, liability protection, and succession planning.

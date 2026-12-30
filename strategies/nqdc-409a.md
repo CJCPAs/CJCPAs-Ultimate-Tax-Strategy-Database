@@ -1,5 +1,7 @@
 # Non-Qualified Deferred Compensation (NQDC) and Section 409A
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Non-Qualified Deferred Compensation (NQDC) plans allow executives and key employees to defer compensation beyond the limits of qualified retirement plans. Unlike 401(k)s, NQDC plans have no contribution limits, making them valuable for high earners. However, Section 409A imposes strict rules on when elections must be made and when distributions can occur, with severe penalties for non-compliance.

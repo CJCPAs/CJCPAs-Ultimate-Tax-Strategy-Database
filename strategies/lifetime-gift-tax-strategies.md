@@ -1,5 +1,7 @@
 # Lifetime Gift Tax Strategies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Lifetime gift tax strategies enable taxpayers to transfer wealth to family members and beneficiaries during their lifetime while minimizing or eliminating gift and estate taxes. Strategic use of annual exclusions, the lifetime exemption, and various gifting techniques can transfer millions of dollars tax-free across generations.

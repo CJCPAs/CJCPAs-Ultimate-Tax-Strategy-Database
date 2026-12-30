@@ -1,5 +1,7 @@
 # Conservation Easements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Conservation easements allow landowners to donate development rights on qualifying property to a land trust or government agency, receiving a charitable deduction for the reduction in property value. While legitimate conservation serves important environmental purposes, this strategy has faced significant IRS scrutiny, particularly for syndicated conservation easement transactions.

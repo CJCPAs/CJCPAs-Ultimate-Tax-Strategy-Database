@@ -1,5 +1,7 @@
 # Education Tax Benefits
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Education tax benefits provide significant savings for families paying for education expenses. These include tax-advantaged savings vehicles (529 plans, Coverdell ESAs), tax credits (American Opportunity and Lifetime Learning Credits), and other deductions and exclusions. Strategic use of these benefits can save thousands of dollars annually while funding education costs.

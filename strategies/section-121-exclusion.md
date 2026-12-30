@@ -1,5 +1,7 @@
 # Section 121 Primary Residence Exclusion
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 IRC Section 121 allows homeowners to exclude up to $250,000 ($500,000 for married filing jointly) of capital gain from the sale of their primary residence. This exclusion can be used repeatedly (every two years) and represents one of the most valuable tax benefits available to individual taxpayers. With proper planning, taxpayers can maximize this benefit while avoiding common pitfalls.

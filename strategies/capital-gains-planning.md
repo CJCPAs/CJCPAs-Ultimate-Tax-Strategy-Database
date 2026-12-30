@@ -1,5 +1,7 @@
 # Capital Gains Planning
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 This page explains how capital gains are taxed and how to choose among the tools that lower, defer, or exclude the tax. The specialized tools (installment sales, like-kind exchanges, QSBS, Opportunity Zones, and others) have their own documents, linked below. Start here when you have a gain, or expect one, and want to know what to do first.

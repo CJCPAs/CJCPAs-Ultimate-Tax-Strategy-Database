@@ -1,5 +1,7 @@
 # Section 199A Maximization
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Section 199A provides a deduction of up to **20%** of Qualified Business Income (QBI) from pass-through entities and sole proprietorships. The **One Big Beautiful Bill Act (OBBBA, [P.L. 119-21](https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.pdf))** of 2025 made this deduction **permanent at 20%**. A 23% rate appeared in the House version of the bill but [was not enacted](https://www.rsmus.com/insights/services/business-tax/obbba-tax-qbi-deduction).

@@ -1,5 +1,7 @@
 # Roth Conversion Strategies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 A Roth conversion involves transferring funds from a traditional IRA, 401(k), or other pre-tax retirement account to a Roth IRA, paying income tax on the converted amount now in exchange for tax-free growth and withdrawals in the future. Strategic Roth conversions can significantly reduce lifetime taxes, especially during low-income years or when future tax rates are expected to rise.

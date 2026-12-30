@@ -1,5 +1,7 @@
 # Asset vs. Stock Sales (Section 338 Elections)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 When selling a business, one of the most important tax decisions is whether to structure the transaction as an asset sale or a stock sale. This choice significantly impacts both the buyer and seller's tax consequences. For C-corporations, Section 338 elections can allow parties to achieve asset sale treatment while legally selling stock. Understanding these options is critical for optimizing after-tax proceeds in any M&A transaction.

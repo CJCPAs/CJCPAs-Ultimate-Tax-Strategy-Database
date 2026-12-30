@@ -1,5 +1,7 @@
 # International Tax Compliance: FBAR, FATCA, and Reporting Requirements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 U.S. taxpayers with foreign financial accounts, assets, or business interests face extensive reporting requirements. Failure to comply can result in severe penalties—sometimes exceeding the value of the unreported assets. Understanding FBAR, FATCA, and other international reporting obligations is essential for anyone with foreign financial connections.

@@ -1,5 +1,7 @@
 # Employee Stock Purchase Plans (ESPPs)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Employee Stock Purchase Plans (ESPPs) allow employees to purchase company stock at a discount, typically 10-15% below market price. Qualified ESPPs under IRC Section 423 offer favorable tax treatment. With a 15% discount and a prompt sale, the return on contributions can be attractive with limited market exposure, but it is not risk-free: the price can fall between purchase and sale, and contributions are tied up during the purchase period.

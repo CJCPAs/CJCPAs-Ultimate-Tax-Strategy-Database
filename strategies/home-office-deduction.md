@@ -1,5 +1,7 @@
 # Home Office Deduction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The home office deduction allows self-employed individuals and certain business owners to deduct expenses related to the portion of their home used regularly and exclusively for business. This includes both direct expenses (solely for the office) and indirect expenses (allocated portion of home expenses). With the rise of remote work, this deduction has become increasingly important for entrepreneurs and gig economy workers.

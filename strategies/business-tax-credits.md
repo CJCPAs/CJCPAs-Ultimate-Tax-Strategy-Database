@@ -1,5 +1,7 @@
 # Business Tax Credits (WOTC, Disabled Access & More)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Business tax credits provide dollar-for-dollar reduction of tax liability, making them significantly more valuable than deductions. Many credits are underutilized because businesses don't know they qualify or find the documentation requirements burdensome. This guide covers the major employment and accessibility credits available to businesses of all sizes.

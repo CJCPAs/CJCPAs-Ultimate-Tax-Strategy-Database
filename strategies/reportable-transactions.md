@@ -1,5 +1,7 @@
 # Listed and Reportable Transactions
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Some tax arrangements must be **disclosed to the IRS on Form 8886** by everyone who takes part, even if the tax position turns out to be correct. A few appear in this database. This page shows which ones, what disclosure means, what it costs to miss it, and how to check a promoter's offer.

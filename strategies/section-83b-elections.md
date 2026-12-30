@@ -1,5 +1,7 @@
 # Section 83(b) Elections
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 A Section 83(b) election allows recipients of restricted stock (not RSUs) to recognize taxable income at the time of grant rather than waiting until the stock vests. By electing to pay tax on the lower grant-date value, all future appreciation can be converted from ordinary income to long-term capital gains. This is one of the most powerful—and time-sensitive—tax planning tools for startup equity.

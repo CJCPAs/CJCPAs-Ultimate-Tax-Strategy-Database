@@ -1,5 +1,7 @@
 # Transfer Pricing (Section 482)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Transfer pricing is the price that related businesses charge each other for goods, services, loans, rent, and intellectual property. Section 482 lets the IRS reset those prices to what **unrelated** parties would have agreed: the arm's-length standard.

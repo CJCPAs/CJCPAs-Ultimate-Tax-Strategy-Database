@@ -1,5 +1,7 @@
 # Charitable Lead Trusts (CLATs & CLUTs)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 A Charitable Lead Trust (CLT) is an irrevocable trust that provides income payments to one or more charities for a specified term, after which the remaining assets pass to non-charitable beneficiaries (typically family members). CLTs are estate and gift tax planning tools that allow donors to transfer wealth to heirs at reduced transfer tax cost while supporting charitable causes. Under the OBBBA (P.L. 119-21), the estate and gift tax exemption is **$15,000,000 per person for deaths and gifts after December 31, 2025** ($30M for married couples), indexed to **$15,480,000 in 2027**, with no sunset date.

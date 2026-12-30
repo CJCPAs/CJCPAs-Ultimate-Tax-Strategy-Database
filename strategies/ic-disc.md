@@ -1,5 +1,7 @@
 # IC-DISC (Interest Charge Domestic International Sales Corporation)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 An IC-DISC is a special tax entity that allows U.S. exporters to convert ordinary export income into qualified dividend income, resulting in significant tax savings. The IC-DISC acts as an intermediary that receives commissions from the exporting company, with those commissions taxed at favorable qualified dividend rates to shareholders.

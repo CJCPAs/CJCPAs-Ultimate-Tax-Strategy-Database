@@ -1,5 +1,7 @@
 # Bonus Depreciation
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Bonus depreciation allows businesses to immediately deduct **100%** of the cost of qualifying property in the year it's placed in service. The **One Big Beautiful Bill Act (OBBBA, P.L. 119-21)** of 2025 permanently restored 100% bonus depreciation for property **acquired after January 19, 2025**, reversing the TCJA phase-out. The acquisition date, generally the date of a written binding contract, controls, not the placed-in-service date.

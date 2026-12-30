@@ -1,5 +1,7 @@
 # Trust Taxation Deep Dive
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Trusts are separate taxpaying entities with their own set of tax rules, rates, and planning opportunities. The most striking feature of trust taxation is the highly compressed tax brackets—trusts reach the top 37% rate at just $16,000 of taxable income in 2026, compared to $640,600 for single individuals. This compression creates both challenges and planning opportunities that every advisor should understand.

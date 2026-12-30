@@ -1,5 +1,7 @@
 # State Tax Residency Planning
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 State tax residency planning involves strategically establishing or changing domicile to minimize state income tax liability. With state income tax rates ranging from 0% to over 13%, proper residency planning can save hundreds of thousands of dollars over a lifetime. This is particularly valuable for retirees, remote workers, business owners planning an exit, and high-income individuals with geographic flexibility.

@@ -1,5 +1,7 @@
 # Stock Options: ISOs vs. NQSOs
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Stock options are a common form of equity compensation that give employees the right to purchase company stock at a predetermined price (exercise price or strike price). The two primary types—Incentive Stock Options (ISOs) and Non-Qualified Stock Options (NQSOs)—have dramatically different tax consequences. Understanding these differences is critical for optimizing after-tax outcomes.

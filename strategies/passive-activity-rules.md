@@ -1,5 +1,7 @@
 # Passive Activity Rules (Section 469)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Passive losses can generally offset only passive income. This one rule decides whether a rental loss, a K-1 loss, or a depreciation deduction saves tax this year or waits. Many real estate and energy strategies in this database work **only** if the loss is nonpassive, so read this page before relying on any of them.

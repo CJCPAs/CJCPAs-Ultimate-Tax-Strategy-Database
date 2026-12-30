@@ -1,5 +1,7 @@
 # Restricted Stock Units (RSUs)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Restricted Stock Units (RSUs) are a form of equity compensation where employees receive the right to company shares upon meeting certain vesting conditions, typically continued employment over a specified period. Unlike stock options, RSUs have value even if the stock price declines (as long as it remains above zero). RSUs have become the dominant form of equity compensation at many public companies due to their simplicity. Their value is not guaranteed: it moves with the stock price, and unvested units are normally forfeited if you leave.

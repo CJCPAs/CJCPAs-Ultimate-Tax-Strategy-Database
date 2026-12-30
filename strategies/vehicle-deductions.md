@@ -1,5 +1,7 @@
 # Vehicle Deductions
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Vehicle deductions allow businesses and self-employed individuals to deduct the costs of using vehicles for business purposes. Taxpayers can choose between the standard mileage rate method and the actual expense method, each with distinct advantages. Proper vehicle expense documentation and method selection can result in significant tax savings.

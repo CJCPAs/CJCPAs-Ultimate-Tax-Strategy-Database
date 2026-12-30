@@ -1,5 +1,7 @@
 # Section 179 Deduction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Section 179 of the Internal Revenue Code allows businesses to deduct the full purchase price of qualifying equipment and software purchased or financed during the tax year, rather than depreciating it over time. This immediate expensing can significantly reduce taxable income in the year of purchase, improving cash flow and accelerating the tax benefit of capital investments.

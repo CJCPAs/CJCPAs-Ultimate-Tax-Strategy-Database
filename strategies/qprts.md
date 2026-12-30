@@ -1,5 +1,7 @@
 # Qualified Personal Residence Trusts (QPRTs)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 A Qualified Personal Residence Trust (QPRT) is an irrevocable trust that allows homeowners to transfer their primary residence or vacation home to beneficiaries at a significantly reduced gift tax value while retaining the right to live in the home for a specified term of years. When the term ends, the home passes to beneficiaries, removing it and all future appreciation from the grantor's taxable estate if the grantor outlives the term.

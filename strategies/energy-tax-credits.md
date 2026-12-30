@@ -1,5 +1,7 @@
 # Energy Tax Credits (IRA 2022)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The Inflation Reduction Act of 2022 (IRA) expanded energy tax credits, but the **OBBBA (P.L. 119-21, July 4, 2025) ended most of them early**. As of December 2026, homeowners and vehicle buyers generally cannot earn new credits. Business solar and wind projects that had not begun construction by July 4, 2026 qualify only if placed in service by December 31, 2027. This page is now mainly for projects that met a deadline, carryforwards, amended returns, and technologies that still qualify.

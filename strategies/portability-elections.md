@@ -1,5 +1,7 @@
 # Portability Elections (DSUE)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Portability allows a surviving spouse to use the deceased spouse's unused estate and gift tax exemption (DSUE - Deceased Spouse's Unused Exclusion). This effectively allows married couples to transfer up to twice the individual exemption amount without estate tax. However, portability requires an election made by filing a timely, complete estate tax return—even when no estate tax is due.

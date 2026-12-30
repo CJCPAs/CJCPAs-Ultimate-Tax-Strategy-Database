@@ -1,5 +1,7 @@
 # Foreign Earned Income Exclusion (FEIE)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The Foreign Earned Income Exclusion (FEIE) allows qualifying U.S. citizens and resident aliens living and working abroad to exclude up to **$132,900 (2026)** or **$137,300 (2027)** of foreign earned income from U.S. federal income tax. Combined with the Foreign Housing Exclusion, this provision can significantly reduce or eliminate U.S. income tax for Americans working overseas. It is not automatic: you must file a return and Form 2555.

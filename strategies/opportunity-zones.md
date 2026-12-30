@@ -1,5 +1,7 @@
 # Opportunity Zones
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Qualified Opportunity Zones (QOZs) were created by the Tax Cuts and Jobs Act of 2017 to encourage long-term investment in economically distressed communities. Investors can defer and reduce capital gains taxes by investing those gains into Qualified Opportunity Funds (QOFs), with the potential for tax-free appreciation if held long enough.

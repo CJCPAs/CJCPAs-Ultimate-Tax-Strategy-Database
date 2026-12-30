@@ -1,5 +1,7 @@
 # Tax Loss Harvesting
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Tax loss harvesting is the practice of selling investments at a loss to offset capital gains and reduce taxable income. By strategically realizing losses while maintaining market exposure through similar (but not substantially identical) investments, investors can reduce their current tax liability while preserving their long-term investment strategy. Most of the benefit is tax **deferral**: the replacement investment has a lower basis, so more gain is taxed later unless the shares are given to charity or held until death.

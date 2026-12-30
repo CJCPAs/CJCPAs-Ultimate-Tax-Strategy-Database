@@ -1,5 +1,7 @@
 # Global Intangible Low-Taxed Income (GILTI) Planning
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Global Intangible Low-Taxed Income (GILTI) is a category of income introduced by the Tax Cuts and Jobs Act of 2017 that requires U.S. shareholders of Controlled Foreign Corporations (CFCs) to include certain foreign earnings in their U.S. taxable income annually, regardless of whether those earnings are distributed. GILTI represents a fundamental shift from a deferral system to a current-inclusion system for certain foreign income.

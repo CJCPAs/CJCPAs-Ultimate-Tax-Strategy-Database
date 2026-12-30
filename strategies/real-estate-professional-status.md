@@ -1,5 +1,7 @@
 # Real Estate Professional Status (REPS)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Real Estate Professional Status (REPS) is a tax classification that allows taxpayers to treat rental real estate losses as non-passive, enabling them to offset those losses against ordinary income (W-2, business income, etc.). Without REPS, rental losses are typically passive and can only offset passive income.

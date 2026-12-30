@@ -1,5 +1,7 @@
 # Short-Term Rental Tax Strategies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Short-term rentals (STRs) such as Airbnb, VRBO, and vacation rentals offer unique tax planning opportunities that differ significantly from traditional long-term rentals. The average rental period determines whether the activity is treated as a rental activity (passive) or a business (potentially non-passive), with dramatic implications for loss deductions and self-employment taxes.

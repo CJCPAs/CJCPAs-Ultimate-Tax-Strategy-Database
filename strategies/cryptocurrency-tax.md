@@ -1,5 +1,7 @@
 # Cryptocurrency Tax Planning
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Cryptocurrency is treated as property for U.S. federal tax purposes, meaning every sale, exchange, or use of crypto is a potentially taxable event. With the IRS significantly increasing enforcement and reporting requirements, understanding crypto tax rules is essential for anyone holding or transacting in digital assets. Proper planning can minimize tax liability while ensuring compliance.

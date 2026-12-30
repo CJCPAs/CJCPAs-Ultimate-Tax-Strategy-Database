@@ -1,5 +1,7 @@
 # Exit Planning
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Exit planning encompasses strategies for transitioning out of business ownership while minimizing taxes and maximizing after-tax proceeds. Whether selling to a third party, transferring to family, or liquidating, proper planning can save millions in taxes and ensure business continuity.

@@ -1,5 +1,7 @@
 # Cost Segregation
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Cost segregation is a tax method, recognized by the courts and described in the IRS's own audit guide, that accelerates depreciation deductions by reclassifying building components from 27.5-year (residential) or 39-year (commercial) property into shorter-lived asset categories (5, 7, and 15 years). When combined with bonus depreciation, this can generate large first-year deductions. The IRS does not approve individual studies or providers. The benefit is mostly timing: later deductions shrink and recapture on sale grows.

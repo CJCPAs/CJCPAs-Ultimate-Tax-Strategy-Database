@@ -1,5 +1,7 @@
 # Key Figures 2025-2027
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 One page for the indexed federal amounts the strategy documents rely on. Use the column for the **tax year of the transaction**, not the year you file. The IRS amounts were checked against the revenue procedures, notices and form instructions in December 2026. The Social Security, Medicare, SALT, and GILTI/FDII/BEAT figures come from the sources linked next to them and were not rechecked that way. Follow the link before relying on a number, because figures can be corrected or changed by new law.

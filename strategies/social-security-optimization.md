@@ -1,5 +1,7 @@
 # Social Security Optimization
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Social Security optimization involves strategic decisions about when and how to claim benefits to maximize lifetime income. The difference between optimal and suboptimal claiming strategies can exceed $100,000 or more in lifetime benefits. Key decisions include when to start benefits (age 62-70), spousal coordination strategies, and integration with other retirement income sources.

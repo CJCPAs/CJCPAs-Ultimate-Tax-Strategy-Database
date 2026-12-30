@@ -1,5 +1,7 @@
 # R&D Tax Credits
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The Research and Development (R&D) Tax Credit provides dollar-for-dollar reduction of federal income tax liability for qualified research activities. This credit is available to businesses of all sizes that develop new or improved products, processes, software, or techniques—not just traditional "lab coat" research.

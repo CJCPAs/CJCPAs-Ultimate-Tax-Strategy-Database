@@ -1,5 +1,7 @@
 # Subpart F Income Planning
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Subpart F income represents certain categories of income earned by Controlled Foreign Corporations (CFCs) that must be included in U.S. shareholders' taxable income currently, regardless of whether the income is distributed. Enacted in 1962 to combat tax haven abuse, Subpart F rules target passive and mobile income types that could easily be shifted offshore to avoid U.S. taxation.

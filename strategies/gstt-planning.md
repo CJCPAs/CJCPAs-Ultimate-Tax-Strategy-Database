@@ -1,5 +1,7 @@
 # Generation-Skipping Transfer Tax (GSTT) Planning
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The Generation-Skipping Transfer Tax (GSTT or GST tax) is a federal tax imposed on transfers of property to beneficiaries who are two or more generations below the transferor (e.g., grandchildren). At a flat 40% rate IN ADDITION to any gift or estate tax, the GSTT can be devastating without proper planning. Strategic use of the GST exemption and careful structuring can eliminate or minimize this tax.

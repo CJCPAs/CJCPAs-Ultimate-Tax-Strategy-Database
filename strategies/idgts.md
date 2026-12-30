@@ -1,5 +1,7 @@
 # Intentionally Defective Grantor Trusts (IDGTs)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 An Intentionally Defective Grantor Trust (IDGT) is an irrevocable trust that is purposely designed to be treated as a "grantor trust" for income tax purposes while being excluded from the grantor's estate for estate tax purposes. This dual characterization creates powerful planning opportunities, particularly when combined with an installment sale of appreciating assets to the trust.

@@ -1,5 +1,7 @@
 # Section 1031 Like-Kind Exchanges
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 A Section 1031 exchange (also known as a like-kind exchange or tax-deferred exchange) allows real estate investors to defer capital gains taxes when selling investment property by reinvesting the proceeds into replacement property. This powerful strategy enables investors to preserve capital, build wealth through property upgrades, and defer taxes indefinitely—potentially until death when heirs receive a stepped-up basis.

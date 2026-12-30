@@ -1,5 +1,7 @@
 # Dynasty Trusts
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 A Dynasty Trust is a long-term irrevocable trust designed to pass wealth from generation to generation while minimizing or eliminating estate, gift, and generation-skipping transfer (GST) taxes at each generational level. By using the GST tax exemption and establishing the trust in a state that allows very long trust terms, families can keep assets outside the transfer tax system for generations. **Income tax still applies** each year to the grantor, the trust, or the beneficiaries.

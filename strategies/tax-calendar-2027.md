@@ -1,5 +1,7 @@
 # Tax Calendar: Year-End 2026 and 2027
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Federal dates that affect the strategies in this database, for **calendar-year** taxpayers. Many strategies fail because an election or payment was late, not because the idea was wrong. When a date falls on a weekend or legal holiday, most filing and payment deadlines move to the next business day. Elections and investment deadlines often do **not**, so finish those early.

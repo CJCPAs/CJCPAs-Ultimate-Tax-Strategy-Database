@@ -1,5 +1,7 @@
 # Installment Sales (IRC Section 453)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 An installment sale allows taxpayers to defer recognition of capital gains by receiving payments over multiple years rather than in a lump sum. This strategy spreads the tax liability across the years payments are received, potentially reducing the overall tax burden through bracket management and deferral benefits. Installment sales are particularly valuable for real estate sales, business sales, and other large transactions.

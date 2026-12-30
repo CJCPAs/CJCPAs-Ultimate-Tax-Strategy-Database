@@ -1,5 +1,7 @@
 # Section 754 Elections (Partnership Basis Adjustments)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 A Section 754 election allows a partnership to adjust the basis of partnership property when a partner sells or exchanges their partnership interest, or when a partner dies and the interest passes to an heir. Without this election, significant tax inefficiencies can occur—new partners may pay tax on gains that economically accrued before they acquired their interest. Understanding Section 754 is critical for partnerships, LLCs taxed as partnerships, and their advisors.

@@ -1,5 +1,7 @@
 # Tax Treaty Benefits and Planning
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The United States has income tax treaties with roughly 65 countries designed to prevent double taxation and reduce tax barriers to cross-border trade and investment. These treaties can significantly reduce or eliminate withholding taxes on dividends, interest, and royalties, provide tie-breaker rules for residency conflicts, and offer other benefits. Understanding and properly claiming treaty benefits is essential for international tax planning.

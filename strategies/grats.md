@@ -1,5 +1,7 @@
 # Grantor Retained Annuity Trusts (GRATs)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 A Grantor Retained Annuity Trust (GRAT) is an irrevocable trust that allows a grantor to transfer appreciating assets to beneficiaries with minimal or no gift tax. The grantor retains an annuity payment for a specified term, and any growth above the IRS assumed rate (Section 7520 rate) passes to beneficiaries tax-free. For 2026 the federal exclusion is $15,000,000 per person ($15,480,000 for 2027), so GRATs mainly help people whose estates are, or may grow, above that amount, or who live in a state with its own estate tax.

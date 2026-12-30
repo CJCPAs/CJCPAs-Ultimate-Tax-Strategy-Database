@@ -1,5 +1,7 @@
 # Retirement Plan Optimization
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Retirement plan optimization involves selecting and maximizing contributions to tax-advantaged retirement vehicles to reduce current taxable income while building long-term wealth. Strategic use of multiple plan types can dramatically increase annual deductible contributions.

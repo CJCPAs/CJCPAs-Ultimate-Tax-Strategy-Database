@@ -1,5 +1,7 @@
 # Irrevocable Life Insurance Trusts (ILITs)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 An Irrevocable Life Insurance Trust (ILIT) is a trust designed to own life insurance policies outside of the insured's estate. When properly structured, the death benefit can pass free of estate tax and income tax, and free of generation-skipping transfer tax if GST exemption is allocated to the gifts that fund it. With a $15,000,000 per-person federal exclusion in 2026 ($15,480,000 in 2027), ILITs for federal estate tax mainly matter to larger estates and to residents of states with their own estate tax.

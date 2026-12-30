@@ -1,5 +1,7 @@
 # HSA Optimization
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Health Savings Accounts (HSAs) offer a unique triple tax advantage: tax-deductible contributions, tax-free growth, and tax-free withdrawals for qualified medical expenses. When used strategically, HSAs become powerful wealth-building vehicles that can serve as supplemental retirement accounts.

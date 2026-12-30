@@ -1,5 +1,7 @@
 # Captive Insurance
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 A captive insurance company is a licensed insurance company owned by a business (or group of businesses) that insures the risks of its owner(s). Captive insurance allows businesses to deduct insurance premiums for risks that may be uninsurable or expensive in the commercial market, while building a reserve fund that may be accessed in the future.

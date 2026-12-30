@@ -1,5 +1,7 @@
 # Defined Benefit Plans
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Defined Benefit (DB) plans can allow substantially higher tax-deductible contributions than other retirement plans, in some cases over $250,000 annually. Unlike 401(k)s where contributions are limited, DB plans promise a specific retirement benefit, with contributions actuarially determined based on age, income, and years until retirement. They tend to suit high-income business owners over 50 with steady profits.

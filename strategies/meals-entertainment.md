@@ -1,5 +1,7 @@
 # Meals and Entertainment Deductions
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Business meals and entertainment deductions allow companies to deduct costs of dining and entertaining clients, employees, and business associates. The rules have changed significantly under the Tax Cuts and Jobs Act (TCJA) and subsequent legislation, and they changed again on January 1, 2026, when most employer-convenience meals and on-site eating facilities became non-deductible. Understanding current rules is essential to maximize deductions while maintaining compliance.
