@@ -1,18 +1,19 @@
 # Tax Loss Harvesting
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
-Tax loss harvesting is the practice of selling investments at a loss to offset capital gains and reduce taxable income. By strategically realizing losses while maintaining market exposure through similar (but not substantially identical) investments, investors can reduce their current tax liability while preserving their long-term investment strategy. Done systematically, this can add significant after-tax value over an investment lifetime.
+Tax loss harvesting is the practice of selling investments at a loss to offset capital gains and reduce taxable income. By strategically realizing losses while maintaining market exposure through similar (but not substantially identical) investments, investors can reduce their current tax liability while preserving their long-term investment strategy. Most of the benefit is tax **deferral**: the replacement investment has a lower basis, so more gain is taxed later unless the shares are given to charity or held until death.
 
 ## Key Benefits
 
 - Offset capital gains dollar-for-dollar
-- Deduct up to $3,000 of net losses against ordinary income annually
+- Deduct up to $3,000 ($1,500 if married filing separately; not indexed) of net losses against ordinary income annually
 - Carry forward unused losses indefinitely
 - Maintain market exposure while realizing tax benefit
-- Potentially increase after-tax returns by 0.5-1%+ annually
-- Convert short-term gains to long-term treatment (timing strategy)
-- Reduce taxable estate
+- May modestly increase after-tax returns; the size depends on your tax rates, gains, contributions and market volatility, and usually shrinks as the portfolio ages
+- Offset short-term gains taxed at ordinary rates now, in exchange for a long-term gain later (if held more than a year)
 
 ## How Tax Loss Harvesting Works
 
@@ -59,6 +60,8 @@ Remaining $25,000 taxed at LTCG rates
 
 ### Tax Value of Losses
 
+*Top-bracket rates (NIIT is ignored on short-term gains; adding 3.8% would make them 40.8%). In the 0% capital gains bracket (2026 taxable income up to $49,450 single / $98,900 MFJ), harvesting losses against long-term gains saves nothing; consider harvesting gains instead.*
+
 | Loss Type | Offsetting | Tax Rate Saved | Value per $1,000 |
 |-----------|------------|----------------|------------------|
 | ST loss vs ST gain | Short-term gains | 37% | $370 |
@@ -99,13 +102,17 @@ A wash sale occurs when you sell a security at a loss and buy a "substantially i
 | Sell stock, buy call option on same stock | Yes |
 | Sell bond fund, buy similar bond fund | Case-by-case |
 
+*There is no IRS ruling on most ETF pairs; these are common practitioner views. Funds tracking the same index carry the most risk.*
+
+**Crypto:** as of December 2026 the wash sale rule covers stock and securities, so it generally does not reach directly held digital assets (crypto ETFs held as securities are different). A House bill (H.R. 10357) that cleared committee in September 2026 would extend the rule, with an effective date reaching back to about mid-September 2026. It had not been enacted; check its status before relying on the gap.
+
 ### Wash Sale Consequences
 
 **If triggered:**
 - Loss disallowed in current year
 - Disallowed loss added to basis of new shares
 - Holding period of old shares carries over
-- Loss is deferred, not permanently lost
+- Loss is deferred, not permanently lost, **unless** the replacement was bought in your IRA or Roth IRA. Then the loss is disallowed and the IRA basis does not increase (Rev. Rul. 2008-5), so it is gone for good
 
 **Example:**
 - Buy 100 shares at $100 = $10,000
@@ -130,6 +137,7 @@ A wash sale occurs when you sell a security at a loss and buy a "substantially i
 - [ ] Identify all unrealized losses
 - [ ] Prioritize short-term losses (higher value)
 - [ ] Select replacement investments
+- [ ] Check the 30 days *before* the sale for purchases, including dividend reinvestment and RSU vests
 - [ ] Execute trades before year-end
 - [ ] Document for tax reporting
 
@@ -144,7 +152,7 @@ A wash sale occurs when you sell a security at a loss and buy a "substantially i
 **Benefits:**
 - Captures losses throughout the year
 - More opportunities than year-end only
-- Studies show 0.5-1%+ annual tax alpha
+- Published estimates of the annual benefit vary widely and often come from firms selling the service; treat them as estimates and subtract fees
 
 **Example Triggers:**
 | Asset Class | Harvest Threshold |
@@ -166,7 +174,7 @@ A wash sale occurs when you sell a security at a loss and buy a "substantially i
 | Sell appreciated stock | ST gain | +$50,000 |
 | Harvest loss position | ST loss | -$50,000 |
 | Net taxable | | $0 |
-| Tax saved (37%) | | $18,500 |
+| Tax saved now (37%) | | $18,500 |
 
 ### Strategy 4: Specific Lot Identification
 
@@ -241,7 +249,8 @@ A wash sale occurs when you sell a security at a loss and buy a "substantially i
 ### Wash Sale Risk
 - Careful coordination across accounts
 - Spouse accounts count
-- IRA purchases can trigger wash sale
+- IRA purchases can trigger wash sale, with permanent loss of the deduction
+- Brokers track wash sales only for the same security in the same account; everything else is up to you
 - Dividend reinvestment may trigger wash sale
 
 ### Tracking Complexity
@@ -263,7 +272,7 @@ A wash sale occurs when you sell a security at a loss and buy a "substantially i
 ### Long-Term Tax Deferral Trade-off
 - Harvesting lowers basis of replacement
 - Future sales have larger gains
-- But time value of tax savings usually wins
+- Time value of the tax savings often wins, but not if your future tax rate is higher
 - Avoid "harvesting to harvest" without strategy
 
 ## Case Study
@@ -317,23 +326,26 @@ David has a $2,000,000 taxable portfolio and the following situation in December
 **Step 4: Reinvest in replacement investments**
 | Sold | Replacement | Notes |
 |------|-------------|-------|
-| Growth Fund (SPY tracking) | Total Market ETF (VTI) | Different index, no wash sale |
+| Growth Fund (S&P 500 index fund) | Total Market ETF (VTI) | Different index, commonly treated as not substantially identical |
 | Tech ETF (QQQ) | Different Tech ETF or individual stocks | Careful on substantial identity |
 | Value Stock A | Similar value stock B | Different company |
 | Bond Fund | Different duration bond fund | Different composition |
 
 ### Long-Term Impact
 
-**Assuming continued annual harvesting:**
-- Annual tax savings: $20,000-40,000
-- 20-year benefit: $400,000-800,000 in tax savings
-- Plus compounding of reinvested tax savings
+**What the $39,920 really is:**
+- The replacement investments have $140,000 less basis than the ones sold
+- If David later sells them at long-term rates, that adds $140,000 × 23.8% = $33,320 of tax
+- Permanent saving: about $6,600 (from offsetting short-term gains), plus the return earned on the deferred tax in the meantime
+- If he holds until death or donates the shares, the deferred tax may never come due
+- Harvestable losses are not available every year, so do not multiply one year's saving by 20
 
 ## Tax Loss Harvesting with Specific Situations
 
 ### RSU/Stock Option Integration
-- Large vesting creates short-term gains
-- Harvest losses to offset
+- Vesting creates **ordinary wage income**, not capital gain; harvested losses offset only $3,000 of it a year
+- Losses do offset gain on later sale of the shares
+- A vest of the same stock within 30 days of a loss sale can cause a wash sale
 - Coordinate timing with vesting schedule
 
 ### Business Sale/Exit
@@ -347,7 +359,7 @@ David has a $2,000,000 taxable portfolio and the following situation in December
 - Sell loss positions to harvest
 
 ### Estate Planning
-- Losses don't get stepped-up basis benefit
+- Basis also steps *down* to date-of-death value, so unrealized losses disappear
 - May want to harvest before death
 - Carryforward losses are lost at death
 
@@ -359,6 +371,7 @@ David has a $2,000,000 taxable portfolio and the following situation in December
 - **IRC Section 1001**: Determination of gain or loss
 - **IRC Section 1223**: Holding period
 - **Treas. Reg. 1.1091-1**: Wash sale regulations
+- **Rev. Rul. 2008-5**: Wash sales and IRA purchases
 
 ## Related Strategies
 
@@ -367,7 +380,9 @@ David has a $2,000,000 taxable portfolio and the following situation in December
 - [RSUs](rsus.md)
 - [Exit Planning](exit-planning.md)
 - [Opportunity Zones](opportunity-zones.md)
+- [Capital Gains Planning](capital-gains-planning.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*

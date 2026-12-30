@@ -1,5 +1,7 @@
 # Real Estate Professional Status (REPS)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Real Estate Professional Status (REPS) is a tax classification that allows taxpayers to treat rental real estate losses as non-passive, enabling them to offset those losses against ordinary income (W-2, business income, etc.). Without REPS, rental losses are typically passive and can only offset passive income.
@@ -9,7 +11,7 @@ Real Estate Professional Status (REPS) is a tax classification that allows taxpa
 - Convert passive rental losses to non-passive
 - Offset W-2 and business income with real estate depreciation
 - Significant tax reduction when combined with cost segregation
-- Potentially reduce taxable income to near zero
+- Losses above the excess business loss limit ($256,000 single / $512,000 joint for 2026; $264,000 / $528,000 for 2027) carry forward instead of offsetting wages
 - Maximize value of accelerated depreciation strategies
 
 ## The Passive Activity Loss Problem
@@ -25,7 +27,8 @@ Unused losses: Suspended until passive income or property sale
 ### With REPS
 ```
 Rental real estate income/loss → Non-Passive Activity
-Can offset: ALL income types (W-2, business, investment)
+Can offset: ALL income types (W-2, business, investment),
+  subject to basis, at-risk and Section 461(l) limits
 Result: Significant tax reduction possible
 ```
 
@@ -39,11 +42,15 @@ More than 50% of personal services performed during the year must be in real pro
 **Part 2: 750-Hour Test**
 Must perform more than 750 hours of services during the year in real property trades or businesses in which the taxpayer materially participates.
 
+**On a joint return, one spouse alone must pass both tests.** Spouses cannot add their hours together for these two tests. (They can combine hours for the material participation test below.)
+
+**Employee hours count only if you own more than 5% of the employer.** A real estate agent, construction manager or property manager working as a W-2 employee without that ownership cannot count those hours.
+
 ### Material Participation (Per Property)
 Must ALSO materially participate in each rental activity. Most common tests:
 - More than 500 hours of participation
 - Substantially all participation
-- More than 100 hours and no other person participates more
+- More than 100 hours and no other person (including a paid manager or contractor) participates more
 
 ### What Counts as Real Property Trades or Businesses
 - Real property development
@@ -67,8 +74,10 @@ Each rental property is a separate activity for material participation.
 - File statement with tax return
 - All rentals treated as single activity
 - Easier to meet 500+ hour material participation test
-- Cannot be revoked without IRS consent
-- Must be made in first year of REPS status
+- Binding for later years unless facts materially change
+- Can be made in **any** year you qualify, with that year's original return; it does not have to be the first year
+- Missed it? Rev. Proc. 2011-34 gives late-election relief if returns were filed consistently
+- Trade-off: selling one property may not free up older suspended losses, because all rentals are one activity
 
 ## Client Fit Criteria
 
@@ -125,12 +134,13 @@ Each rental property is a separate activity for material participation.
    - Rent collection
    - Maintenance coordination
    - Research on properties
-   - Traveling to properties
+   - Traveling to properties (often challenged; do not depend on it to reach 750)
    - Bookkeeping for rentals
    - Meeting with professionals
 
 3. **Excluded Activities**
-   - Investor-type activities
+   - Investor-type activities (reviewing statements, researching purchases, arranging financing) unless you are involved in day-to-day management
+   - On-call or "available" time
    - General education (not property-specific)
    - Personal use of property
 
@@ -218,23 +228,24 @@ Each rental property is a separate activity for material participation.
 - Similar hours every month
 
 ### Recapture Risk
-- Depreciation recapture at 25% on sale
-- Cost segregation magnifies recapture
+- Building depreciation (straight-line): taxed at up to 25% on sale
+- Cost-segregated components with bonus depreciation: recaptured as **ordinary income, up to 37%** (Section 1245)
+- Cost segregation magnifies recapture, so the benefit is partly a deferral
 - Plan exit strategy carefully
-- 1031 exchange can defer recapture
+- 1031 exchange can defer recapture on real property; it no longer covers personal property
 
 ## Case Study
 
 ### Scenario
-Dr. Jones earns $800,000 as a surgeon. Spouse manages 8 rental properties with combined value of $4,000,000.
+Dr. Jones earns $800,000 as a surgeon (2026, married filing jointly, standard deduction). Spouse manages 8 rental properties with combined value of $4,000,000.
 
 ### Without REPS
 - Rental income before depreciation: $200,000
 - Standard depreciation: ($100,000)
 - Net rental income: $100,000 (passive)
-- Cost segregation unavailable (would create suspended loss)
+- Cost segregation would only create suspended losses beyond the rental income
 
-**Total taxable income**: $900,000
+**Total income before the standard deduction**: $900,000
 
 ### With REPS (Spouse Qualifies)
 
@@ -243,10 +254,11 @@ Dr. Jones earns $800,000 as a surgeon. Spouse manages 8 rental properties with c
 - Handles tenant relations, maintenance, bookkeeping
 - Documents 1,100 hours in real estate
 - No other employment
+- Aggregation election filed
 
 **Cost Segregation Applied:**
 - Cost segregation studies on all properties
-- First-year bonus depreciation: $500,000
+- First-year bonus depreciation: $500,000 (assumes the properties were bought under contracts signed after January 19, 2025, so 100% bonus applies. Older properties use the bonus rate for the year they were placed in service, through a Form 3115 catch-up)
 - Regular depreciation: $100,000
 - Total depreciation: $600,000
 
@@ -259,8 +271,20 @@ Dr. Jones earns $800,000 as a surgeon. Spouse manages 8 rental properties with c
 **Tax Impact:**
 - Dr. Jones W-2 income: $800,000
 - Rental loss deduction: ($400,000)
-- **Adjusted Gross Income: $400,000**
-- **Tax savings (37% bracket): ~$148,000**
+- **Adjusted Gross Income: $400,000** (the $400,000 loss is under the $512,000 excess business loss limit for 2026)
+
+| 2026 federal tax | Without REPS | With REPS |
+|---|---:|---:|
+| Income | $900,000 | $400,000 |
+| Standard deduction | ($32,200) | ($32,200) |
+| Taxable income | $867,800 | $367,800 |
+| Income tax | $243,251 | $73,468 |
+| NIIT on $100,000 passive rental income | $3,800 | $0 |
+| **Total** | **$247,051** | **$73,468** |
+
+**Tax savings: about $173,600** in year one, before any QBI deduction and cost-segregation study fees. Part of this is a timing benefit: later depreciation is smaller and the bonus portion is recaptured as ordinary income on a sale.
+
+*Brackets: [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf).*
 
 ## Related Tax Planning
 
@@ -270,14 +294,15 @@ Dr. Jones earns $800,000 as a surgeon. Spouse manages 8 rental properties with c
 - Combine strategies for maximum benefit
 
 ### 199A Consideration
-- Rental income qualifies for permanent 23% Section 199A deduction
-- REPS rental income is QBI eligible
-- Real estate safe harbor alternative
-- 199A made permanent by OBBBA (July 2025) at 23% rate
+- Rental income can qualify for the 20% Section 199A deduction if the rental rises to a trade or business or meets the safe harbor
+- REPS status alone does not make rental income QBI
+- Real estate safe harbor (Rev. Proc. 2019-38): generally 250+ hours of rental services a year, with records
+- 199A made permanent by OBBBA (July 2025) at 20% (the 23% rate in the House bill was not enacted)
+- Large depreciation losses reduce QBI, now or as a carryforward
 
 ### Net Investment Income Tax
 - REPS can avoid 3.8% NIIT on rental income
-- Must materially participate
+- Must materially participate, and the rental must be a trade or business (safe harbor: more than 500 hours, Treas. Reg. 1.1411-4(g)(7))
 - Significant additional savings for high earners
 
 ## Key Tax Code References
@@ -285,7 +310,9 @@ Dr. Jones earns $800,000 as a surgeon. Spouse manages 8 rental properties with c
 - **IRC Section 469(c)(7)**: Real estate professional exception
 - **IRC Section 469(c)(2)**: Rental activity definition
 - **Treas. Reg. 1.469-9**: Real estate professional rules
-- **IRC Section 1250**: Depreciation recapture
+- **IRC Sections 1245 and 1250**: Depreciation recapture
+- **IRC Section 461(l)**: Excess business loss limit
+- **Rev. Proc. 2011-34**: Late aggregation election relief
 - **IRC Section 1411**: Net Investment Income Tax
 
 ## Related Strategies
@@ -293,6 +320,8 @@ Dr. Jones earns $800,000 as a surgeon. Spouse manages 8 rental properties with c
 - [Cost Segregation](cost-segregation.md)
 - [Bonus Depreciation](bonus-depreciation.md)
 - [199A Maximization](199a-maximization.md)
+- [Passive Activity Rules](passive-activity-rules.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ## Effective Dates
 
@@ -304,10 +333,10 @@ Dr. Jones earns $800,000 as a surgeon. Spouse manages 8 rental properties with c
 | Aggregation Election | 1993 | Permanent |
 
 **2026 Tax Year**: REPS remains fully available for 2026. This strategy is especially valuable when combined with:
-- Cost segregation (even at 20% bonus depreciation in 2026)
+- Cost segregation with 100% bonus depreciation, permanent for property acquired after January 19, 2025 (property under a binding contract by that date gets only 20% if placed in service in 2026)
 - Standard MACRS depreciation acceleration
-- Permanent 23% Section 199A deduction on rental income
+- Permanent 20% Section 199A deduction on qualifying rental income
 
 ---
 
-*Last Updated: November 2025 (Post-OBBBA)*
+*Last Updated: December 2026*

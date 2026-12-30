@@ -1,16 +1,18 @@
 # Accountable Plans
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
-An accountable plan is an IRS-approved arrangement that allows employers to reimburse employees for business expenses without the reimbursements being treated as taxable wages. When properly structured, accountable plans provide tax-free reimbursements to employees while giving employers full deductions for the business expenses. This is particularly valuable after the Tax Cuts and Jobs Act eliminated unreimbursed employee business expense deductions.
+An accountable plan is an arrangement, meeting the rules of IRC Section 62(c) and Treas. Reg. 1.62-2, that allows employers to reimburse employees for business expenses without the reimbursements being treated as taxable wages. The IRS does not pre-approve these plans. When properly structured, accountable plans provide tax-free reimbursements to employees while the employer deducts the expenses under the normal rules. This is particularly valuable because the deduction for unreimbursed employee business expenses, suspended by the TCJA in 2018, was **permanently eliminated** by the OBBBA in 2025.
 
 ## Key Benefits
 
 - Tax-free reimbursements to employees (no income tax)
 - No FICA taxes on reimbursements (employer and employee)
-- Full deduction for employer
+- Deduction for employer (meals generally 50%; entertainment 0%)
 - Employees don't need to itemize deductions
-- Avoids 2% AGI floor (pre-TCJA) and TCJA elimination
+- Replaces the employee deduction that no longer exists
 - Simple administration when properly structured
 - Flexibility in covered expenses
 
@@ -22,7 +24,7 @@ An accountable plan is an IRS-approved arrangement that allows employers to reim
 |---------------|--------------|--------------|------|
 | **Accountable Plan** | Not taxable | Deductible | No FICA |
 | **Non-Accountable Plan** | Taxable wages | Deductible | Subject to FICA |
-| **Unreimbursed (post-TCJA)** | No deduction | N/A | N/A |
+| **Unreimbursed (2018 onward, permanent)** | No deduction | N/A | N/A |
 | **Salary increase instead** | Taxable wages | Deductible | Subject to FICA |
 
 ### Basic Structure
@@ -56,8 +58,8 @@ An accountable plan is an IRS-approved arrangement that allows employers to reim
 - Vehicle expenses for business use
 - Professional development and education
 - Tools and equipment
-- Client entertainment (limited)
-- Home office expenses (employees)
+- Client meals (entertainment is not deductible by the employer after 2017)
+- Home office expenses (employees who meet the regular and exclusive use and convenience-of-employer tests)
 - Professional dues and subscriptions
 - Uniforms and work clothing
 - Cell phone (business portion)
@@ -68,7 +70,7 @@ An accountable plan is an IRS-approved arrangement that allows employers to reim
 - Amount of expense
 - Time and place of expense
 - Business purpose
-- Names of individuals (for entertainment)
+- Names and business relationship of attendees (for meals)
 
 **Documentation Requirements:**
 | Expense Type | Required Documentation |
@@ -100,35 +102,38 @@ An accountable plan is an IRS-approved arrangement that allows employers to reim
 | Advance timing | Within 30 days of expense |
 | Substantiation | Within 60 days of expense |
 | Return of excess | Within 120 days of expense |
-| Periodic statement | Every quarter |
+| Periodic statement method | Employer sends statements at least quarterly; employee substantiates or returns excess within 120 days of the statement |
 
 ## Types of Accountable Plans
 
 ### Per Diem Arrangements
 
-**IRS-approved per diem rates:**
-- Lodging: Locality-based rates
-- Meals & Incidental Expenses (M&IE): $59-$79/day (2024)
-- High-low simplified: $319/day (high-cost) or $225/day (low-cost)
+**Per diem rates:**
+- Lodging and M&IE by location: [GSA rates](https://www.gsa.gov/travel/plan-book/per-diem-rates), reset each October 1
+- High-low method, October 1, 2026 - September 30, 2027 (Notice 2026-60, [summary](https://www.cpapracticeadvisor.com/2026/09/24/irs-publishes-per-diem-rates-for-business-travelers-for-2026-2027/190521/)): **$329/day** high-cost (including $86 for meals) or **$230/day** low-cost (including $74)
+- High-low method for the prior 12 months: $319 / $225
 
 **Benefits:**
-- No receipt required for meals (under per diem)
+- No receipts required for amounts at or under the per diem
 - Simplified administration
 - Predictable costs
 
 **Requirements:**
 - Time, place, business purpose still required
 - Cannot exceed federal rates
-- Must be in connection with overnight travel
+- Must be in connection with travel away from home
+- Lodging per diem substantiation is not available to an employee who owns more than 10% of the employer; reimburse actual lodging cost instead
 
 ### Mileage Reimbursement
 
-**2024 Standard Mileage Rate:**
-| Purpose | Rate |
-|---------|------|
-| Business | $0.67/mile |
-| Medical/Moving | $0.21/mile |
-| Charitable | $0.14/mile |
+**Standard Mileage Rates (cents per mile):**
+| Purpose | 2025 | Jan 1 - Jun 30, 2026 | Jul 1 - Dec 31, 2026 | 2027 |
+|---------|------|------|------|------|
+| Business | 70 | 72.5 | **76** | 76.5 |
+| Medical / military moving | 21 | 20.5 | 23.5 | 22.5 |
+| Charitable (set by statute) | 14 | 14 | 14 | 14 |
+
+*The business rate changed mid-year in 2026, so a 2026 log needs both rates. Only the business rate applies to an accountable plan. Sources: [IRS 2026 rate](https://www.irs.gov/newsroom/irs-sets-2026-business-standard-mileage-rate-at-725-cents-per-mile-up-25-cents), [Announcement 2026-11](https://www.irs.gov/irb/2026-29_irb), [Notice 2027-02](https://www.irs.gov/pub/irs-drop/n-27-02.pdf).*
 
 **Documentation Required:**
 - Date of trip
@@ -161,7 +166,7 @@ An accountable plan is an IRS-approved arrangement that allows employers to reim
 | Any employer with traveling employees | Tax-free travel reimbursement |
 | Companies with mobile workers | Mileage reimbursement |
 | Professional services firms | Professional development, dues |
-| Sales organizations | Client entertainment, travel |
+| Sales organizations | Client meals, travel |
 | Construction/trades | Tools, equipment, vehicle |
 
 ### Tax Savings Example
@@ -174,7 +179,7 @@ An accountable plan is an IRS-approved arrangement that allows employers to reim
 | Accountable plan | $20,000 | $20,000 | $20,000 |
 | **Savings** | **$8,000** | **$1,530** | **$1,530** |
 
-*Includes employer FICA (7.65%)
+*Includes employer FICA (7.65%). Employee figure assumes a 40% combined tax rate.
 
 ## Implementation Steps
 
@@ -233,21 +238,22 @@ An accountable plan is an IRS-approved arrangement that allows employers to reim
 
 ### Home Office for Employees
 
-**Pre-2026 (TCJA):**
-- Employees cannot deduct home office
-- Employer can reimburse under accountable plan
-- Must meet home office requirements
-- Saves employee significant taxes
+**Current law (permanent):**
+- Employees cannot deduct a home office on the federal return. This did **not** return in 2026
+- Employer can reimburse under an accountable plan
+- Must meet home office requirements (regular and exclusive use, for the employer's convenience)
+- Often used by S corporation owner-employees
 
 **Example:**
 - Home office expenses: $5,000/year
-- Without reimbursement: No deduction (TCJA)
+- Without reimbursement: No federal deduction
 - With accountable plan: $5,000 tax-free reimbursement
 
 ### Owner-Employees
 
 **Considerations:**
 - Must actually incur expenses
+- Partners are not employees; they use the partnership agreement and unreimbursed partnership expense rules instead
 - Cannot reimburse phantom expenses
 - Same substantiation requirements
 - IRS scrutinizes more closely
@@ -286,7 +292,7 @@ An accountable plan is an IRS-approved arrangement that allows employers to reim
 **IRS focus points:**
 - Lavish or extravagant expenses
 - Personal expenses mixed with business
-- Entertainment without business purpose
+- Entertainment, which the employer cannot deduct even with a business purpose
 - Spousal travel without business need
 - Vehicle expenses without mileage log
 
@@ -336,14 +342,17 @@ ABC Consulting has 10 employees who incur the following annual business expenses
 | Employer (FICA) | $8,415 |
 | **Total** | **$44,330/year** |
 
+*Employer income tax is left out. Wages would be fully deductible, but only 50% of the $15,000 of client meals is; at 21% that costs the employer about $1,575 a year.*
+
 ## Key Tax Code References
 
 - **IRC Section 62(c)**: Reimbursed employee expenses
 - **IRC Section 274**: Disallowance of certain entertainment expenses
 - **IRC Section 162**: Trade or business expenses
 - **Treas. Reg. 1.62-2**: Reimbursement arrangements
-- **Rev. Proc. 2019-48**: Per diem rates
-- **Notice 2023-3**: Standard mileage rates
+- **Rev. Proc. 2019-48**: Per diem rules
+- **Notice 2026-60**: Per diem rates from October 1, 2026
+- **Notice 2027-02**: 2027 standard mileage rates
 
 ## Related Strategies
 
@@ -351,7 +360,8 @@ ABC Consulting has 10 employees who incur the following annual business expenses
 - [Vehicle Deductions](vehicle-deductions.md)
 - [Entity Structuring](entity-structuring.md)
 - [Section 199A Maximization](199a-maximization.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*

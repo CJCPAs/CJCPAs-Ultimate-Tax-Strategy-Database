@@ -1,8 +1,10 @@
 # Grantor Retained Annuity Trusts (GRATs)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
-A Grantor Retained Annuity Trust (GRAT) is an irrevocable trust that allows a grantor to transfer appreciating assets to beneficiaries with minimal or no gift tax. The grantor retains an annuity payment for a specified term, and any growth above the IRS assumed rate (Section 7520 rate) passes to beneficiaries tax-free. GRATs are one of the most powerful estate planning tools for transferring wealth.
+A Grantor Retained Annuity Trust (GRAT) is an irrevocable trust that allows a grantor to transfer appreciating assets to beneficiaries with minimal or no gift tax. The grantor retains an annuity payment for a specified term, and any growth above the IRS assumed rate (Section 7520 rate) passes to beneficiaries tax-free. For 2026 the federal exclusion is $15,000,000 per person ($15,480,000 for 2027), so GRATs mainly help people whose estates are, or may grow, above that amount, or who live in a state with its own estate tax.
 
 ## Key Benefits
 
@@ -12,7 +14,7 @@ A Grantor Retained Annuity Trust (GRAT) is an irrevocable trust that allows a gr
 - No use of lifetime gift tax exemption (if properly structured)
 - Particularly effective in low interest rate environments
 - Can be "rolled" into successive GRATs
-- Failed GRAT returns assets with no negative consequence
+- Failed GRAT returns assets to the grantor; the cost is legal, appraisal and administration fees
 
 ## How GRATs Work
 
@@ -48,11 +50,15 @@ A Grantor Retained Annuity Trust (GRAT) is an irrevocable trust that allows a gr
 
 | Month | 7520 Rate |
 |-------|-----------|
-| January 2024 | 5.4% |
-| July 2024 | 5.6% |
+| January 2024 | 5.2% |
 | January 2025 | 5.2% |
+| November 2026 | 6.2% |
+| December 2026 | 6.0% |
+| January 2027 | 6.0% |
 
-*Rates fluctuate monthly based on federal mid-term rates*
+*The rate is 120% of the federal mid-term rate, rounded to the nearest 0.2%, and changes monthly. Sources: [IRS prior-year rates](https://www.irs.gov/Businesses/Small-Businesses-&-Self-Employed/Section-7520-Interest-Rates-for-Prior-Years); [Rev. Rul. 2027-2](https://www.irs.gov/pub/irs-drop/rr-27-02.pdf).*
+
+*The examples below use an illustrative 5.0%. At 6.0% the hurdle is higher and the remainder smaller.*
 
 ## GRAT Mathematics
 
@@ -71,8 +77,8 @@ n = Trust term in years
 
 **Example: $1,000,000 GRAT, 5.0% rate, 2-year term**
 - Annuity factor: 1.8594
-- Annual annuity: $1,000,000 ÷ 1.8594 = $537,839
-- Total annuity payments: $1,075,678
+- Annual annuity: $1,000,000 ÷ 1.85941 = $537,805
+- Total annuity payments: $1,075,610
 - Taxable gift: ~$0
 
 ### GRAT Success Scenario
@@ -81,10 +87,10 @@ If assets grow at 10% (above 5% 7520 rate):
 
 | Year | Beginning Value | Growth (10%) | Annuity Payment | Ending Value |
 |------|---------------:|-------------:|----------------:|-------------:|
-| 1 | $1,000,000 | $100,000 | ($537,839) | $562,161 |
-| 2 | $562,161 | $56,216 | ($537,839) | $80,538 |
+| 1 | $1,000,000 | $100,000 | ($537,805) | $562,195 |
+| 2 | $562,195 | $56,220 | ($537,805) | $80,610 |
 
-**Result**: $80,538 passes to beneficiaries gift-tax-free
+**Result**: $80,610 passes to beneficiaries gift-tax-free. With a 6.0% Section 7520 rate the annuity would be $545,437 and the remainder about $64,583.
 
 ### GRAT Failure Scenario
 
@@ -92,8 +98,8 @@ If assets grow at only 3%:
 
 | Year | Beginning Value | Growth (3%) | Annuity Payment | Ending Value |
 |------|---------------:|------------:|----------------:|-------------:|
-| 1 | $1,000,000 | $30,000 | ($537,839) | $492,161 |
-| 2 | $492,161 | $14,765 | ($506,926)* | $0 |
+| 1 | $1,000,000 | $30,000 | ($537,805) | $492,195 |
+| 2 | $492,195 | $14,766 | ($506,961)* | $0 |
 
 *Adjusted payment to exhaust trust
 
@@ -103,10 +109,11 @@ If assets grow at only 3%:
 
 ### Legal Requirements
 - Irrevocable trust
-- Fixed annuity amount (or increasing by up to 20% annually)
+- Fixed annuity amount (each year's payment may be no more than 120% of the prior year's)
 - Annuity must be paid at least annually
 - Term must be fixed (not tied to grantor's life for zeroed-out GRAT)
 - Cannot be commuted (prepaid)
+- Trust document must bar using notes to pay the annuity and bar additional contributions
 
 ### IRS Requirements
 - Trust must meet IRC Section 2702 requirements
@@ -116,7 +123,7 @@ If assets grow at only 3%:
 
 ### Mortality Risk
 - If grantor dies during term, assets included in estate
-- For zeroed-out GRAT, no worse than not doing GRAT
+- For zeroed-out GRAT, roughly no worse than not doing GRAT (aside from costs)
 - Short terms reduce mortality risk
 - Consider life insurance to hedge
 
@@ -163,7 +170,7 @@ If assets grow at only 3%:
 3. **Rate Analysis**
    - Monitor Section 7520 rates
    - Lower rates = lower hurdle = better
-   - Can lock in rate for 2 months before funding
+   - The rate is the one for the month the GRAT is funded. The two-month look-back in Section 7520(a) is only for transfers with a charitable deduction, so it does not apply to GRATs
 
 4. **Annuity Structure**
    - Level annuity (most common)
@@ -177,7 +184,7 @@ If assets grow at only 3%:
    - Work with qualified estate attorney
    - Include qualified annuity language
    - Name beneficiaries and trustees
-   - Consider pour-over to dynasty trust
+   - GRATs are a poor fit for grandchildren: GST exemption generally cannot be allocated until the annuity term ends (the "ETIP" rule, Section 2642(f)), so consider a non-GST-exempt trust for children as remainder beneficiary
 
 2. **Administrative Setup**
    - Obtain EIN for trust
@@ -226,8 +233,8 @@ If assets grow at only 3%:
 ```
 Year 1: Fund GRAT #1 (2-year term)
 Year 2: Fund GRAT #2 (2-year term)
-Year 3: GRAT #1 remainder → GRAT #3
-Year 4: GRAT #2 remainder → GRAT #4
+Each year: Annuity payments received from earlier GRATs → fund a new 2-year GRAT
+At end of each term: Remainder (if any) → beneficiaries or continuing trust
 (Continue rolling)
 ```
 
@@ -235,15 +242,19 @@ Year 4: GRAT #2 remainder → GRAT #4
 - Reduces mortality risk
 - Captures short-term appreciation events
 - Failed GRATs restart fresh
-- Successful GRATs compound
+- One strong year is not offset by a later weak one
 
 ### Shark-Fin GRAT
 
-**Structure**: Back-loaded annuity with small initial payments, large final payment
+**Structure**: Back-loaded annuity in which each payment is up to 120% of the prior year's
 
-**Example ($1,000,000, 10-year term):**
-- Years 1-9: $10,000/year
-- Year 10: Balloon payment of ~$900,000
+**Warning:** A true "shark-fin" schedule (tiny payments, then one balloon) does **not** qualify. Treas. Reg. 25.2702-3(b)(1)(ii) disregards any part of a payment above 120% of the prior year's, which could turn most of the transfer into a taxable gift.
+
+**Example ($1,000,000, 10-year zeroed-out term, 5.0% rate, payments rising 20% a year):**
+- Year 1: about $53,549
+- Year 10: about $276,299
+- Level alternative: about $129,505 every year
+- If assets grow 10% a year, the remainder is about $667,000 with rising payments versus about $530,000 with level payments
 
 **Benefits:**
 - Maximizes growth time before large payment
@@ -269,7 +280,7 @@ Year 4: GRAT #2 remainder → GRAT #4
 1. Fund GRAT with appreciating asset
 2. GRAT remainder pours into IDGT
 3. Sell additional assets to IDGT for note
-4. Double leverage of estate planning techniques
+4. Watch GST tax: a GRAT remainder usually is not GST-exempt, so do not mix it with a GST-exempt IDGT without advice
 
 ## Risks & Considerations
 
@@ -288,7 +299,7 @@ Year 4: GRAT #2 remainder → GRAT #4
 ### Interest Rate Risk
 - Higher 7520 rates = higher hurdle
 - Monitor rates when planning
-- Lock in favorable rates
+- Fund in the month with the more favorable published rate
 - Consider waiting for rate decreases
 
 ### Legislative Considerations (Post-OBBBA)
@@ -319,47 +330,50 @@ Margaret, age 60, owns $5 million in pre-IPO stock (basis: $500,000). The compan
 **Structure:**
 - 2-year zeroed-out GRAT
 - Section 7520 rate: 5.0%
-- Annual annuity: $2,689,195
+- Annual annuity: $2,689,024
 - Taxable gift: ~$0
+
+**Valuation caution:** The appraisal must reflect facts known at funding, including a planned IPO or sale. In Chief Counsel Advice 202152018 the IRS argued that a GRAT funded on an appraisal that ignored a pending deal failed entirely as a qualified annuity. The earlier in the process, the better.
 
 ### Projected Outcomes
 
-**If IPO successful ($15M value):**
+**If IPO successful (stock worth $10M after year 1, $15M after year 2):**
 
 | Year | Beginning Value | Growth | Annuity Payment | Ending Value |
 |------|---------------:|-------:|----------------:|-------------:|
-| 1 | $5,000,000 | $5,000,000 | ($2,689,195) | $7,310,805 |
-| 2 | $7,310,805 | $2,000,000 | ($2,689,195) | $6,621,610 |
+| 1 | $5,000,000 | $5,000,000 | ($2,689,024) | $7,310,976 |
+| 2 | $7,310,976 | $3,655,488 | ($2,689,024) | $8,277,439 |
 
 **Result:**
-- Remainder to beneficiaries: $6,621,610
+- Remainder to beneficiaries: $8,277,439
 - Gift tax: $0
-- Estate tax saved (40%): $2,648,644
+- Estate tax saved (40%, if Margaret's estate exceeds her exclusion): up to $3,310,976
+- Trade-off: beneficiaries take Margaret's low carryover basis, so a later sale can trigger capital gains tax that a step-up at death would have avoided
 
-**If IPO fails (stock worth $3M):**
+**If IPO fails (stock worth $4M after year 1, $3M after year 2):**
 
 | Year | Beginning Value | Growth | Annuity Payment | Ending Value |
 |------|---------------:|-------:|----------------:|-------------:|
-| 1 | $5,000,000 | ($1,000,000) | ($2,689,195) | $1,310,805 |
-| 2 | $1,310,805 | ($310,805) | ($1,000,000)* | $0 |
+| 1 | $5,000,000 | ($1,000,000) | ($2,689,024) | $1,310,976 |
+| 2 | $1,310,976 | ($327,744) | ($983,232)* | $0 |
 
 *Trust exhausted
 
 **Result:**
 - Remainder to beneficiaries: $0
-- No downside—Margaret receives assets back through annuity
+- Margaret receives the assets back through the annuity; she is out the setup and appraisal costs
 
 ### Alternative: Rolling GRAT Approach
 
-Instead of single 2-year GRAT, Margaret could use four 6-month GRATs:
-- GRAT 1: $1,250,000 (Jan-June Year 1)
-- GRAT 2: $1,250,000 (July-Dec Year 1)
-- GRAT 3: $1,250,000 (Jan-June Year 2)
-- GRAT 4: $1,250,000 (July-Dec Year 2)
+Instead of a single GRAT, Margaret could stagger four 2-year GRATs (the annuity is paid at least annually, and practitioners rarely go shorter than two years):
+- GRAT 1: $1,250,000 (January Year 1)
+- GRAT 2: $1,250,000 (July Year 1)
+- GRAT 3: $1,250,000 (January Year 2)
+- GRAT 4: $1,250,000 (July Year 2)
 
 **Benefits:**
-- Lower mortality risk
-- Captures appreciation at multiple points
+- Spreads mortality risk
+- Captures appreciation at multiple points (but stock moved after the IPO misses the earlier growth)
 - Failed GRATs can be re-funded
 
 ## GRAT vs. Other Techniques
@@ -367,8 +381,8 @@ Instead of single 2-year GRAT, Margaret could use four 6-month GRATs:
 | Technique | Gift Tax | Estate Inclusion Risk | Income Tax | Complexity |
 |-----------|----------|----------------------|------------|------------|
 | GRAT | Zero (if zeroed-out) | If die during term | Grantor pays | Medium |
-| IDGT Sale | Uses exemption | None (if structured properly) | Grantor pays | High |
-| FLP/LLC | Discounted gift | None | Pass-through | High |
+| IDGT Sale | Seed gift uses exemption | Low if structured properly; the unpaid note stays in the estate | Grantor pays | High |
+| FLP/LLC | Discounted gift | Yes, Section 2036 if control or enjoyment is kept | Pass-through | High |
 | Outright Gift | Full value | None | Carryover basis | Low |
 
 ## Key Tax Code References
@@ -378,7 +392,8 @@ Instead of single 2-year GRAT, Margaret could use four 6-month GRATs:
 - **IRC Section 2036**: Estate inclusion for retained interests
 - **IRC Section 2039**: Estate inclusion for annuities
 - **Treas. Reg. 25.2702-3**: Qualified interests
-- **Rev. Proc. 2024-1**: Section 7520 rates
+- **IRC Section 2642(f)**: Estate tax inclusion period (GST)
+- **Monthly AFR revenue rulings**: Section 7520 rates (January 2027: Rev. Rul. 2027-2)
 
 ## Related Strategies
 
@@ -387,8 +402,8 @@ Instead of single 2-year GRAT, Margaret could use four 6-month GRATs:
 - [Family Limited Partnerships](family-limited-partnerships.md)
 - [Dynasty Trusts](dynasty-trusts.md)
 - [Exit Planning](exit-planning.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: November 2025 (Post-OBBBA)*
-*GRATs Remain Effective—Transfer Appreciation Above 7520 Rate Tax-Free*
+*Last Updated: December 2026*

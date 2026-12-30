@@ -1,5 +1,7 @@
 # Business Tax Credits (WOTC, Disabled Access & More)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Business tax credits provide dollar-for-dollar reduction of tax liability, making them significantly more valuable than deductions. Many credits are underutilized because businesses don't know they qualify or find the documentation requirements burdensome. This guide covers the major employment and accessibility credits available to businesses of all sizes.
@@ -8,21 +10,24 @@ Business tax credits provide dollar-for-dollar reduction of tax liability, makin
 
 | Credit | Status | Expiration/Extension |
 |--------|--------|---------------------|
-| Work Opportunity Tax Credit (WOTC) | Active | Through December 31, 2025 |
+| Work Opportunity Tax Credit (WOTC) | **Lapsed** | Not available for employees who start after December 31, 2025, unless Congress renews it |
 | Disabled Access Credit | Permanent | No expiration |
-| Employer-Provided Childcare Credit | Permanent | No expiration |
-| Small Employer Health Insurance Credit | Permanent | No expiration |
+| Employer-Provided Childcare Credit | Permanent, enhanced from 2026 | No expiration |
+| Paid Family and Medical Leave Credit (Section 45S) | Permanent (OBBBA) | No expiration |
+| Small Employer Health Insurance Credit | Permanent | No expiration (2-year limit per employer) |
 | Empowerment Zone Credit | Expired | Ended December 31, 2025 |
-| Indian Employment Credit | Active | Through December 31, 2025 |
+| Indian Employment Credit | **Expired** | Ended with tax years beginning after December 31, 2021 ([IRC §45A(f)](https://www.law.cornell.edu/uscode/text/26/45A)) |
 | Employer Differential Pay Credit | Permanent | No expiration |
 
-**2026 Alert:** WOTC requires congressional extension. Plan to claim credits before potential expiration.
+**WOTC status (December 2026):** No renewal was found. Wages paid in 2026 to employees hired by December 31, 2025 can still earn the credit. Past lapses were often renewed retroactively, so some employers keep collecting Form 8850 within 28 days of hire, but a renewal is not guaranteed and should not be budgeted. [Status summary](https://clearstarttax.com/lame-duck-tax-deal-2026-expired-provisions/)
 
 ## Work Opportunity Tax Credit (WOTC)
 
 ### Overview
 
-The WOTC provides a tax credit for hiring individuals from targeted groups who face significant barriers to employment. It's one of the most valuable and underutilized employment credits.
+*The rules below apply to employees who began work on or before December 31, 2025.*
+
+The WOTC provided a tax credit for hiring individuals from targeted groups who face significant barriers to employment.
 
 ### Credit Amounts
 
@@ -55,7 +60,7 @@ The WOTC provides a tax credit for hiring individuals from targeted groups who f
 
 **Pre-Screening (Critical):**
 - IRS Form 8850 must be submitted within 28 days of start date
-- Cannot certify after 28-day window
+- A Form 8850 filed after the 28-day window is generally not accepted
 - State Workforce Agency (SWA) must certify
 - Keep certification for records
 
@@ -104,7 +109,9 @@ Eligible Expense Range = $251 - $10,250
 
 **Small Business Definition:**
 - Gross receipts ≤ $1,000,000 for prior year, OR
-- No more than 30 full-time employees
+- No more than 30 full-time employees in the prior year
+
+The credit covers access improvements to existing facilities, not new construction. Costs beyond the credit may qualify for the Section 190 barrier-removal deduction (up to $15,000 a year).
 
 ### Example Calculation
 
@@ -115,8 +122,8 @@ Eligible Expense Range = $251 - $10,250
 | Total eligible expenses | $10,000 |
 | Less: Floor amount | ($250) |
 | Creditable amount | $9,750 |
-| Credit (50%) | $4,875 |
-| **Maximum credit** | **$5,000** |
+| **Credit (50%)** | **$4,875** |
+| Maximum possible credit | $5,000 |
 
 ## Employer-Provided Childcare Credit (Section 45F)
 
@@ -126,11 +133,13 @@ Employers can claim a credit for providing childcare facilities and resources to
 
 ### Credit Calculation
 
-| Component | Credit Rate | Maximum |
+| Component | Through 2025 | 2026 and later |
 |-----------|-------------|---------|
-| Qualified childcare facility expenditures | 25% | $150,000 |
-| Qualified childcare resource/referral services | 10% | Included in max |
-| **Total Maximum Credit** | | **$150,000** |
+| Qualified childcare facility expenditures | 25% | **40%** (50% for eligible small businesses) |
+| Qualified childcare resource/referral services | 10% | 10% |
+| **Total Maximum Credit** | **$150,000** | **$500,000** ($600,000 for eligible small businesses) |
+
+Source: [BDO OBBBA provision tracker](https://www.bdo.com/insights/tax/tracking-key-provisions-in-reconciliation-tax-bill)
 
 ### Qualified Expenditures
 
@@ -139,11 +148,10 @@ Employers can claim a credit for providing childcare facilities and resources to
 - Acquisition of facility
 - Rehabilitation of facility
 - Operating costs of facility
+- Payments to a qualified childcare provider under contract to serve employees
 
 **Resource & Referral Services:**
-- Childcare referral programs
-- Dependent care assistance programs
-- Contractor payments for childcare services
+- Childcare referral programs under contract
 
 ### Requirements
 
@@ -159,14 +167,14 @@ Employers can claim a credit for providing childcare facilities and resources to
 **If facility ceases to be qualified childcare facility:**
 - Recapture credit over 10 years
 - Percentage recaptured decreases each year
-- Year 1-3: 100% recapture
-- Year 10: 10% recapture
+- Years 1-3: 100% recapture
+- Then declining (85%, 70%, 55%, 40%, 25%), 10% in years 9-10, and none after year 10
 
 ## Small Employer Health Insurance Credit (Section 45R)
 
 ### Overview
 
-Small employers who provide health insurance coverage to employees may qualify for a credit to offset premium costs.
+Small employers who provide health insurance coverage to employees may qualify for a credit to offset premium costs. **It can be claimed for only two consecutive tax years.**
 
 ### Credit Amount
 
@@ -179,7 +187,7 @@ Small employers who provide health insurance coverage to employees may qualify f
 
 | Requirement | Threshold |
 |-------------|-----------|
-| Average annual wages | < $56,000 (2024, indexed) |
+| Average annual wages | < $68,200 (2026, indexed) |
 | Number of FTEs | < 25 |
 | Employer premium contribution | ≥ 50% of employee-only coverage |
 | Coverage through | SHOP Marketplace |
@@ -187,12 +195,14 @@ Small employers who provide health insurance coverage to employees may qualify f
 ### Phase-Out
 
 **Credit phases out as:**
-- Average wages exceed $28,000 (indexed)
+- Average wages exceed $34,100 for 2026 ([Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf)) or $35,162.04 for 2027 ([Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf))
 - FTEs exceed 10
 
 **Full credit requires:**
 - ≤ 10 FTEs
-- Average wages ≤ $28,000
+- Average wages ≤ $34,100 (2026)
+
+The premium base is capped at the average small-group premium for the area, and the premium deduction is reduced by the credit.
 
 ### Calculation Example
 
@@ -208,7 +218,9 @@ Small employers who provide health insurance coverage to employees may qualify f
 
 ### Overview
 
-Credit for wages and health insurance costs paid to enrolled members of Indian tribes (and their spouses) who work on or near an Indian reservation.
+**Expired for tax years beginning after December 31, 2021.** Keep this section for prior-year carryforwards and in case Congress renews it.
+
+Credit for wages and health insurance costs paid to enrolled members of Indian tribes (and their spouses) who worked on or near an Indian reservation.
 
 ### Credit Calculation
 
@@ -244,10 +256,16 @@ Maximum Credit per Employee = $4,000
 
 | Requirement | Detail |
 |-------------|--------|
-| Employee size | ≤ 50 employees |
+| Employer size | Any size (the former 50-employee limit ended after 2015) |
 | Military service | Active duty > 30 days |
 | Differential pay | Wages paid during service |
 | Payment | Must continue some compensation |
+
+## Paid Family and Medical Leave Credit (Section 45S)
+
+- Made permanent by the OBBBA
+- Requires a written policy; voluntary leave only (state-mandated leave does not earn the credit)
+- See Form 8994 instructions for current rates and options
 
 ## Credit Stacking and Limitations
 
@@ -335,7 +353,7 @@ ABC Manufacturing:
 | John | Ex-felon | 1,500 | $30,000 | $2,400 |
 | Maria | SNAP (age 25) | 2,000 | $35,000 | $2,400 |
 | Tom | Long-term unemployed | 800 | $18,000 | $2,400 |
-| Sarah | Qualified veteran (disabled) | 2,000 | $45,000 | $9,600 |
+| Sarah | Qualified veteran (service-connected disability, unemployed 6+ months) | 2,000 | $45,000 | $9,600 |
 | **Total** | | | | **$16,800** |
 
 ### Disabled Access Credit
@@ -350,7 +368,7 @@ ABC Manufacturing:
 
 Credit: 50% × ($9,500 - $250) = **$4,625**
 
-*(Company too large for Disabled Access Credit—must use deduction instead)*
+*(Company too large for Disabled Access Credit: over both $1M receipts and 30 full-time employees. It can look at the Section 190 deduction instead.)*
 
 ### Total Credits
 
@@ -360,7 +378,9 @@ Credit: 50% × ($9,500 - $250) = **$4,625**
 | *(Disabled Access—not eligible)* | $0 |
 | **Total Tax Credits** | **$16,800** |
 
-At 21% corporate rate, equivalent to $80,000 in deductions
+Because wage deductions drop by the credit, the after-tax benefit at the 21% corporate rate is $16,800 × 79% = **$13,272**.
+
+**Hired in 2026 instead:** the WOTC would be **$0** under current law.
 
 ## Common Mistakes
 
@@ -395,8 +415,9 @@ At 21% corporate rate, equivalent to $80,000 in deductions
 - [Section 179 Deduction](section-179-deduction.md)
 - [Entity Structuring](entity-structuring.md)
 - [Accountable Plans](accountable-plans.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
-*WOTC Requires Pre-Screening Within 28 Days—Don't Miss the Deadline!*
+*Last Updated: December 2026*
+*WOTC Has Lapsed for Employees Starting After December 31, 2025*

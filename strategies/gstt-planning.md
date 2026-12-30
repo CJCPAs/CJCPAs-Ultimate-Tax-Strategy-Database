@@ -1,19 +1,23 @@
 # Generation-Skipping Transfer Tax (GSTT) Planning
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The Generation-Skipping Transfer Tax (GSTT or GST tax) is a federal tax imposed on transfers of property to beneficiaries who are two or more generations below the transferor (e.g., grandchildren). At a flat 40% rate IN ADDITION to any gift or estate tax, the GSTT can be devastating without proper planning. Strategic use of the GST exemption and careful structuring can eliminate or minimize this tax.
 
 ## Effective Dates & Key Law Changes
 
-| Provision | 2024 | 2025 (Pre-OBBBA) | 2025 (Post-OBBBA) and Beyond |
-|-----------|------|------------------|------------------------------|
-| GST Exemption | $13,610,000 | ~$13,990,000 | $15,000,000 (permanent) |
+| Provision | 2025 | 2026 | 2027 |
+|-----------|------|------|------|
+| GST Exemption | $13,990,000 | $15,000,000 | $15,480,000 |
 | GST Tax Rate | 40% | 40% | 40% |
-| Annual Exclusion (GST) | $18,000 | $19,000 | ~$19,000 (indexed) |
+| Annual Exclusion | $19,000 | $19,000 | $20,000 |
 | Exemption Portability | None | None | None (GST not portable) |
 
-**OBBBA Update (July 4, 2025):** The One Big Beautiful Bill Act permanently set the GST exemption at $15,000,000 per person. Unlike the estate tax exemption, **GST exemption is NOT portable between spouses**. Each spouse must use their own exemption or lose it at death.
+*Sources: [Rev. Proc. 2024-40](https://www.irs.gov/pub/irs-drop/rp-24-40.pdf) (2025), [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) (2026), [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf) (2027).*
+
+**OBBBA Update (July 4, 2025):** The One Big Beautiful Bill Act set the GST exemption at $15,000,000 per person for transfers **after December 31, 2025**, indexed for inflation after 2026, with no sunset. The 2025 amount stayed at $13,990,000. Unlike the estate tax exemption, **GST exemption is NOT portable between spouses**. Each spouse must use their own exemption or lose it at death.
 
 ## Key Concepts
 
@@ -45,13 +49,19 @@ The Generation-Skipping Transfer Tax (GSTT or GST tax) is a federal tax imposed 
 
 **Without GST Planning:**
 ```
-Estate to Grandchild: $10,000,000
+Estate (exemptions already used): $10,000,000
 Estate Tax (40%): $4,000,000
 Remaining: $6,000,000
-GST Tax (40% of $6M): $2,400,000
-Net to Grandchild: $3,600,000
 
-Effective Rate: 64%
+Via a trust for a child that later passes to grandchildren
+(taxable termination, tax-inclusive, no growth assumed):
+GST Tax (40% of $6M): $2,400,000
+Net to Grandchild: $3,600,000   Effective Rate: 64%
+
+Outright to a grandchild at death
+(direct skip, tax computed on the net amount):
+GST Tax ($6M × 40% / 1.40): $1,714,286
+Net to Grandchild: $4,285,714   Effective Rate: ~57%
 ```
 
 **With GST Exemption:**
@@ -100,7 +110,7 @@ Inclusion Ratio = 1 - (GST Exemption Allocated / Value of Transfer)
 
 ### Exemption Allocation Example
 
-**$20,000,000 transfer to grandchildren's trust:**
+**$20,000,000 transfer to grandchildren's trust** (full allocation needs both spouses' exemptions, for example through gift splitting):
 
 | Allocation | Exemption Used | Inclusion Ratio | GST Tax on $20M Distribution |
 |------------|----------------|-----------------|------------------------------|
@@ -119,25 +129,31 @@ Inclusion Ratio = 1 - (GST Exemption Allocated / Value of Transfer)
 - Even if no gift tax due
 
 **Include:**
-- Part 2 (GST) of Schedule A
-- Schedule C (GST exemption allocation)
-- Schedule D (if trust transfers)
+- Schedule A, Part 2 (direct skips) or Part 3 (indirect skips)
+- Schedule D (GST tax computation and exemption reconciliation)
+- A Notice of Allocation when allocating to a trust
+- Use the form version for the year of the gift; Schedule C is for a deceased spouse's unused exclusion, not GST
 
 ### Trust GST Status
 
-**GST Trust:** Trust where skip persons may receive distributions
+Two different terms are easy to confuse:
+
+- **Skip-person trust (Section 2613):** only skip persons hold interests in it. A transfer to it is a direct skip, taxed (or exempted) at transfer.
+- **"GST trust" (Section 2632(c)):** a trust that *could* have a generation-skipping transfer later, unless a statutory exception applies. It can have children as beneficiaries. Exemption is allocated automatically to it unless you elect out.
 
 **Determining Trust Status:**
-- Identify all potential beneficiaries
-- If ANY non-skip beneficiary can receive, NOT a GST trust
-- Separate trusts may be needed for different generations
+- Identify all potential beneficiaries and generations
+- Elect in or out of GST-trust treatment on Form 709 rather than relying on the automatic rules
+- Separate trusts may be needed for exempt and non-exempt property
 
 ### Annual Exclusion for GST
 
-**Direct skips qualify for annual exclusion if:**
-- Present interest gift
-- Or Crummey power granted
-- Amount: $18,000 (2024), $19,000 (2025)
+**Direct skips are free of GST tax under the annual exclusion if:**
+- Outright present-interest gift, or
+- Gift to a trust for **one** grandchild only, with the trust assets included in that grandchild's estate if he or she dies before it ends (Section 2642(c)(2))
+- Amount: $19,000 (2025 and 2026), $20,000 (2027)
+
+**Trap:** A Crummey power in a multi-beneficiary trust can earn the *gift* tax annual exclusion but **not** the GST exclusion. GST exemption must be allocated to those gifts.
 
 **Educational/Medical Exclusion:**
 - Also exempt from GST
@@ -152,14 +168,14 @@ Inclusion Ratio = 1 - (GST Exemption Allocated / Value of Transfer)
 |-----------|----------------------|
 | Wealth to grandchildren planned | High |
 | Dynasty trust contemplated | Critical |
-| Estate over $14M (single) | High |
-| Estate over $28M (married) | Critical |
+| Estate over $15M (single, 2026) | High |
+| Estate over $30M (married, 2026) | Critical |
 | Pre-deceased child with grandchildren | High |
 | Charitable planning to skip persons | Moderate |
 
 ### GST Planning Importance
 
-With a permanent $15,000,000 GST exemption per person under OBBBA, strategic planning remains essential. While there is no longer sunset urgency, maximizing the exemption's effectiveness through proper allocation and trust structuring can protect wealth for multiple generations.
+With a GST exemption of $15,000,000 per person in 2026 (indexed, no sunset), strategic planning remains essential. While there is no longer sunset urgency, maximizing the exemption's effectiveness through proper allocation and trust structuring can protect wealth for multiple generations.
 
 ## Planning Strategies
 
@@ -172,7 +188,7 @@ With a permanent $15,000,000 GST exemption per person under OBBBA, strategic pla
 4. Fund with full exemption amount
 5. Properly allocate on Form 709
 
-**Result:** $15M per person permanently GST-exempt
+**Result:** Up to $15M per person (2026) placed in GST-exempt trusts, along with later growth
 
 ### Strategy 2: Leverage Discounted Assets
 
@@ -182,9 +198,10 @@ With a permanent $15,000,000 GST exemption per person under OBBBA, strategic pla
 |-------|-----|------------------|----------------|
 | FLP Interest | $20M | $13M (35% discount) | $13M |
 | LLC Interest | $15M | $10M (33% discount) | $10M |
-| Remainder Interest | $10M | $5M (actuarial) | $5M |
 
-**Outcome:** Transfer more value with same exemption
+**Outcome:** Transfer more value with same exemption, if the discount holds up. The IRS regularly challenges discounts and may apply Section 2036, so get a qualified appraisal.
+
+**Does not work:** Allocating exemption to the actuarial value of a remainder in a GRAT, QPRT or similar trust. Under the ETIP rule (Section 2642(f)) the allocation takes effect only when the retained interest ends, at the value then.
 
 ### Strategy 3: GST Exempt Dynasty Trust
 
@@ -210,7 +227,7 @@ With a permanent $15,000,000 GST exemption per person under OBBBA, strategic pla
 
 **Structure:**
 - Create ILIT for grandchildren
-- Allocate GST exemption to premiums
+- Allocate GST exemption to every premium gift (Crummey powers alone do not cover GST)
 - Death benefit is GST-exempt
 - Multiplies exemption value
 
@@ -223,12 +240,14 @@ With a permanent $15,000,000 GST exemption per person under OBBBA, strategic pla
 
 **Tax-free transfers to grandchildren:**
 
-| Method | Annual Amount (2025) | 10-Year Total |
+| Method | Annual Amount (2025-2026) | 10-Year Total |
 |--------|---------------------|---------------|
 | Direct gift (present interest) | $19,000 | $190,000 |
 | 529 (5-year election) | $95,000 | $190,000 |
-| Crummey trust | $19,000 | $190,000 |
+| Single-grandchild trust meeting Section 2642(c)(2) | $19,000 | $190,000 |
 | Direct tuition/medical | Unlimited | Unlimited |
+
+For 2027 the figures are $20,000 a year and $100,000 for the 529 election.
 
 **Multiply:** 2 grandparents × 4 grandchildren = 8 annual exclusions
 
@@ -256,15 +275,15 @@ With a permanent $15,000,000 GST exemption per person under OBBBA, strategic pla
 
 | Mistake | Consequence | Prevention |
 |---------|-------------|------------|
-| Non-skip beneficiary in trust | Trust not GST trust | Separate trusts by generation |
-| Future interest gift | No annual exclusion | Use Crummey powers |
+| Treating a trust with children as beneficiaries as a direct skip | Wrong tax timing and allocation | Classify the trust first |
+| Future interest gift | No annual exclusion | Use Crummey powers for gift tax, and allocate GST exemption |
 | Wrong inclusion ratio | Unexpected tax | Calculate and verify |
 
 ## Case Study
 
 ### Scenario
-William and Elizabeth, both 68 in 2025:
-- Combined estate: $35,000,000
+William and Elizabeth, both 68 in 2026:
+- Combined estate: $55,000,000
 - Three children, six grandchildren
 - Want to benefit grandchildren significantly
 
@@ -286,8 +305,9 @@ William and Elizabeth, both 68 in 2025:
 
 2. **Asset selection (with discounts):**
    - FLP interests at 30% discount
-   - Actual value transferred: ~$43,000,000
-   - GST exemption used: $30,000,000
+   - Underlying value transferred: ~$43,000,000 (most of their estate, so they must be sure they can live on the rest)
+   - GST and gift tax exemption used: $30,000,000
+   - Discounts and Section 2036 are audit targets; see [Family Limited Partnerships](family-limited-partnerships.md)
 
 3. **Allocation:**
    - File Form 709 for each spouse
@@ -305,7 +325,7 @@ William and Elizabeth, both 68 in 2025:
 | GST tax on distribution | Variable | $0 |
 | Estate tax at each gen | 40% | 0% (in trust) |
 
-**Multi-Generational Savings:** $50,000,000+ in GST taxes avoided
+**Multi-Generational Savings:** A 40% transfer tax on $247,000,000 would be about $98,800,000 (in dollars 30 years from now). The actual result depends on growth, spending, trust law and future tax law.
 
 ## GST Planning Checklist
 
@@ -356,7 +376,8 @@ William and Elizabeth, both 68 in 2025:
 - [GRATs](grats.md)
 - [ILITs](ilits.md)
 - [Family Limited Partnerships](family-limited-partnerships.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: November 2025 (Post-OBBBA)*
+*Last Updated: December 2026*

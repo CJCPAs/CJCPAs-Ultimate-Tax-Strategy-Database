@@ -1,16 +1,18 @@
 # Augusta Rule (Section 280A)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
-The Augusta Rule, named after the Masters golf tournament practice of homeowners renting their homes during the event, allows individuals to rent their personal residence for up to 14 days per year and exclude all rental income from taxation. This strategy enables business owners to rent their homes to their businesses for meetings and events, creating a business deduction while generating tax-free personal income.
+The Augusta Rule, named after the Masters golf tournament practice of homeowners renting their homes during the event, allows individuals to rent a dwelling they use as a residence for **fewer than 15 days** per year and exclude all rental income from taxation. Some business owners rent their homes to their businesses for meetings and events, creating a business deduction while generating tax-free personal income. The exclusion itself is in the statute; the **business deduction** is where taxpayers lose, because rent must be ordinary, necessary, reasonable, and documented.
 
 ## Key Benefits
 
 - Up to 14 days of tax-free rental income annually
-- No limitation on amount of daily rental rate (must be reasonable)
+- No statutory limit on the daily rate, but the business can deduct only a reasonable market rent
 - Creates business deduction for the company
-- No reporting requirement on personal return
-- Legitimate tax arbitrage opportunity
+- Income excluded on the personal return (see [reporting](#step-5-annual-compliance) if a Form 1099-MISC is issued)
+- Specific statutory exclusion (IRC Section 280A(g))
 
 ## How It Works
 
@@ -18,7 +20,7 @@ The Augusta Rule, named after the Masters golf tournament practice of homeowners
 1. Business pays fair market rent to business owner for use of home
 2. Business receives tax deduction for rent expense
 3. Owner receives rental income tax-free (up to 14 days)
-4. **Result**: Deduction created without corresponding taxable income
+4. **Result**: Deduction created without corresponding taxable income, if the rent survives audit
 
 ### Example
 - Business owner rents home to S Corp for 12 board meetings
@@ -26,15 +28,19 @@ The Augusta Rule, named after the Masters golf tournament practice of homeowners
 - Annual rental income: $30,000
 - Tax-free to owner (Section 280A exclusion)
 - $30,000 deduction to S Corp
-- At 37% tax rate: **$11,100 in tax savings**
+- At 37% tax rate: up to **$11,100 in tax savings** (about $8,900 if the rent also reduces income eligible for the 20% QBI deduction)
+
+**Caution:** This pattern, a monthly meeting at a high rate, is what the Tax Court cut back sharply in *Sinopoli v. Commissioner*, [T.C. Memo. 2023-105](https://www.leagle.com/decision/intco20230815m93). See [Audit Risk Factors](#audit-risk-factors).
 
 ## Requirements
 
 ### 14-Day Rule Requirements
-- Rental cannot exceed 14 days per calendar year
-- Property must be personal residence
+- Total rental of the home to **everyone** cannot exceed 14 days in the year; day 15 makes all of the rent taxable
+- Property must be used by the owner as a residence during the year
+- No rental expenses are deductible against the excluded income
 - Rental must be at arm's length fair market value
 - Legitimate business purpose required
+- The renter must be a separate taxpayer (corporation or partnership). A sole proprietor or single-member disregarded LLC cannot rent from its own owner
 
 ### Documentation Requirements
 - **Board resolutions** authorizing location use
@@ -58,7 +64,7 @@ The Augusta Rule, named after the Masters golf tournament practice of homeowners
 - Companies holding regular board or shareholder meetings
 - Businesses that host client events or training
 - Owners with upscale homes (higher FMV rental)
-- S corporations and partnerships
+- S corporations, C corporations, and partnerships
 
 ### Good Candidates
 - Professional practices holding partner meetings
@@ -157,8 +163,9 @@ The Augusta Rule, named after the Masters golf tournament practice of homeowners
 
 3. **Tax Reporting**
    - Business deducts rent expense
-   - Owner does NOT report income on personal return
-   - No Form 1099 required
+   - Owner excludes the income under Section 280A(g)
+   - The business generally must issue Form 1099-MISC (rents) when it pays an individual $600 or more in 2025, **$2,000 or more in 2026**, or $2,100 or more in 2027
+   - If a 1099-MISC is issued, many preparers report the rent and back out the excluded amount with an explanation, so IRS matching does not generate a notice
 
 ## Risks & Considerations
 
@@ -167,6 +174,8 @@ The Augusta Rule, named after the Masters golf tournament practice of homeowners
 - **Lack of documentation**: No business purpose evidence
 - **No substance**: Meetings not actually held
 - **Related party scrutiny**: Higher audit risk for self-dealing
+- ***Sinopoli* (T.C. Memo. 2023-105)**: the Tax Court [greatly reduced](https://www.currentfederaltaxdevelopments.com/blog/2023/8/15/tax-court-greatly-reduces-rent-deduction-for-s-corporation-where-taxpayer-attempted-to-take-advantage-of-the-masters-rule) an S corporation's deductions for rent paid to shareholders for meetings at their homes
+- **Comparables must match the actual use**: a few people around a table is not comparable to a hotel ballroom
 
 ### Compliance Pitfalls
 - Exceeding 14-day limit (becomes taxable rental)
@@ -196,7 +205,7 @@ The Augusta Rule, named after the Masters golf tournament practice of homeowners
 - Partner meetings
 - Strategic planning sessions
 - Employee training events
-- Client appreciation events
+- Client appreciation events (rent for entertainment is not deductible under Section 274)
 - New product launches
 - Company retreat days
 - Annual meetings
@@ -223,17 +232,23 @@ Dr. Johnson owns a medical practice (S Corp) and has a home valued at $2 million
    - **Total: 13 days**
 
 2. **FMV Analysis**:
-   - Comparable hotel meeting rooms: $1,500/day
-   - Country club event space: $3,000/day
-   - Executive conference center: $2,500/day
-   - **Determined rate: $2,800/day** (includes outdoor space, parking, kitchen)
+   - Hotel meeting room for a similar group size: $1,500/day
+   - Country club event space: $3,000/day (rejected: larger capacity, staffed, not comparable)
+   - Executive conference center: $2,500/day (rejected: includes services the home does not)
+   - **Determined rate: $1,500/day**, based on the only like-for-like quote
 
 3. **Annual Benefit**:
-   - Rental income: 13 days × $2,800 = $36,400
-   - Tax-free to Dr. Johnson
-   - Deduction to S Corp: $36,400
+   - Rental income: 13 days × $1,500 = $19,500
+   - Excluded by Dr. Johnson
+   - Deduction to S Corp: $19,500
    - Combined tax rate (federal + state): 42%
-   - **Annual tax savings: $15,288**
+   - **Annual tax savings: up to $8,190**
+   - At the $2,800/day a promoter might suggest, the claimed savings would be $15,288, but the excess rent is exposed to disallowance plus a 20% accuracy penalty
+
+4. **Weak Points to Fix First**:
+   - The holiday event works only if it is mainly for rank-and-file employees (Section 274(e)(4))
+   - The client seminars must be education, not entertainment
+   - A practice with its own conference room must explain why the home was needed
 
 ### Documentation Maintained
 - Board resolution from January
@@ -247,24 +262,28 @@ Dr. Johnson owns a medical practice (S Corp) and has a home valued at $2 million
 
 - **IRC Section 280A(g)**: 14-day rental exclusion
 - **IRC Section 162**: Business expense deduction
-- **Treas. Reg. 1.280A-1**: Dwelling unit rental rules
-- **Prop. Reg. 1.280A-3**: Definition of dwelling unit
+- **IRC Section 274**: Entertainment disallowance
+- **Prop. Reg. 1.280A-1**: Definition of dwelling unit and general rules
+- **Prop. Reg. 1.280A-3**: Rental of dwelling units
+- ***Sinopoli v. Commissioner***, T.C. Memo. 2023-105
+- ***Jadhav v. Commissioner***, T.C. Memo. 2023-140
 
 ## Related Strategies
 
 - [Entity Structuring](entity-structuring.md)
 - [Hire Your Kids](hire-your-kids.md)
 - [199A Maximization](199a-maximization.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ## Effective Dates
 
 | Provision | Effective Date | Status |
 |-----------|---------------|--------|
 | Section 280A(g) 14-Day Rule | Long-standing provision | Permanent - No expiration |
-| Rental Income Exclusion | Enacted 1976 | Active for 2026 tax year |
+| Rental Income Exclusion | Enacted 1976 | In effect for 2026 and 2027 |
 
-**2026 Planning Note**: This strategy remains fully available for the 2026 tax year. No legislative changes are pending that would affect this provision.
+**2026-2027 Planning Note**: The OBBBA did not change Section 280A(g). Check for new legislation each year.
 
 ---
 
-*Last Updated: 11.27.25*
+*Last Updated: December 2026*

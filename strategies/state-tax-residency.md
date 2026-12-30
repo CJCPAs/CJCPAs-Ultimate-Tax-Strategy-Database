@@ -1,14 +1,16 @@
 # State Tax Residency Planning
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 State tax residency planning involves strategically establishing or changing domicile to minimize state income tax liability. With state income tax rates ranging from 0% to over 13%, proper residency planning can save hundreds of thousands of dollars over a lifetime. This is particularly valuable for retirees, remote workers, business owners planning an exit, and high-income individuals with geographic flexibility.
 
 ## Key Benefits
 
-- Eliminate or reduce state income tax (0% in 9 states)
+- Eliminate or reduce state income tax (9 states do not tax wages as of 2026; Washington will from 2028 on income over $1 million)
 - Avoid taxation of retirement income
-- Reduce capital gains tax on business sales
+- Reduce state tax on some business sales (stock and other intangibles; gain on real estate and in-state business assets is usually still taxed where located)
 - Estate/inheritance tax savings
 - Asset protection benefits in some states
 - Flexibility in retirement location
@@ -21,49 +23,57 @@ State tax residency planning involves strategically establishing or changing dom
 |-------|-------|
 | Alaska | No income or sales tax |
 | Florida | Popular retirement destination |
-| Nevada | No corporate income tax |
-| New Hampshire | Tax on interest/dividends only (phasing out) |
+| Nevada | No corporate income tax; commerce tax on gross revenue over $4 million |
+| New Hampshire | Interest and dividends tax repealed for periods after 2024 |
 | South Dakota | Trust-friendly laws |
 | Tennessee | Previously taxed investment income |
-| Texas | No corporate income tax |
-| Washington | No income tax, but capital gains tax (challenged) |
+| Texas | No individual income tax; businesses may owe franchise (margin) tax |
+| Washington | Capital gains tax of 7% (9.9% on gains above $1 million) after a standard deduction, upheld by the state supreme court in 2023. A 9.9% tax on income above $1 million was enacted in 2026 to start January 1, 2028, and is being challenged ([WA DOR](https://dor.wa.gov/income-tax)). Also has a state estate tax |
 | Wyoming | Very business-friendly |
 
-### Low Income Tax States
+### Low Income Tax States (2026)
+
+*Main source: [Tax Foundation, 2026 state income tax rates](https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/). Rates marked † were not reconfirmed for 2026; check the state.*
 
 | State | Top Rate | Notes |
 |-------|----------|-------|
 | Arizona | 2.5% | Flat rate |
 | North Dakota | 2.5% | Low rates |
-| Indiana | 3.05% | Flat rate |
-| Pennsylvania | 3.07% | Flat rate, no retirement income tax |
-| Michigan | 4.25% | Flat rate |
-| Colorado | 4.4% | Flat rate |
-| Utah | 4.65% | Flat rate |
+| Ohio | 2.75% | Flat rate above about $26,050; municipal income taxes are common |
+| Indiana | 2.95% | Flat rate (2.9% in 2027); county income taxes also apply |
+| Pennsylvania | 3.07%† | Flat rate; most retirement income exempt; local earned income taxes and an inheritance tax apply |
+| Kentucky | 3.5% | Flat rate |
+| North Carolina | 3.99% | Flat rate |
+| Michigan | 4.25%† | Flat rate |
+| Colorado | 4.4%† | Flat rate |
+| Utah | 4.45% | Flat rate |
 
 ### High Income Tax States
 
 | State | Top Rate | Threshold (Single) |
 |-------|----------|-------------------|
 | California | 13.3% | $1,000,000+ |
-| New Jersey | 10.75% | $5,000,000+ |
+| New York | 10.9% | $25,000,000+ (6.85% applies around $1 million; New York City adds up to 3.876%) |
+| New Jersey | 10.75% | $1,000,000+ |
+| Hawaii | 11% | Threshold rose under a 2024 law; check current table |
 | Oregon | 9.9% | $125,000+ |
-| Minnesota | 9.85% | $183,340+ |
-| New York | 10.9% | $25,000,000+ |
-| Vermont | 8.75% | $229,550+ |
-| Hawaii | 11% | $200,000+ |
+| Minnesota | 9.85% | About $200,000 (indexed) |
+| Massachusetts | 9% | 5% plus a 4% surtax above about $1 million (indexed) |
+| Vermont | 8.75% | About $250,000 (indexed) |
 | Washington DC | 10.75% | $1,000,000+ |
 
 ### Tax Savings Potential
 
-**$1 Million Income - Annual State Tax:**
+**$1 Million Taxable Income, Single Filer - Approximate Annual State Tax:**
 | State | Tax | vs. No-Tax State |
 |-------|-----|------------------|
-| California | $130,000 | $130,000 savings |
-| New York | $85,000 | $85,000 savings |
-| New Jersey | $90,000 | $90,000 savings |
+| California | ~$104,000 | ~$104,000 savings |
+| New York (state only) | ~$68,500 | ~$68,500 savings |
+| New Jersey | ~$74,600 | ~$74,600 savings |
 | Texas | $0 | — |
 | Florida | $0 | — |
+
+*Estimates from graduated brackets in effect around 2025, before credits. The top rate applies only to income above the top threshold, so do not multiply all income by it. Property, sales, insurance and estate taxes differ too; compare the whole cost of living in each state.*
 
 ## Domicile vs. Residence
 
@@ -83,10 +93,12 @@ State tax residency planning involves strategically establishing or changing dom
 **Day Count Rules:**
 | State | Days Threshold | Additional Requirements |
 |-------|---------------|------------------------|
-| New York | 183 days | + Permanent place of abode |
-| California | 9+ months | Presumption of residency |
-| Connecticut | 183 days | + Permanent place of abode |
-| New Jersey | 183 days | Primary residency test |
+| New York | More than 183 days | + Permanent place of abode maintained for substantially all of the year |
+| California | More than 9 months | Presumption of residency; fewer days do not prove nonresidency (facts and circumstances) |
+| Connecticut | More than 183 days | + Permanent place of abode |
+| New Jersey | More than 183 days | + Permanent place of abode |
+
+In New York, any part of a day generally counts as a day.
 
 ## Requirements for Domicile Change
 
@@ -99,7 +111,7 @@ State tax residency planning involves strategically establishing or changing dom
 ### Intent to Remain
 - Must intend new state as permanent home
 - Subjective but demonstrated by actions
-- Not temporary or for tax purposes only
+- Must be real, not a paper move. Moving *because of* taxes is legal, but the move itself has to be genuine
 
 ### Documentation Requirements
 
@@ -123,7 +135,7 @@ State tax residency planning involves strategically establishing or changing dom
 - Document travel with receipts, credit cards
 - Keep detailed calendar
 - Consider cell phone location data
-- Aim for <183 days in prior state
+- Aim for well under 183 days in prior state. Day counts alone do not end your old domicile
 
 ## Client Fit Criteria
 
@@ -141,10 +153,12 @@ State tax residency planning involves strategically establishing or changing dom
 
 | Event | Potential Savings |
 |-------|-------------------|
-| $5M business sale (CA→FL) | $665,000 |
-| $1M annual income (NY→TX) | $85,000/year |
-| $2M estate (OR→WA) | $200,000 estate tax |
-| $500K RSU vesting (CA→NV) | $65,000 |
+| $5M gain on sale of stock (CA→FL) | Up to ~$636,000 |
+| $1M annual income not sourced to NY (NY→TX) | ~$68,500/year |
+| $2M estate (OR→a state with no estate tax, such as NV) | ~$101,000 estate tax (Oregon taxes estates above $1M) |
+| $500K RSU vesting (CA→NV) | Only the share tied to workdays after leaving CA; possibly little |
+
+*Moving from Oregon to Washington would not remove estate tax: Washington taxes estates above $3 million, with top rates changed more than once recently (reported as 10% to 20% for deaths on or after July 1, 2026; confirm with the Washington Department of Revenue).*
 
 ### Planning Timeline
 
@@ -183,9 +197,9 @@ State tax residency planning involves strategically establishing or changing dom
 
 **For large liquidity events:**
 1. Plan exit/sale 2+ years out
-2. Establish domicile in no-tax state immediately
+2. Establish domicile in no-tax state well before a letter of intent or binding agreement (income may be treated as earned before the move otherwise)
 3. Build substantial presence in new state
-4. Maintain <183 days in prior state
+4. Stay well under 183 days in prior state
 5. Complete transaction after domicile established
 
 **Best for:** Business sales, IPO, large capital gains
@@ -210,31 +224,32 @@ State tax residency planning involves strategically establishing or changing dom
 **California's Aggressive Taxation:**
 - Taxes worldwide income of residents
 - Sources certain income to CA even after departure
-- Stock options/RSUs sourced to CA for work performed in CA
+- Stock options/RSUs sourced to CA for work performed in CA ([FTB Pub. 1004](https://www.ftb.ca.gov/forms/misc/1004.html), [Pub. 1100](https://www.ftb.ca.gov/forms/misc/1100.html))
 - Audits departing high-income residents
 
 **Safe Exit Approach:**
 1. Establish domicile elsewhere
-2. Do NOT return for >45 days in first year (safer than 60-day rule)
-3. Liquidate CA investments before departure if possible
+2. Keep return visits short. California has no general day-count safe harbor for people who simply move. Its statutory safe harbor (R&TC §17014(d)) covers someone outside California under an employment contract for at least 546 consecutive days, with no more than 45 days of return visits a year and no more than $200,000 of intangible income
+3. Do **not** sell appreciated stocks or funds before leaving: gain recognized while a resident is fully taxed by California. Gain on intangibles sold after a genuine move is generally sourced to the new home state, while California real estate stays taxable in California whenever it is sold
 4. Keep meticulous records
 5. Expect audit if high-income
 
 **RSU/Option Sourcing:**
 - CA taxes based on where services performed
-- If granted while CA resident, portion always sourced to CA
+- For most awards, CA taxes the share of workdays in California between grant and vest (RSUs) or grant and exercise (options), even after you move
 - Plan option exercises around residency changes
 
 ### New York Exit Planning
 
 **New York's Audit Focus:**
-- 183+ days + permanent place of abode = statutory resident
+- More than 183 days + permanent place of abode = statutory resident
 - "Permanent place of abode" broadly defined
 - Active audit program for high-income departures
+- "Convenience of the employer" rule: remote days worked outside New York for a New York employer are generally taxed by New York unless the employer requires the location
 
 **Best Practices:**
 1. Sell or rent (arm's length) NY home
-2. Spend fewer than 183 days in NY
+2. Spend well under 183 days in NY
 3. Document every day (cell phone, credit cards)
 4. Change all legal documents immediately
 5. Join organizations in new state
@@ -251,11 +266,11 @@ State tax residency planning involves strategically establishing or changing dom
 - No income tax
 - No estate/inheritance tax
 - Strong asset protection (homestead)
-- No residency requirement (day count)
+- No minimum day count, but domicile must be genuine
 - Declaration of Domicile filing
 
 **Florida Declaration of Domicile:**
-- File with county clerk
+- File with the clerk of the circuit court
 - Sworn statement of domicile
 - Creates legal record
 - Not conclusive but helpful
@@ -322,23 +337,23 @@ State tax residency planning involves strategically establishing or changing dom
 ## Case Study
 
 ### Scenario
-Michael, 55, is CEO of a California tech company. Company is being acquired for $30 million (his equity stake). He's considering retiring after the sale.
+Michael, 55, is CEO of a California tech company. He owns founder stock with a negligible basis and expects a $30 million stock sale. He is considering retiring after the sale. *(Assumes no Section 1202 exclusion, and that none of the proceeds are compensation.)*
 
 ### Current Situation
 - California resident
 - Sale proceeds: $30 million
-- California tax on sale: ~$4 million
-- Federal tax on sale: ~$6 million (LTCG + NIIT)
-- Net proceeds (staying in CA): ~$20 million
+- California tax on sale: ~$3.96 million
+- Federal tax on sale: ~$7.14 million (20% + 3.8% NIIT)
+- Net proceeds (staying in CA): ~$18.9 million
 
 ### Relocation Strategy
 
 **Timeline:**
-- January 2024: Purchase home in Nevada
-- February 2024: Sell CA home, move family
-- March 2024: Update all documentation
-- 2024: Spend <45 days in CA
-- 2025: Complete sale (after full year as NV resident)
+- January 2026: Purchase home in Nevada
+- February 2026: Sell CA home, move family
+- March 2026: Update all documentation
+- 2026: Move day-to-day work out of California and keep visits short
+- 2027: Negotiate and complete sale (after a full year as an NV resident)
 
 **Execution:**
 - Nevada driver's license
@@ -354,17 +369,23 @@ Michael, 55, is CEO of a California tech company. Company is being acquired for 
 | Metric | Stay in CA | Move to NV |
 |--------|------------|------------|
 | Sale proceeds | $30,000,000 | $30,000,000 |
-| Federal tax | $6,000,000 | $6,000,000 |
-| California tax | $4,000,000 | $0 |
+| Federal tax | ~$7,140,000 | ~$7,140,000 |
+| California tax | ~$3,960,000 | $0 |
 | Nevada tax | N/A | $0 |
-| **Net proceeds** | **$20,000,000** | **$24,000,000** |
-| **Tax savings** | — | **$4,000,000** |
+| **Net proceeds** | **~$18,900,000** | **~$22,860,000** |
+| **Tax savings** | — | **~$3,960,000** |
+
+**What could undo this:**
+- A deal already under negotiation or signed before the move
+- Continuing to run the company from California, or keeping a home and family there
+- Proceeds that are really compensation (bonus, retention pay, options, RSUs), which California can tax by workdays
+- An asset sale or a deemed asset sale election (such as Section 338(h)(10)) by a pass-through entity, which can leave the gain sourced to California
 
 ### Ongoing Benefits
 - No state income tax on investment income
 - No state tax on retirement distributions
 - No Nevada estate tax
-- Quality of life (lower cost, no state tax)
+- Living costs and lifestyle differ; decide on the whole picture
 
 ## Key Tax Code References
 
@@ -372,10 +393,11 @@ Michael, 55, is CEO of a California tech company. Company is being acquired for 
 - Each state has its own residency statutes
 - California: Revenue & Taxation Code §17014
 - New York: Tax Law §605
-- Florida: No income tax statute
+- Florida: Declaration of domicile, Fla. Stat. §222.17
 
 **Federal:**
-- IRC Section 164: State tax deduction
+- IRC Section 164: State tax deduction ($40,400 cap for 2026, reduced to no less than $10,000 at higher incomes)
+- 4 U.S.C. §114: States may not tax most retirement income of former residents
 - IRC Section 1366: S Corp pass-through
 - IRC Section 199A: QBI deduction (state impact)
 
@@ -386,7 +408,8 @@ Michael, 55, is CEO of a California tech company. Company is being acquired for 
 - [Stock Options](stock-options.md)
 - [Social Security Optimization](social-security-optimization.md)
 - [Retirement Plan Optimization](retirement-plan-optimization.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*

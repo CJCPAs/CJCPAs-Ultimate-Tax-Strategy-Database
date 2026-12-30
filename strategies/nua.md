@@ -1,5 +1,7 @@
 # Net Unrealized Appreciation (NUA) Strategy
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Net Unrealized Appreciation (NUA) is a tax strategy that allows employees to pay long-term capital gains tax rates (instead of ordinary income rates) on the appreciation of employer stock held in a qualified retirement plan. When executed properly, NUA can save hundreds of thousands of dollars in taxes on highly appreciated company stock.
@@ -7,7 +9,7 @@ Net Unrealized Appreciation (NUA) is a tax strategy that allows employees to pay
 ## Key Benefits
 
 - Convert ordinary income to long-term capital gains
-- Save up to 17% on appreciated employer stock (37% vs. 20%)
+- Save up to 17 percentage points on the appreciation (37% vs. 20%). NUA itself is also excluded from the 3.8% net investment income tax (Treas. Reg. 1.1411-8)
 - Immediate access to stock (no 10% early withdrawal penalty on NUA)
 - Step-up in basis at death for post-distribution appreciation
 - Simple execution when requirements are met
@@ -34,8 +36,8 @@ Net Unrealized Appreciation (NUA) is a tax strategy that allows employees to pay
 |-----------|-------------|----------|
 | Cost basis | Ordinary income (37%) | Ordinary income (37%) |
 | NUA (appreciation) | Ordinary income (37%) | LTCG (20%) |
-| Post-distribution gain | LTCG (20%) | LTCG (20%) |
-| 10% penalty (if <59½) | Yes, on full amount | Only on cost basis |
+| Growth after distribution/rollover | Ordinary income when withdrawn from the IRA | STCG or LTCG by holding period |
+| 10% penalty (if <59½) | Yes, on full amount, unless an exception applies | Only on cost basis, unless an exception applies |
 
 ### Visual Example
 
@@ -70,18 +72,18 @@ Net Unrealized Appreciation (NUA) is a tax strategy that allows employees to pay
 - All other investments in the plan
 - From ALL similar plans (all 401(k)s, all profit-sharing, etc.)
 - Cannot be partial distribution
+- Prior partial withdrawals after the same triggering event can disqualify a later attempt; check the history before moving anything
 
 ### 3. Triggering Event
 **Distribution must be due to one of:**
-- Separation from service (not for self-employed)
+- Separation from service (common-law employees only)
 - Attainment of age 59½
 - Death
 - Disability (for self-employed only)
 
-### 4. Participation Requirement
-- Must have participated in plan for 5+ years
-- OR triggering event is death/disability
-- Clock starts at first contribution
+### 4. No Minimum Participation Period
+- The old five-year participation rule applied to averaging and capital gain elections for lump sums. It is **not** a requirement for NUA under Section 402(e)(4)(D)
+- The plan itself may have vesting or distribution rules to check
 
 ## Client Fit Criteria
 
@@ -91,10 +93,10 @@ Net Unrealized Appreciation (NUA) is a tax strategy that allows employees to pay
 |----------------|----------------|
 | High NUA relative to cost basis | Maximizes LTCG benefit |
 | High tax bracket | Greater ordinary income savings |
-| Age 59½+ | Avoids penalty on cost basis |
+| Age 59½+, or left the employer in or after the year of turning 55 | Avoids penalty on cost basis |
 | Needs current income | Stock accessible immediately |
 | Has other retirement assets | Can roll non-stock to IRA |
-| Appreciates concentrated risk | Stock remains concentrated |
+| Plans to sell soon after distribution | NUA is long-term gain with no holding period, so there is no need to keep the concentration |
 
 ### NUA Analysis Thresholds
 
@@ -104,6 +106,8 @@ Net Unrealized Appreciation (NUA) is a tax strategy that allows employees to pay
 | 60-80% | Usually favorable |
 | 40-60% | Analyze carefully |
 | Below 40% | Often not favorable |
+
+*These bands are rules of thumb, not legal tests. The comparison also depends on years of deferral given up, rates and the state.*
 
 ### Less Ideal Candidates
 - Low appreciation in stock
@@ -137,7 +141,7 @@ Net Unrealized Appreciation (NUA) is a tax strategy that allows employees to pay
 
 4. **Verify Requirements**
    - Triggering event occurred?
-   - 5-year participation met?
+   - Any earlier distributions since the triggering event?
    - Can complete lump-sum in one year?
    - Identify all plans of same type
 
@@ -212,7 +216,8 @@ If plan tracks specific tax lots:
 2. Pay ordinary income tax on cost basis
 3. Hold stock 1+ year (for post-distribution appreciation)
 4. Donate to charity or DAF
-5. Deduct FMV, avoid capital gains on NUA + additional gain
+5. Deduct FMV (up to 30% of AGI for appreciated stock given to a public charity), avoid capital gains on NUA + additional gain
+6. From 2026, itemized charitable gifts count only above 0.5% of AGI, and the benefit is capped at 35% for top-bracket taxpayers
 
 ### Estate Planning Consideration
 
@@ -239,6 +244,7 @@ If plan tracks specific tax lots:
 
 ### 10% Early Withdrawal Penalty
 - If under 59½, penalty applies to cost basis
+- Exception: separation from service in or after the year the employee turns 55 (this exception is lost for money rolled to an IRA)
 - NOT to NUA portion
 - May offset some NUA benefit for younger taxpayers
 
@@ -278,10 +284,10 @@ Robert, age 62, is retiring from a Fortune 500 company after 30 years:
 |----------|-------------|--------------|-----------|
 | Full IRA Rollover (defer) | $0 now | $0 now | $0 now |
 | Later IRA distribution | $630,000* | $210,000* | $840,000* |
-| NUA Strategy | $63,000 + $283,500** | $0 (roll to IRA) | $346,500 now |
+| NUA Strategy | $63,000 + $337,500** | $0 (roll to IRA) | $400,500 now, plus $210,000 later |
 
 *Assumes 42% rate on entire amount when distributed
-**$63,000 = basis × 42%; $283,500 = NUA × 21% (LTCG + NIIT)
+**$63,000 = basis × 42%; $337,500 = NUA × 25% (20% federal long-term gain + 5% state, assuming the state taxes gains at its ordinary rate). NIIT does not apply to NUA. The $337,500 is due only when the stock is sold.
 
 ### Strategy Comparison Over Time
 
@@ -292,12 +298,14 @@ Robert, age 62, is retiring from a Fortune 500 company after 30 years:
 - Net to Robert: $1,160,000
 
 **With NUA:**
-- Pay $346,500 now
-- Stock sold: $1,500,000 - $346,500 = $1,153,500 investable
+- Pay $400,500 now (stock sold right away)
+- Stock sold: $1,500,000 - $400,500 = $1,099,500 investable
 - Other $500,000 in IRA, distributed over 20 years
 - Tax on IRA distributions (42%): $210,000
-- Total tax: $346,500 + $210,000 = $556,500
-- **Tax savings: $283,500**
+- Total tax: $400,500 + $210,000 = $610,500
+- **Tax savings: $229,500** in nominal dollars
+
+**Two cautions on this comparison:** it ignores the value of deferring tax for up to 20 years, and it assumes a flat 42% rate. Spread over 20 years, Robert's IRA withdrawals could fall in lower brackets, which would shrink or erase the savings. Run a year-by-year projection.
 
 ### Additional Considerations
 - Robert can immediately diversify the stock
@@ -328,8 +336,8 @@ Robert, age 62, is retiring from a Fortune 500 company after 30 years:
                     └──────────┬──────────┘
                                │ Yes
                     ┌──────────▼──────────┐
-                    │ Can tolerate        │ No  ──► Consider partial NUA
-                    │ concentration?      │
+                    │ Beats rollover in a │ No  ──► Consider partial NUA
+                    │ year-by-year model? │        or full rollover
                     └──────────┬──────────┘
                                │ Yes
                                ▼
@@ -346,7 +354,7 @@ Robert, age 62, is retiring from a Fortune 500 company after 30 years:
 - **IRC Section 72(t)**: Early distribution penalty
 - **IRC Section 1(h)**: Capital gains rates
 - **Treas. Reg. 1.402(a)-1(b)**: NUA regulations
-- **Notice 98-24**: Lump-sum distribution guidance
+- **Notice 98-24**: Capital gain treatment of NUA and later appreciation
 
 ## Related Strategies
 
@@ -355,7 +363,9 @@ Robert, age 62, is retiring from a Fortune 500 company after 30 years:
 - [Stock Options](stock-options.md)
 - [Tax Loss Harvesting](tax-loss-harvesting.md)
 - [Charitable Strategies](charitable-strategies.md)
+- [Capital Gains Planning](capital-gains-planning.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*

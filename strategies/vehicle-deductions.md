@@ -1,5 +1,7 @@
 # Vehicle Deductions
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Vehicle deductions allow businesses and self-employed individuals to deduct the costs of using vehicles for business purposes. Taxpayers can choose between the standard mileage rate method and the actual expense method, each with distinct advantages. Proper vehicle expense documentation and method selection can result in significant tax savings.
@@ -17,12 +19,14 @@ Vehicle deductions allow businesses and self-employed individuals to deduct the 
 
 ### Standard Mileage Rate
 
-**2024 Rates:**
-| Purpose | Rate per Mile |
-|---------|---------------|
-| Business | $0.67 |
-| Medical/Moving | $0.21 |
-| Charitable | $0.14 |
+**Rates per mile:**
+| Purpose | 2025 | Jan-Jun 2026 | Jul-Dec 2026 | 2027 |
+|---------|------|------|------|------|
+| Business | $0.70 | $0.725 | $0.76 | $0.765 |
+| Medical; moving (military and certain others only) | $0.21 | $0.205 | $0.235 | $0.225 |
+| Charitable | $0.14 | $0.14 | $0.14 | $0.14 |
+
+Sources: [IRS, 2026 rates](https://www.irs.gov/newsroom/irs-sets-2026-business-standard-mileage-rate-at-725-cents-per-mile-up-25-cents), [mid-2026 change, I.R.B. 2026-29](https://www.irs.gov/irb/2026-29_irb), [Notice 2027-2](https://www.irs.gov/pub/irs-drop/n-27-02.pdf). **For 2026, split your log at July 1.**
 
 **What's Included:**
 - Gas and oil
@@ -34,8 +38,12 @@ Vehicle deductions allow businesses and self-employed individuals to deduct the 
 **What's NOT Included (Add Separately):**
 - Parking fees (business)
 - Tolls (business)
-- Interest on auto loan (if itemizing actual expenses)
-- Personal property taxes on vehicle
+- Business share of auto loan interest, if self-employed (even with the standard rate)
+- Personal property taxes on vehicle (business share)
+
+**Who can deduct:** self-employed people and businesses. Employees cannot deduct unreimbursed vehicle costs on the federal return (now permanent), with narrow exceptions such as reservists and performing artists; ask the employer for an [accountable plan](accountable-plans.md).
+
+**Personal car-loan interest (2025-2028):** a separate deduction of up to $10,000 a year covers loans on new, U.S.-assembled vehicles bought for personal use, with income phase-outs. The same interest cannot be deducted twice.
 
 ### Actual Expense Method
 
@@ -60,7 +68,7 @@ Business Deduction = Total Expenses × Business Use Percentage
 | Record keeping | Mileage log | All receipts + log |
 | Best for | High mileage, cheap car | Expensive car, low mileage |
 | Depreciation | Automatic (in rate) | Calculate separately |
-| Flexibility | Can switch (with rules) | Can switch to standard |
+| Flexibility | Can switch to actual later (straight-line depreciation) | Generally locked in if used in the first year |
 | First-year bonus | No | Yes (Section 179/bonus) |
 
 ## Business Use Percentage
@@ -71,17 +79,17 @@ Business Deduction = Total Expenses × Business Use Percentage
 - Travel between work locations
 - Client/customer visits
 - Business errands
-- Travel to temporary work locations (< 1 year)
+- Travel to temporary work locations (expected to last 1 year or less)
 - NOT: Commuting (home to regular office)
 
 **Commuting Exception:**
 | Situation | Deductible? |
 |-----------|-------------|
 | Home to office | No (commuting) |
-| Home office to client | Yes (business) |
+| Home office to client | Yes, if the home office is your principal place of business |
 | Office to client | Yes (business) |
 | Client to client | Yes (business) |
-| Home to temporary work site | Yes (business) |
+| Home to temporary work site | Yes, if you also have a regular workplace elsewhere (or the site is outside your metropolitan area) |
 | Personal errands | No |
 
 ### Mileage Log Requirements
@@ -105,6 +113,7 @@ Business Deduction = Total Expenses × Business Use Percentage
 
 **To use standard mileage:**
 - Own or lease the vehicle
+- **Choose it in the first year** the vehicle is available for business (for a lease, use it for the whole lease)
 - Not operating five or more vehicles simultaneously (fleet)
 - Not claiming Section 179 or bonus depreciation on vehicle
 - Not claimed MACRS depreciation using method other than straight-line
@@ -124,23 +133,27 @@ Business Deduction = Total Expenses × Business Use Percentage
 
 ### Depreciation Options
 
-**Luxury Auto Limits (2024) - Passenger Vehicles:**
+**Luxury Auto Limits (placed in service in 2026) - Passenger Vehicles:**
 
 | Year | With Bonus | Without Bonus |
 |------|------------|---------------|
-| Year 1 | $20,400 | $12,400 |
+| Year 1 | $20,300 | $12,300 |
 | Year 2 | $19,800 | $19,800 |
 | Year 3 | $11,900 | $11,900 |
 | Year 4+ | $7,160 | $7,160 |
 
+Per Rev. Proc. 2026-15 ([Journal of Accountancy](https://www.journalofaccountancy.com/news/2026/mar/irs-issues-higher-2026-depreciation-limits-for-passenger-automobiles/)); reduce for personal use. Limits for 2027 had not been published as of December 2026.
+
 **Heavy Vehicles (>6,000 lbs GVWR) - No Luxury Limits:**
 
-| Method | Deduction |
+| Method | 2026 Deduction |
 |--------|-----------|
-| Section 179 (SUV) | Up to $30,500 |
-| Section 179 (Truck/Van) | Up to $1,220,000 |
-| Bonus depreciation | 60% (2024) |
+| Section 179 (SUV) | Up to $32,000 ($33,100 for 2027) |
+| Section 179 (pickup with a bed of 6 feet or more, or cargo van) | Up to $2,560,000 ($2,640,000 for 2027), limited to business income |
+| Bonus depreciation | 100% if **acquired after January 19, 2025**; otherwise 20% if placed in service in 2026 |
 | MACRS | 5-year recovery |
+
+**Business use must be more than 50%** for Section 179, bonus or accelerated depreciation. If it later drops to 50% or less, part of the earlier deduction becomes income.
 
 ### When Actual Expense Makes Sense
 
@@ -154,7 +167,7 @@ Business Deduction = Total Expenses × Business Use Percentage
 
 ### Actual Expense Calculation Example
 
-**Vehicle: $60,000 SUV, 6,500 lb GVWR**
+**Vehicle: $60,000 SUV, 6,500 lb GVWR, bought and placed in service in 2026**
 **Business use: 80%**
 **Annual miles: 15,000 total, 12,000 business**
 
@@ -165,31 +178,33 @@ Business Deduction = Total Expenses × Business Use Percentage
 | Insurance | $2,000 | $1,600 |
 | Repairs | $500 | $400 |
 | Registration | $400 | $320 |
-| Depreciation* | $30,500 | $24,400 |
-| **Total** | | **$29,920** |
+| Depreciation* | $60,000 | $48,000 |
+| **Total** | | **$53,520** |
 
-*Section 179 (SUV cap: $30,500)
+*Business basis is $60,000 × 80% = $48,000. Section 179 covers $32,000 (the SUV cap, applied to the business portion) and 100% bonus covers the other $16,000.
 
-**Compare to Standard Mileage:**
-12,000 miles × $0.67 = $8,040
+**Compare to Standard Mileage (miles spread evenly over 2026):**
+6,000 miles × $0.725 + 6,000 miles × $0.76 = $8,910
 
-**Actual expense saves: $21,880**
+**Actual expense is larger in Year 1 by $44,610.** After that, depreciation is used up and only operating costs remain, and selling the vehicle can bring back ordinary income.
 
 ## Heavy Vehicle Strategy
 
 ### Qualifying Vehicles (>6,000 lbs GVWR)
 
-**SUVs (Subject to $30,500 Section 179 cap):**
+*Check the GVWR on the driver's door label: weights vary by year and trim, and some versions below are at or under 6,000 lbs.*
+
+**SUVs (Subject to $32,000 Section 179 cap for 2026):**
 - BMW X5/X7
 - Mercedes GLS/G-Wagon
 - Range Rover
 - Cadillac Escalade
 - Lincoln Navigator
 - Lexus LX
-- Jeep Grand Cherokee
+- Jeep Grand Cherokee (some models)
 - Ford Explorer (some models)
 
-**Trucks/Vans (No 179 cap):**
+**Trucks/Vans (No SUV cap if the cargo bed is at least 6 feet and not readily accessible from the cab, or for qualifying cargo vans; short-bed crew cabs get the SUV cap):**
 - Ford F-150/F-250/F-350
 - Chevy Silverado
 - RAM 1500/2500/3500
@@ -199,18 +214,17 @@ Business Deduction = Total Expenses × Business Use Percentage
 
 ### Heavy Vehicle First-Year Deduction
 
-**Example: $80,000 Heavy SUV, 100% Business:**
+**Example: $80,000 Heavy SUV, 100% Business, acquired and placed in service in 2026:**
 
 | Method | Deduction |
 |--------|-----------|
-| Section 179 | $30,500 |
-| Bonus (60%) | $29,700* |
-| MACRS | $3,960 |
-| **Year 1 Total** | **$64,160** |
+| Section 179 | $32,000 |
+| Bonus (100% of the remaining $48,000) | $48,000 |
+| **Year 1 Total** | **$80,000** |
 
-*60% of ($80,000 - $30,500)
+Bonus alone gives the same total. A deduction is not a refund: at a 24% rate, $80,000 of deductions saves about $19,200 of income tax on an $80,000 purchase.
 
-**Example: $60,000 Pickup Truck, 100% Business:**
+**Example: $60,000 Pickup Truck (6-foot or longer bed), 100% Business:**
 
 | Method | Deduction |
 |--------|-----------|
@@ -252,8 +266,8 @@ Business Deduction = Total Expenses × Business Use Percentage
 | Method | Description |
 |--------|-------------|
 | Annual Lease Value | IRS table based on FMV |
-| Cents-per-mile | $0.67/personal mile (2024) |
-| Commuting valuation | $1.50/one-way commute |
+| Cents-per-mile | $0.725 (Jan-Jun 2026), $0.76 (Jul-Dec 2026), $0.765 (2027) per personal mile; only for vehicles under an annual IRS value cap and used enough for business |
+| Commuting valuation | $1.50/one-way commute (written policy required; not for most owners and executives) |
 
 ### Employer Best Practices
 - Require mileage logs
@@ -268,19 +282,22 @@ Business Deduction = Total Expenses × Business Use Percentage
 | Situation | Can Switch To |
 |-----------|---------------|
 | First year with vehicle | Either method |
-| Used standard, want actual | Yes (but no MACRS already used) |
-| Used actual, want standard | Yes (but straight-line depreciation only going forward) |
-| Used Section 179/Bonus | Cannot use standard mileage |
+| Used standard in Year 1 (owned vehicle), want actual | Yes, using straight-line depreciation over the remaining life |
+| Used actual in Year 1, want standard | Generally no for that vehicle |
+| Used Section 179, bonus or accelerated MACRS | Cannot use standard mileage for that vehicle, ever |
+| Leased vehicle on standard mileage | No; must stay with it for the whole lease |
 
-### Strategic Switching
+### Planning the Choice
 
-**Year 1-3:** Use actual expense with Section 179/bonus
-**Year 4+:** Switch to standard mileage (depreciation exhausted, standard may be higher)
+- Starting with the standard rate keeps both options open for an owned vehicle
+- Taking Section 179 or bonus in Year 1 commits you to actual expenses for as long as you use that vehicle
+- You cannot take the large first-year write-off and then switch to the standard rate
+- Under either method, depreciation reduces basis (part of each standard-rate mile counts as depreciation), so a sale or trade-in can produce taxable gain
 
 ## Case Study
 
 ### Scenario
-Tom, a self-employed consultant, buys a new vehicle:
+Tom, a self-employed consultant, buys a new vehicle in January 2026:
 - Vehicle: Cadillac Escalade ($85,000)
 - GVWR: 7,400 lbs (qualifies as heavy SUV)
 - Business use: 90%
@@ -289,7 +306,7 @@ Tom, a self-employed consultant, buys a new vehicle:
 ### Year 1 Comparison
 
 **Standard Mileage:**
-- 16,200 miles × $0.67 = $10,854
+- 8,100 miles × $0.725 + 8,100 miles × $0.76 = $12,029
 
 **Actual Expense:**
 | Item | Total | Business (90%) |
@@ -297,26 +314,28 @@ Tom, a self-employed consultant, buys a new vehicle:
 | Gas | $5,000 | $4,500 |
 | Insurance | $2,400 | $2,160 |
 | Registration | $500 | $450 |
-| Section 179 | $30,500 | $27,450 |
-| Bonus (60%)* | $32,700 | $29,430 |
-| **Total** | | **$63,990** |
+| Section 179 (SUV cap) | | $32,000 |
+| Bonus (100%)* | | $44,500 |
+| **Total** | | **$83,610** |
 
-*$54,500 × 60% = $32,700
+*Business basis: $85,000 × 90% = $76,500; less $32,000 = $44,500
 
-**Year 1 Advantage: Actual expense by $53,136**
+**Year 1 Advantage: Actual expense by about $71,600**
 
 ### 5-Year Analysis
 
+*Same miles and operating costs each year; 2027 mileage rate used for years 2-5.*
+
 | Year | Standard Mileage | Actual Expense |
 |------|-----------------|----------------|
-| 1 | $10,854 | $63,990 |
-| 2 | $10,854 | $25,140 |
-| 3 | $10,854 | $14,820 |
-| 4 | $10,854 | $10,260 |
-| 5 | $10,854 | $9,180 |
-| **Total** | **$54,270** | **$123,390** |
+| 1 | $12,029 | $83,610 |
+| 2 | $12,393 | $7,110 |
+| 3 | $12,393 | $7,110 |
+| 4 | $12,393 | $7,110 |
+| 5 | $12,393 | $7,110 |
+| **Total** | **$61,601** | **$112,050** |
 
-**5-Year Advantage: $69,120**
+**5-Year Advantage: about $50,400, before the sale.** Under actual expenses the business basis is zero, so if Tom sells the Escalade for $35,000 after Year 5, about $31,500 (90%) is ordinary income, which cuts the advantage to about $19,000 (less whatever gain the standard method would show). Tom must also keep business use above 50%, and must support 90% with a mileage log.
 
 ## Key Tax Code References
 
@@ -325,7 +344,9 @@ Tom, a self-employed consultant, buys a new vehicle:
 - **IRC Section 179**: Expensing election
 - **IRC Section 280F**: Luxury automobile limitations
 - **Treas. Reg. 1.274-5T**: Substantiation requirements
-- **Rev. Proc. 2023-34**: Standard mileage rates
+- **Rev. Proc. 2019-46**: Standard mileage rules
+- **Announcement 2026-11; Notice 2027-2**: Current standard mileage rates
+- **Section 163(h)(4)**: Personal car-loan interest, 2025-2028
 
 ## Related Strategies
 
@@ -333,7 +354,8 @@ Tom, a self-employed consultant, buys a new vehicle:
 - [Bonus Depreciation](bonus-depreciation.md)
 - [Accountable Plans](accountable-plans.md)
 - [Home Office Deduction](home-office-deduction.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*

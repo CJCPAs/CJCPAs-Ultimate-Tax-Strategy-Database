@@ -1,19 +1,21 @@
 # Qualified Personal Residence Trusts (QPRTs)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
-A Qualified Personal Residence Trust (QPRT) is an irrevocable trust that allows homeowners to transfer their primary residence or vacation home to beneficiaries at a significantly reduced gift tax value while retaining the right to live in the home for a specified term of years. When the term ends, the home passes to beneficiaries, removing it and all future appreciation from the grantor's taxable estate.
+A Qualified Personal Residence Trust (QPRT) is an irrevocable trust that allows homeowners to transfer their primary residence or vacation home to beneficiaries at a significantly reduced gift tax value while retaining the right to live in the home for a specified term of years. When the term ends, the home passes to beneficiaries, removing it and all future appreciation from the grantor's taxable estate if the grantor outlives the term.
 
 ## Effective Dates & Key Law Changes
 
-| Provision | Pre-OBBBA (2024-2025) | Post-OBBBA (July 2025+) |
+| Provision | 2024-2025 | 2026 and Later |
 |-----------|-----------|-----------------|
-| Gift/Estate Tax Exemption | $13.61M (2024) / ~$13.99M (2025) | $15M permanent (OBBBA) |
+| Gift/Estate Tax Exemption | $13.61M (2024) / $13.99M (2025) | $15M (2026) / $15.48M (2027), indexed |
 | Estate Tax Rate | 40% | 40% |
-| Section 7520 Rate | ~5.0-5.6% | Varies monthly |
+| Section 7520 Rate | 5.2% (January of each year) | 6.0% for December 2026 and January 2027; changes monthly |
 | QPRT Availability | Yes | Yes |
 
-**OBBBA Update (July 2025):** The One Big Beautiful Bill Act made the estate and gift tax exemption permanent at $15 million per person ($30 million for married couples), eliminating the previously scheduled 2026 sunset.
+**OBBBA Update (July 2025):** The One Big Beautiful Bill Act set the estate and gift tax exemption at $15 million per person ($30 million for married couples) for transfers after December 31, 2025, indexed, eliminating the previously scheduled 2026 sunset.
 
 ## Key Benefits
 
@@ -23,6 +25,7 @@ A Qualified Personal Residence Trust (QPRT) is an irrevocable trust that allows 
 - Effective use of gift tax exemption
 - No income tax consequences during term
 - Combines well with other estate planning strategies
+- **Main cost:** beneficiaries take the grantor's basis, not a stepped-up basis, so they may owe capital gains tax on a later sale. Compare this with the estate tax saved
 - Valuable for estates exceeding $15M exemption
 
 ## How QPRTs Work
@@ -58,9 +61,9 @@ The IRS allows a discount because:
 2. Beneficiaries receive future interest only
 3. Time value of money reduces present value
 
-### Sample QPRT Discounts (2026 Projected)
+### Sample QPRT Discounts (Illustrative)
 
-**Assumptions:** 5.0% Section 7520 rate, $2,000,000 home
+**Assumptions:** 5.0% Section 7520 rate, $2,000,000 home, term interest plus a contingent reversion. The factors are illustrative estimates, not IRS table values; have an actuary or valuation software compute yours. At the current 6.0% rate the discounts would be somewhat larger.
 
 | Grantor Age | Term (Years) | Remainder Factor | Gift Value | Discount |
 |-------------|--------------|------------------|------------|----------|
@@ -84,7 +87,6 @@ The IRS allows a discount because:
 
 ### Trust Requirements
 - Irrevocable trust
-- Grantor must be U.S. citizen or resident
 - Trust must meet specific regulatory requirements
 - Fixed term of years (not grantor's life)
 - Only residence (and limited cash) can be held
@@ -92,7 +94,9 @@ The IRS allows a discount because:
 ### Grantor Requirements
 - Must use as personal residence during term
 - Must survive the trust term for estate exclusion
-- Cannot retain reversion interest > 5% at death
+- A contingent reversion to the estate on death during the term is permitted and increases the discount
+- The trust must bar any sale of the home back to the grantor, the grantor's spouse, or an entity either controls (Treas. Reg. 25.2702-5(c)(9))
+- No more than two QPRTs per person at a time
 - Must actually live in the home
 
 ## Client Fit Criteria
@@ -149,7 +153,7 @@ The IRS allows a discount because:
 4. **7520 Rate Analysis**
    - Higher rates = larger discounts
    - Monitor monthly rates
-   - Can choose current or either of 2 prior months
+   - Must use the rate for the month of the transfer. The option to pick a prior month applies only to charitable transfers
 
 ### Phase 2: Creation
 
@@ -174,7 +178,7 @@ The IRS allows a discount because:
    - Form 709
    - Report discounted gift value
    - Attach appraisal and calculations
-   - Allocate GST exemption if appropriate
+   - GST exemption generally cannot be allocated until the term ends (Section 2642(f)), so QPRTs are a poor fit for grandchildren
 
 ### Phase 3: During Trust Term
 
@@ -200,7 +204,7 @@ The IRS allows a discount because:
 
 2. **If Grantor Dies During Term**
    - Home included in estate at FMV
-   - No worse than not doing QPRT
+   - Roughly the same estate tax as not doing a QPRT, less the setup cost
    - Gift tax exemption used is restored
    - Consider life insurance hedge
 
@@ -212,7 +216,8 @@ The IRS allows a discount because:
 - Grantor can lease home from beneficiaries
 - Must pay fair market rent
 - Rent is additional wealth transfer
-- Creates income for beneficiaries
+- Rent is taxable income to the beneficiaries, unless the property stays in a trust that is a grantor trust
+- Get a written lease and a market-rent opinion. Living there without paying fair rent can bring the home back into the estate (Section 2036)
 
 **Example:**
 - Home FMV: $2,500,000
@@ -222,11 +227,10 @@ The IRS allows a discount because:
 
 ### Sale to Beneficiaries
 
-**Alternative approach:**
-- Trust can sell home to beneficiaries
-- Consider installment sale
-- May allow grantor to continue living there
-- Different tax consequences
+**Selling the home during the term:**
+- The trust can sell to an unrelated buyer and reinvest in a replacement home within two years
+- Otherwise the trust must end or convert to a qualified annuity trust paying the grantor for the rest of the term
+- It cannot be sold back to the grantor or spouse to recover the basis step-up
 
 ## Risks & Considerations
 
@@ -235,7 +239,7 @@ The IRS allows a discount because:
 **If grantor dies during term:**
 - Entire FMV included in estate
 - No benefit achieved
-- Gift tax exemption wasted (but restored)
+- Exemption used for the gift is effectively restored; legal and appraisal costs are not
 
 **Mitigation Strategies:**
 1. Shorter term (higher gift value but lower risk)
@@ -246,7 +250,7 @@ The IRS allows a discount because:
 ### Loss of Control
 
 **After QPRT creation:**
-- Cannot sell home without trust termination
+- Cannot sell home and keep the cash; proceeds must be reinvested or the trust converted
 - Cannot change beneficiaries easily
 - Lost flexibility
 - Must live in home (or lose residence status)
@@ -256,18 +260,17 @@ The IRS allows a discount because:
 **Impact:**
 - Lower rates = smaller discount
 - Timing matters
-- Can select from 3 months
+- The month of transfer sets the rate
 
 **Current Environment (2025-2026):**
-- Rates relatively favorable
+- Higher rates favor QPRTs: 6.0% for January 2027, up from 5.2% in January 2025
 - Monitor for changes
 
 ### Home Value Changes
 
 **If home declines in value:**
-- Paid gift tax on higher value
+- Exemption was used on the higher starting value
 - No adjustment available
-- Still removes from estate at FMV at death
 
 **If home appreciates significantly:**
 - QPRT more valuable
@@ -277,7 +280,7 @@ The IRS allows a discount because:
 ## Case Study
 
 ### Scenario
-Margaret, age 62 in 2025, owns:
+Margaret, single, age 62 in 2026, owns:
 - Primary residence: $5,000,000
 - Other assets: $14,000,000
 - Total estate: $19,000,000
@@ -291,8 +294,8 @@ Margaret, age 62 in 2025, owns:
 
 **Structure:**
 - Transfer home to 12-year QPRT
-- Section 7520 rate: 5.0%
-- Remainder factor (age 62, 12 years): 0.4654
+- Section 7520 rate: 5.0% (assumed; the December 2026 rate of 6.0% would give a lower gift value)
+- Remainder factor (age 62, 12 years): 0.4654 (illustrative)
 
 **Calculations:**
 | Item | Amount |
@@ -309,27 +312,34 @@ Margaret, age 62 in 2025, owns:
 ### Results if Margaret Survives to Age 74
 
 **Projected Home Value (3% appreciation):**
-$5,000,000 × 1.03^12 = $7,128,015
+$5,000,000 × 1.03^12 = $7,128,804
 
-**Estate Comparison (2037):**
+**Estate Comparison (2038):**
 
 | Scenario | Without QPRT | With QPRT |
 |----------|--------------|-----------|
-| Home value | $7,128,015 | $0 (excluded) |
+| Home value | $7,128,804 | $0 (excluded) |
 | Other assets | $14,000,000 | $14,000,000 |
-| Taxable estate | $21,128,015 | $14,000,000 |
-| Exemption (est.) | $16,000,000 | $16,000,000 |
-| Taxable amount | $5,128,015 | $0 |
-| Estate tax (40%) | $2,051,206 | $0 |
-| **Savings** | — | **$2,051,206** |
+| Estate | $21,128,804 | $14,000,000 |
+| Exemption (assumed) | $16,000,000 | $16,000,000 |
+| Less: exemption used by the QPRT gift | $0 | ($2,327,000) |
+| Exemption left | $16,000,000 | $13,673,000 |
+| Taxable amount | $5,128,804 | $327,000 |
+| Estate tax (40%) | $2,051,522 | $130,800 |
+| **Savings** | — | **$1,920,722** |
 
-**Additional Benefit:** If Margaret rents from children at $20,000/month for 10 years, additional $2,400,000 transferred.
+**What could change this:**
+- The $16,000,000 exemption is a low assumption. If indexing averaged about 2.5% a year, the exemption would be near $20 million by 2038 and most of the savings would disappear
+- The children take Margaret's basis. If they sell, capital gains tax offsets part of the estate tax saved
+- If Margaret dies before age 74, there is no savings
+
+**Additional Benefit:** If Margaret rents from children at $20,000/month for 10 years, another $2,400,000 leaves her estate. The children owe income tax on the rent.
 
 ## QPRT vs. Other Strategies
 
 | Strategy | Discount | Retained Use | Mortality Risk | Complexity |
 |----------|----------|--------------|----------------|------------|
-| QPRT | 40-70% | Yes (term) | High | Medium |
+| QPRT | 40-70% (illustrative) | Yes (term) | High | Medium |
 | Direct Gift | None | No | None | Low |
 | Sale to IDGT | Possible | No | Low | High |
 | FLP with Residence | Possible | Maybe | Low | High |
@@ -341,7 +351,7 @@ $5,000,000 × 1.03^12 = $7,128,015
 - **IRC Section 2036**: Retained life estate
 - **IRC Section 7520**: Valuation tables
 - **Treas. Reg. 25.2702-5**: Personal residence trusts
-- **Rev. Proc. 2019-39**: No clawback on pre-sunset gifts
+- **Treas. Reg. 20.2010-1(c)**: Anti-clawback rule for gifts made under a higher exemption
 
 ## Related Strategies
 
@@ -350,7 +360,8 @@ $5,000,000 × 1.03^12 = $7,128,015
 - [Family Limited Partnerships](family-limited-partnerships.md)
 - [IDGTs](idgts.md)
 - [SLATs](slats.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: November 2025 (Post-OBBBA)*
+*Last Updated: December 2026*

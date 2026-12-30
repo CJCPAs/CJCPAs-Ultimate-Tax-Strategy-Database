@@ -1,38 +1,40 @@
 # Foreign Earned Income Exclusion (FEIE)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
-The Foreign Earned Income Exclusion (FEIE) allows qualifying U.S. citizens and resident aliens living and working abroad to exclude up to $126,500 (2024) of foreign earned income from U.S. federal income tax. Combined with the Foreign Housing Exclusion, this provision significantly reduces or eliminates U.S. tax obligations for Americans working overseas.
+The Foreign Earned Income Exclusion (FEIE) allows qualifying U.S. citizens and resident aliens living and working abroad to exclude up to **$132,900 (2026)** or **$137,300 (2027)** of foreign earned income from U.S. federal income tax. Combined with the Foreign Housing Exclusion, this provision can significantly reduce or eliminate U.S. income tax for Americans working overseas. It is not automatic: you must file a return and Form 2555.
 
 ## Key Benefits
 
-- Exclude up to $126,500 of foreign earned income (2024)
+- Exclude up to $132,900 of foreign earned income (2026)
 - Additional housing exclusion available
 - Reduces or eliminates U.S. tax on foreign earnings
 - Available annually while qualifications met
 - Can combine with Foreign Tax Credit (within limits)
 - Significant savings for expatriates
 
-## 2024 Exclusion Amounts
+## Exclusion Amounts (2025-2027)
 
-| Exclusion Type | Amount |
-|----------------|--------|
-| Foreign Earned Income | $126,500 |
-| Housing Exclusion Base | $20,240 (16% of FEIE) |
-| Housing Exclusion Maximum* | Varies by location |
-| Housing Deduction | Same limits as exclusion |
+| Exclusion Type | 2025 | 2026 | 2027 |
+|----------------|--------|--------|--------|
+| Foreign Earned Income | $130,000 | $132,900 | $137,300 |
+| Housing base amount (16%) | $20,800 | $21,264 | $21,968 |
+| General housing expense limit (30%)* | $39,000 | $39,870 | $41,190 |
+| Maximum housing exclusion at the general limit (14%) | $18,200 | $18,606 | $19,222 |
 
-*Location-specific limits published by IRS annually
+*Higher limits apply in listed locations, published each year ([Notice 2026-25](https://www.irs.gov/pub/irs-drop/n-26-25.pdf) for 2026). Exclusion amounts: [IRS](https://www.irs.gov/individuals/international-taxpayers/figuring-the-foreign-earned-income-exclusion), [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf), [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf). Housing figures are computed from the exclusion.
 
-## Requirements (Must Meet One Test)
+## Requirements (Foreign Tax Home Plus One Test)
 
 ### Test 1: Bona Fide Residence Test
 
 **Requirements:**
-- U.S. citizen or resident alien of treaty country
+- U.S. citizen, or resident alien who is a national of a treaty country
 - Bona fide resident of foreign country
-- Residence for uninterrupted period including full tax year
-- No definite intention to return
+- Residence for uninterrupted period including a full tax year (January 1 - December 31)
+- No statement to the foreign country that you are not a resident there (if it then does not tax you as one)
 
 **Establishing Bona Fide Residence:**
 | Factor | Evidence |
@@ -83,11 +85,12 @@ The Foreign Earned Income Exclusion (FEIE) allows qualifying U.S. citizens and r
 | Abode | Personal residence is overseas |
 | No significant U.S. ties | Not just temporarily abroad |
 
-**Disqualifying Factors:**
-- Maintaining U.S. home while abroad
-- Family remaining in U.S.
-- Short-term assignment (< 1 year expected)
+**Factors That Can Disqualify:**
+- Abode remains in the U.S. (family, home, and economic ties there)
+- Assignment expected to last, or actually lasting, 1 year or less
 - Transient worker with no fixed location
+
+Keeping a U.S. house does not by itself disqualify you, but it is evidence on where your abode is.
 
 ## Earned Income vs. Unearned Income
 
@@ -122,7 +125,7 @@ The Foreign Earned Income Exclusion (FEIE) allows qualifying U.S. citizens and r
 **Excludable Amount:**
 ```
 Housing Exclusion = Qualified Housing Expenses - Base Amount
-Base Amount = 16% of FEIE maximum ($20,240 for 2024)
+Base Amount = 16% of FEIE maximum ($21,264 for 2026)
 ```
 
 **Qualified Housing Expenses:**
@@ -143,21 +146,21 @@ Base Amount = 16% of FEIE maximum ($20,240 for 2024)
 
 ### Location-Specific Limits
 
-**High-Cost Cities (2024 Examples):**
-| Location | Daily Limit | Annual Limit |
-|----------|-------------|--------------|
-| Hong Kong | $305 | $111,325 |
-| Singapore | $199 | $72,635 |
-| London | $220 | $80,300 |
-| Tokyo | $230 | $83,950 |
-| Base amount | | ($20,240) |
+**2026 Examples (full-year expense limits, before subtracting the base amount):**
+| Location | Annual Limit |
+|----------|--------------|
+| Hong Kong | $114,300 |
+| Singapore | $86,700 |
+| All unlisted locations | $39,870 |
+
+*Look up other cities in [Notice 2026-25](https://www.irs.gov/pub/irs-drop/n-26-25.pdf). Limits are prorated by qualifying days.*
 
 ### Housing Deduction (Self-Employed)
 
 **Same calculation as exclusion, but:**
 - Claimed as deduction, not exclusion
 - Limited to net self-employment income
-- Carryforward available if limited
+- One-year carryforward available if limited
 
 ## Implementation Steps
 
@@ -181,17 +184,15 @@ Base Amount = 16% of FEIE maximum ($20,240 for 2024)
 
 **Pro-Rata for Partial Years:**
 ```
-Exclusion = $126,500 × (Days in Qualifying Period / 365)
+Exclusion = $132,900 (2026) × (Qualifying Days in the Tax Year / 365)
 ```
 
 ### Step 4: File Required Forms
 
 **Form 2555:** Foreign Earned Income
-- Part I: General information
-- Part II: Taxpayers qualifying under bona fide residence
-- Part III: Taxpayers qualifying under physical presence
-- Part IV: All taxpayers (calculate exclusion)
-- Part VI: Housing (if applicable)
+- General information, plus the section for the bona fide residence or physical presence test
+- All foreign earned income
+- Housing amount (if applicable), then the exclusion
 
 **Include with Form 1040**
 
@@ -204,14 +205,16 @@ Exclusion = $126,500 × (Days in Qualifying Period / 365)
 
 ## FEIE vs. Foreign Tax Credit
 
+**Stacking rule (Section 911(f)):** Income above the exclusion is taxed at the rates that would apply **if the excluded income were still there**. The exclusion does not move the rest of your income into lower brackets.
+
 ### When FEIE is Better
 
 | Scenario | Why FEIE |
 |----------|----------|
 | Low/no foreign taxes | FTC provides no benefit |
-| High U.S. tax bracket | Exclusion reduces bracket |
+| Income mostly under the limit | Excluded income bears no U.S. income tax |
 | Simplicity preferred | No basket calculations |
-| Foreign tax higher than U.S. | May still prefer exclusion |
+| No foreign income tax (e.g., some Gulf countries) | FTC would be zero |
 
 ### When FTC is Better
 
@@ -219,7 +222,7 @@ Exclusion = $126,500 × (Days in Qualifying Period / 365)
 |----------|---------|
 | High foreign taxes | Dollar-for-dollar credit |
 | Income exceeds FEIE limit | FTC covers excess |
-| Want retirement contribution basis | FEIE reduces SE income |
+| Want IRA contributions or the refundable child credit | Excluded income does not count as IRA compensation, and Form 2555 filers cannot claim the refundable child tax credit |
 | Building FTC carryforward | Future use |
 
 ### Using Both (Stacking)
@@ -230,13 +233,13 @@ Exclusion = $126,500 × (Days in Qualifying Period / 365)
 - Foreign tax on excluded income = not creditable
 - Apportion if both apply
 
-**Example:**
+**Example (2026):**
 - Foreign income: $200,000
 - Foreign tax: $50,000
-- FEIE: $126,500 excluded
-- Remaining income: $73,500
-- FTC limitation based on $73,500
-- Creditable foreign tax: $50,000 × ($73,500/$200,000) = $18,375
+- FEIE: $132,900 excluded
+- Remaining income: $67,100
+- FTC limitation based on $67,100
+- Creditable foreign tax: $50,000 × ($67,100/$200,000) = $16,775
 
 ## Special Considerations
 
@@ -252,8 +255,8 @@ Exclusion = $126,500 × (Days in Qualifying Period / 365)
 **Excluded income affects:**
 | Item | Impact |
 |------|--------|
-| IRA contributions | May limit if only excluded income |
-| Child Tax Credit | Based on earned income (including excluded) |
+| IRA contributions | Not allowed if all compensation is excluded |
+| Child Tax Credit | Refundable part not available if you file Form 2555 |
 | Retirement plan contributions | Based on compensation |
 | Social Security benefits | Reduced if lower SE tax |
 
@@ -261,7 +264,7 @@ Exclusion = $126,500 × (Days in Qualifying Period / 365)
 
 **Both must qualify separately:**
 - Each spouse can claim own FEIE
-- Combined potential: $253,000 (2024)
+- Combined potential: $265,800 (2026), $274,600 (2027)
 - Each needs qualifying test met
 - File jointly or separately (MFS loses many benefits)
 
@@ -290,58 +293,57 @@ Exclusion = $126,500 × (Days in Qualifying Period / 365)
 ## Case Study
 
 ### Scenario
-David, a U.S. citizen software engineer, takes a job in Singapore:
-- Start date: March 1, 2024
-- Singapore salary: S$300,000 (~$222,000 USD)
-- Singapore tax: ~$40,000
-- Housing: $4,500/month employer-provided
-- No U.S. visits planned for 2024
+David, a single U.S. citizen software engineer, takes a job in Singapore:
+- Start date: March 1, 2026; not in the U.S. again until after February 2027
+- Singapore salary paid in 2026: $185,000 (USD equivalent)
+- Employer-paid housing: $4,500/month × 10 months = $45,000 (also taxable compensation)
+- Singapore income tax on 2026 earnings: $33,000 (assumed)
+- No other 2026 income; standard deduction $16,100
 
 ### Qualification Analysis
 
-**Physical Presence Test (2024):**
-- March 1 - December 31 = 306 days
-- Need 330 days in any 12-month period
-- March 1, 2024 - February 28, 2025 = 365 days
-- If stays in Singapore, will have 330+ days
-- **Qualifies for 2024** (using 12-month period straddling years)
+**Physical Presence Test:**
+- March 1, 2026 - February 28, 2027 = 365 days
+- If he stays outside the U.S., he passes 330 days partway through that period
+- **Qualifies for 2026**, but he must wait until the 330 days are complete to file. He can request more time on Form 2350
+- A 12-month period starting before March 1 can add qualifying days, since up to 35 days may be spent outside a foreign country. Check this before filing; the simple count is used below
 
 **Bona Fide Residence:**
-- First year partial, won't qualify until 2025
+- Needs a full calendar year abroad. Once he completes 2027, the test can also reach back to his arrival in 2026
 
-### 2024 Exclusion Calculation
+### 2026 Exclusion Calculation
 
 **Pro-rata FEIE:**
-- Days in qualifying period (Mar 1 - Dec 31): 306
-- FEIE: $126,500 × (306/365) = $106,055
+- Qualifying days in 2026 (Mar 1 - Dec 31): 306
+- FEIE: $132,900 × (306/365) = $111,418
 
 **Housing Exclusion:**
-- Employer housing: $4,500 × 10 months = $45,000
-- Singapore housing limit: ~$72,635
-- Base amount: $20,240 × (306/365) = $16,970
-- Housing exclusion: $45,000 - $16,970 = $28,030
+- Housing expenses: $45,000 (below Singapore's prorated limit of $86,700 × 306/365 = $72,685)
+- Base amount: $21,264 × (306/365) = $17,827
+- Housing exclusion: $45,000 - $17,827 = $27,173
 
-**Total Exclusion:**
-- FEIE: $106,055
-- Housing: $28,030
-- Total: $134,085
+**Total Exclusion:** $138,591
 
 **Taxable in U.S.:**
-- Total income: $222,000
-- Less exclusions: ($134,085)
-- Taxable: $87,915
+- Total income: $230,000
+- Less exclusions: ($138,591)
+- Less standard deduction: ($16,100)
+- Taxable: $75,309
+- U.S. tax under the stacking rule: about $19,044
 
 **Foreign Tax Credit:**
 - Only on non-excluded portion
-- Apportioned: $40,000 × ($87,915/$222,000) = $15,838
+- Apportioned: $33,000 × ($91,409/$230,000) = $13,115
 
 ### Tax Comparison
 
 | Approach | U.S. Tax |
 |----------|----------|
-| No FEIE (FTC only) | ~$25,000 (after FTC) |
-| With FEIE + FTC | ~$6,000 |
-| **Savings** | **~$19,000** |
+| No FEIE (FTC only): $44,904 - $33,000 | ~$11,900 |
+| With FEIE + FTC: $19,044 - $13,115 | ~$5,900 |
+| **Savings** | **~$6,000** |
+
+In a country with tax above the U.S. rate, the FTC alone would bring U.S. tax to about zero and leave a carryforward, so the FEIE would add nothing.
 
 ## Key Tax Code References
 
@@ -358,7 +360,8 @@ David, a U.S. citizen software engineer, takes a job in Singapore:
 - [International Tax Compliance](international-tax-compliance.md)
 - [State Tax Residency](state-tax-residency.md)
 - [Retirement Plan Optimization](retirement-plan-optimization.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*

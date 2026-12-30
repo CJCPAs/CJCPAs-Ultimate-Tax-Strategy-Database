@@ -1,5 +1,7 @@
 # Section 179 Deduction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Section 179 of the Internal Revenue Code allows businesses to deduct the full purchase price of qualifying equipment and software purchased or financed during the tax year, rather than depreciating it over time. This immediate expensing can significantly reduce taxable income in the year of purchase, improving cash flow and accelerating the tax benefit of capital investments.
@@ -14,18 +16,20 @@ Section 179 of the Internal Revenue Code allows businesses to deduct the full pu
 - Applies to new and used property
 - No AMT adjustment (unlike certain depreciation methods)
 
-## 2024 Section 179 Limits
+## Section 179 Limits (2025-2027)
 
-| Limit | Amount |
-|-------|--------|
-| Maximum deduction | $1,220,000 |
-| Phase-out threshold | $3,050,000 |
-| Phase-out complete | $4,270,000 |
-| SUV limit | $30,500 |
+| Limit | 2025 | 2026 | 2027 |
+|-------|------|------|------|
+| Maximum deduction | $2,500,000 | $2,560,000 | $2,640,000 |
+| Phase-out threshold | $4,000,000 | $4,090,000 | $4,230,000 |
+| Phase-out complete | $6,500,000 | $6,650,000 | $6,870,000 |
+| SUV limit | $31,300 | $32,000 | $33,100 |
 
-**Phase-Out Calculation:**
-- Reduce $1 for every $1 of qualifying property over $3,050,000
-- At $4,270,000+ in purchases, Section 179 = $0
+Sources: [Form 4562 instructions](https://www.irs.gov/instructions/i4562) (2025), [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) (2026), [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf) (2027). OBBBA doubled the limits for tax years beginning after 2024.
+
+**Phase-Out Calculation (2026):**
+- Reduce $1 for every $1 of qualifying property over $4,090,000
+- At $6,650,000+ in purchases, Section 179 = $0
 
 ## Qualifying Property
 
@@ -35,7 +39,8 @@ Section 179 of the Internal Revenue Code allows businesses to deduct the full pu
 |----------|----------|
 | **Tangible personal property** | Machinery, equipment, furniture |
 | **Off-the-shelf software** | Standard business software |
-| **Qualified improvement property** | Interior improvements (non-structural) |
+| **Qualified improvement property** | Interior improvements to nonresidential buildings |
+| **Other qualified real property** | Roofs, HVAC, fire protection and alarm systems, and security systems for existing **nonresidential** buildings |
 | **Certain vehicles** | Business vehicles (subject to limits) |
 | **Livestock** | Horses, cattle (breeding/dairy/draft) |
 | **Storage facilities** | Agricultural storage |
@@ -64,13 +69,15 @@ Section 179 of the Internal Revenue Code allows businesses to deduct the full pu
 
 | Category | Notes |
 |----------|-------|
-| Real property (buildings) | Use bonus depreciation or regular depreciation |
-| Land and land improvements | Not depreciable (land) or use Section 179 (improvements) |
+| Real property (buildings) | Use regular depreciation; cost segregation may identify shorter-life property. Exceptions: the qualified real property listed above |
+| Land and land improvements | Land is never depreciable. Land improvements (paving, fencing) generally do not qualify for Section 179 but are 15-year property eligible for bonus depreciation |
 | Inventory | Held for sale to customers |
 | Property used outside U.S. | Must be used predominantly in U.S. |
-| Property from related parties | Some restrictions apply |
-| Air conditioning/heating | Unless part of QIP |
-| Property used for lodging | Hotels, motels (with exceptions) |
+| Property from related parties | Not eligible |
+| Property leased to others by a noncorporate lessor | Not eligible unless strict tests are met |
+| Residential rental roofs and HVAC | Only nonresidential property qualifies |
+
+*Furnishings and equipment used in lodging have been eligible since 2018, when the TCJA removed the old lodging exclusion. Trusts and estates cannot elect Section 179.*
 
 ## Requirements
 
@@ -78,14 +85,14 @@ Section 179 of the Internal Revenue Code allows businesses to deduct the full pu
 - Property must be acquired for business use
 - Must be placed in service during the tax year
 - Business use must exceed 50%
-- Must have taxable income to absorb deduction
+- Must have taxable income from active trades or businesses (W-2 wages count) to absorb deduction
 
 ### Business Use Percentage
 
 **Mixed-Use Property:**
 - If business use > 50%: Section 179 available
 - Deduction limited to business-use percentage
-- If business use drops below 50%: Recapture rules apply
+- If business use drops to 50% or below: Recapture rules apply
 
 **Example:**
 - Equipment cost: $100,000
@@ -98,6 +105,7 @@ Section 179 of the Internal Revenue Code allows businesses to deduct the full pu
 
 - Deduction limited to taxable income from all active trades/businesses
 - Unused amounts carry forward indefinitely
+- For partnerships and S corporations the limits apply at both the entity and the owner level
 - Combine income from all businesses for calculation
 
 **Example:**
@@ -114,26 +122,37 @@ Section 179 of the Internal Revenue Code allows businesses to deduct the full pu
 
 | Feature | Section 179 | Bonus Depreciation |
 |---------|-------------|-------------------|
-| Annual limit | $1,220,000 | None |
-| Phase-out | Yes ($3,050,000) | No |
+| Annual limit (2026) | $2,560,000 | None |
+| Phase-out (2026) | Yes ($4,090,000) | No |
 | Taxable income limit | Yes | No (can create NOL) |
 | Carryforward | Yes (unused) | N/A |
-| New vs. Used | Both | Both (since 2017) |
+| New vs. Used | Both | Both (acquired after September 27, 2017) |
 | Elected | Yes (choose amount) | Automatic (opt out) |
 | Property types | More limited | Broader |
-| 2024 rate | 100% (within limits) | 60% |
+| Rate | 100% (within limits) | 100% if **acquired after January 19, 2025**; otherwise 40% if placed in service in 2025, 20% in 2026, 0% after |
 
 ### Using Both Together
 
-**Strategy:** Use Section 179 first (within limits), then bonus depreciation on remainder
+**With 100% bonus depreciation now permanent, Section 179 is often unnecessary for equipment acquired after January 19, 2025.** The acquisition date is generally the date of the written binding contract, not the delivery date. Section 179 still matters for:
+- Roofs, HVAC, fire and security systems on nonresidential buildings (39-year property that gets no bonus)
+- Property acquired before January 20, 2025
+- States that follow Section 179 but not bonus depreciation
+- Expensing selected assets, since bonus applies to a whole class unless you elect out
 
-**Example:**
-- Equipment purchase: $2,000,000
-- Section 179 elected: $1,220,000
-- Remaining basis: $780,000
-- Bonus depreciation (60%): $468,000
-- Regular depreciation (7-year): $44,571
-- **Total first-year deduction: $1,732,571**
+**Example (2026, new equipment under a 2026 contract):**
+- Equipment purchase: $3,000,000
+- Section 179 elected: $2,560,000
+- Remaining basis: $440,000
+- Bonus depreciation (100%): $440,000
+- **Total first-year deduction: $3,000,000** (bonus alone gives the same federal result, without the taxable income limit)
+
+**Example (2026, equipment bought under a binding contract signed before January 20, 2025):**
+- Equipment purchase: $3,000,000
+- Section 179 elected: $2,560,000
+- Remaining basis: $440,000
+- Bonus depreciation (20%): $88,000
+- Regular depreciation (7-year, 14.29% of $352,000): $50,301
+- **Total first-year deduction: $2,698,301**
 
 ## Client Fit Criteria
 
@@ -152,7 +171,7 @@ Section 179 of the Internal Revenue Code allows businesses to deduct the full pu
 **Accelerate vs. Defer:**
 | Scenario | Strategy |
 |----------|----------|
-| High income this year | Purchase and deduct this year |
+| High income this year | Purchase and deduct this year (only if you need the asset: a deduction returns cents on each dollar spent) |
 | Expected higher income next year | Wait and purchase next year |
 | Loss year | No benefit (carryforward only) |
 | Approaching phase-out | Plan purchases across years |
@@ -175,14 +194,15 @@ Section 179 of the Internal Revenue Code allows businesses to deduct the full pu
 
 ### Strategy 2: Section 179 + Bonus Depreciation Stack
 
-**For purchases exceeding Section 179 limit:**
+**For 2026 purchases exceeding the Section 179 limit (acquired after January 19, 2025):**
 
 | Purchase | Amount | Method | Deduction |
 |----------|--------|--------|-----------|
-| Equipment 1 | $1,220,000 | Section 179 | $1,220,000 |
-| Equipment 2 | $500,000 | Bonus (60%) | $300,000 |
-| Equipment 2 | $200,000 | MACRS (7-yr) | $28,574 |
-| **Total** | **$1,720,000** | | **$1,548,574** |
+| Nonresidential roof and HVAC replacement | $1,000,000 | Section 179 | $1,000,000 |
+| Equipment | $2,200,000 | Bonus (100%) | $2,200,000 |
+| **Total** | **$3,200,000** | | **$3,200,000** |
+
+Use Section 179 on the building systems, which get no bonus, and let bonus depreciation cover the equipment. Total Section 179 property placed in service still counts toward the $4,090,000 phase-out.
 
 ### Strategy 3: Vehicle Deduction Optimization
 
@@ -190,34 +210,34 @@ Section 179 of the Internal Revenue Code allows businesses to deduct the full pu
 
 | Vehicle Type | GVWR | Section 179 Limit |
 |--------------|------|-------------------|
-| Light passenger | < 6,000 lbs | ~$12,200* |
-| Heavy SUV | 6,000-14,000 lbs | $30,500 |
-| Trucks/vans | > 6,000 lbs (no limit) | $1,220,000 |
+| Passenger car | 6,000 lbs or less (unloaded weight for cars) | Section 280F cap: $12,300, or $20,300 with bonus (2026)* |
+| Heavy SUV | Over 6,000 to 14,000 lbs | $32,000 |
+| Pickup with a cargo bed of at least 6 feet, or qualifying cargo van | > 6,000 lbs | Up to the full $2,560,000 |
 
-*Subject to luxury auto limits
+*Subject to luxury auto limits. A short-bed crew-cab pickup is treated as an SUV and is capped at $32,000.*
 
-**Example Heavy SUV:**
+**Example Heavy SUV (2026, acquired after January 19, 2025):**
 - Purchase price: $85,000
 - GVWR: 7,000 lbs
 - Business use: 100%
-- Section 179: $30,500
-- Bonus depreciation: (85,000 - 30,500) × 60% = $32,700
-- **Total first-year: $63,200**
+- Section 179: $32,000
+- Bonus depreciation: (85,000 - 32,000) × 100% = $53,000
+- **Total first-year: $85,000** (bonus alone reaches the same total)
+- Business use must stay above 50% through the recovery period, or part of the deduction is recaptured
 
 ### Strategy 4: Timing Around Phase-Out
 
-**If approaching $3,050,000 threshold:**
-1. Defer some purchases to next year
-2. Purchase most expensive items first (maximize 179)
-3. Use bonus depreciation for excess
+**If approaching the $4,090,000 threshold (2026):**
+1. Use bonus depreciation for property acquired after January 19, 2025. It has no phase-out, so timing around the threshold no longer matters for that property
+2. If you need Section 179 (building systems, older binding contracts, or a nonconforming state), consider deferring some purchases
 
-**Example:**
-- Planned purchases: $3,500,000
-- If all in one year: Section 179 = $770,000 (reduced)
-- Split $2,000,000 in Year 1 and $1,500,000 in Year 2:
-  - Year 1: Full $1,220,000 Section 179
-  - Year 2: Full $1,220,000 Section 179
-  - Total: $2,440,000 vs. $770,000
+**Example (property that gets no bonus):**
+- Planned purchases: $5,000,000
+- If all in 2026: Section 179 limit = $2,560,000 - ($5,000,000 - $4,090,000) = $1,650,000
+- Split $2,500,000 in 2026 and $2,500,000 in 2027:
+  - 2026: $2,500,000 Section 179
+  - 2027: $2,500,000 Section 179
+  - Total: $5,000,000 vs. $1,650,000
 
 ### Strategy 5: Leasehold Improvement Strategy
 
@@ -233,41 +253,46 @@ Section 179 of the Internal Revenue Code allows businesses to deduct the full pu
 
 ## Vehicle Depreciation Deep Dive
 
-### Luxury Auto Limits (2024)
+### Luxury Auto Limits (placed in service in 2026)
 
-**Passenger Vehicles (< 6,000 lbs GVWR):**
+**Passenger Vehicles (6,000 lbs or less):**
 
 | Year | With Bonus | Without Bonus |
 |------|------------|---------------|
-| Year 1 | $20,400 | $12,400 |
+| Year 1 | $20,300 | $12,300 |
 | Year 2 | $19,800 | $19,800 |
 | Year 3 | $11,900 | $11,900 |
 | Year 4+ | $7,160 | $7,160 |
+
+Per Rev. Proc. 2026-15 ([Journal of Accountancy](https://www.journalofaccountancy.com/news/2026/mar/irs-issues-higher-2026-depreciation-limits-for-passenger-automobiles/)). Limits for 2027 had not been published as of December 2026.
 
 ### Heavy Vehicle Exception
 
 **Vehicles over 6,000 lbs GVWR:**
 - Not subject to luxury auto limits
-- Full Section 179 available (up to $30,500 for SUVs)
-- Full bonus depreciation available
+- Section 179 available (up to $32,000 for SUVs in 2026)
+- Full bonus depreciation available (100% if acquired after January 19, 2025)
 - Trucks, vans, SUVs may qualify
 
 **Qualifying Heavy Vehicles:**
 | Vehicle | GVWR | 179 Available |
 |---------|------|---------------|
-| Ford F-150 | 6,100-7,850 | Full (truck) |
-| Chevy Suburban | 7,500 | $30,500 (SUV cap) |
-| Mercedes G-Wagon | 6,945 | $30,500 (SUV cap) |
-| Ford Transit Van | 8,550+ | Full (van) |
+| Ford F-150 | 6,100-7,850 | Full only with a bed of 6 feet or more; otherwise $32,000 |
+| Chevy Suburban | 7,500 | $32,000 (SUV cap) |
+| Mercedes G-Wagon | 6,945 | $32,000 (SUV cap) |
+| Ford Transit cargo van | 8,550+ | Full (van) |
+
+*Weights are approximate and vary by trim and year. Use the GVWR on the driver's door label.*
 
 ## Risks & Considerations
 
 ### Recapture Rules
 
-**If business use drops below 50%:**
+**If business use drops to 50% or below:**
 - Section 179 benefit must be "recaptured"
 - Include as income in year business use drops
 - Continue monitoring for depreciation period
+- Selling expensed property usually produces ordinary income up to the deduction taken (Section 1245)
 
 **Example:**
 - Section 179 deduction: $50,000
@@ -294,51 +319,47 @@ Section 179 of the Internal Revenue Code allows businesses to deduct the full pu
 
 | State | Conformity |
 |-------|------------|
-| California | Different limits |
-| New York | Limited conformity |
-| New Jersey | Addback required |
-| Illinois | Follows federal |
-| Texas | No income tax |
+| California | $25,000 limit with phase-out from $200,000; no bonus depreciation |
+| New York | Generally follows Section 179; bonus depreciation decoupled for most property |
+| New Jersey | $25,000 limit; bonus addback |
+| Illinois | Generally follows Section 179; bonus addback |
+| Texas | No individual income tax (franchise tax has its own rules) |
+
+*State rules change often and have not been rechecked for 2026; confirm with the state.*
 
 ## Case Study
 
 ### Scenario
-Dr. Thompson operates a dental practice and plans to purchase:
+Dr. Thompson, a sole proprietor filing jointly with no other household income, runs a dental practice and in 2026 orders and places in service:
 - Dental equipment: $500,000
 - Office furniture: $50,000
 - Dental chairs: $100,000
 - Computer systems: $30,000
-- Heavy SUV for business: $80,000
+- Heavy SUV used 100% for business: $80,000
 
 **Total purchases: $760,000**
-**Practice net income: $600,000**
+**Practice net income before these purchases: $600,000**
 
-### Section 179 Calculation
+### What Is Allowed
 
-| Item | Cost | 179 Elected | Bonus (60%) | Year 1 Total |
-|------|------|-------------|-------------|--------------|
-| Dental equipment | $500,000 | $500,000 | $0 | $500,000 |
-| Office furniture | $50,000 | $50,000 | $0 | $50,000 |
-| Dental chairs | $100,000 | $50,000 | $30,000 | $80,000 |
-| Computers | $30,000 | $30,000 | $0 | $30,000 |
-| SUV | $80,000 | $30,500 | $29,700 | $60,200 |
-| **Total** | **$760,000** | **$660,500** | **$59,700** | **$720,200** |
+| Approach | Year 1 deduction | Result |
+|----------|------------------|--------|
+| Section 179 on everything possible | $712,000 elected (SUV capped at $32,000) | Limited to $600,000 of business income; $112,000 carries forward |
+| 100% bonus on everything | $760,000 | $160,000 net operating loss, carried forward and limited to 80% of future taxable income |
+| Section 179 on selected assets of $325,000, electing out of bonus and depreciating the rest | $325,000 plus regular depreciation | Leaves income in the lower brackets |
 
-**Taxable Income Limitation Check:**
-- Net income: $600,000
-- 179 elected: $660,500
-- **Limited to: $600,000**
-- Carryforward: $60,500
+### Tax Savings (2026 MFJ brackets, $32,200 standard deduction, before self-employment tax)
 
-### Tax Savings
+| | No expensing | Deduct $600,000 | Deduct $325,000 |
+|---|---:|---:|---:|
+| Taxable income | $567,800 | $0 | $242,800 |
+| Income tax | $136,269 | $0 | $43,468 |
+| **Tax saved** | - | **$136,269** | **$92,801** |
+| Saved per dollar deducted | - | 22.7 cents | 28.6 cents |
 
-| Without 179 | With 179 |
-|-------------|----------|
-| Taxable income: $600,000 | Taxable income: $0 (limited by 179) |
-| Tax (37%): $222,000 | Tax: $0 |
-| **Savings: $222,000** | Carryforward: $60,500 |
+*The $325,000 column leaves out regular depreciation on the remaining $435,000, which would add to it.*
 
-*Simplified; actual deduction includes bonus depreciation*
+**Takeaway:** the biggest first-year write-off is not always the best one. Deducting income all the way to zero uses dollars that would have been taxed at 10% and 12% (and wastes the standard deduction), and leaves nothing for later years that may be taxed at higher rates. The first $325,000 of deductions here is worth more per dollar than the rest.
 
 ## Key Tax Code References
 
@@ -346,7 +367,8 @@ Dr. Thompson operates a dental practice and plans to purchase:
 - **IRC Section 168(k)**: Bonus depreciation
 - **IRC Section 280F**: Luxury automobile limitations
 - **Treas. Reg. 1.179-1 through 1.179-6**: Section 179 regulations
-- **Rev. Proc. 2023-34**: Annual inflation adjustments
+- **Rev. Proc. 2025-32** (2026) and **Rev. Proc. 2026-35** (2027): Annual inflation adjustments
+- **Notice 2026-11**: Interim guidance on restored 100% bonus depreciation
 
 ## Related Strategies
 
@@ -355,7 +377,8 @@ Dr. Thompson operates a dental practice and plans to purchase:
 - [Vehicle Deductions](vehicle-deductions.md)
 - [Entity Structuring](entity-structuring.md)
 - [Retirement Plan Optimization](retirement-plan-optimization.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*

@@ -1,8 +1,10 @@
 # Cost Segregation
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
-Cost segregation is an IRS-approved tax strategy that accelerates depreciation deductions by reclassifying building components from 27.5-year (residential) or 39-year (commercial) property into shorter-lived asset categories (5, 7, and 15 years). When combined with bonus depreciation, this can generate massive first-year deductions.
+Cost segregation is a tax method, recognized by the courts and described in the IRS's own audit guide, that accelerates depreciation deductions by reclassifying building components from 27.5-year (residential) or 39-year (commercial) property into shorter-lived asset categories (5, 7, and 15 years). When combined with bonus depreciation, this can generate large first-year deductions. The IRS does not approve individual studies or providers. The benefit is mostly timing: later deductions shrink and recapture on sale grows.
 
 ## Key Benefits
 
@@ -21,14 +23,14 @@ Cost segregation is an IRS-approved tax strategy that accelerates depreciation d
 | Moveable partitions | 27.5/39 years | 5 years | Yes |
 | Parking lot/sidewalks | 27.5/39 years | 15 years | Yes |
 | Landscaping | 27.5/39 years | 15 years | Yes |
-| Site utilities | 27.5/39 years | 15 years | Yes |
-| Security systems | 27.5/39 years | 5 years | Yes |
+| Site utilities (outside the building) | 27.5/39 years | 15 years (facts matter) | Yes, if 15-year |
+| Security and fire alarm systems | 27.5/39 years | Usually stays 27.5/39 years (structural); nonresidential systems may qualify for Section 179 | Generally no |
 | Kitchen equipment | 27.5/39 years | 5 years | Yes |
 
 ## Requirements
 
 ### Building Requirements
-- Building must be owned (not leased) by taxpayer
+- Taxpayer must own the building or have paid for the improvements (tenants can study their own leasehold improvements)
 - Basis in property must exist
 - Property must be used in trade or business or for income production
 - Minimum recommended building value: $750,000+
@@ -52,7 +54,7 @@ Cost segregation is an IRS-approved tax strategy that accelerates depreciation d
 - Commercial property owners
 - Multi-family residential investors (5+ units)
 - Business owners constructing or renovating facilities
-- High-income taxpayers who can use passive losses
+- High-income taxpayers with passive income, or who can otherwise use the losses
 - Real Estate Professional Status holders
 
 ### Properties with High Segregation Potential
@@ -122,35 +124,45 @@ Cost segregation is an IRS-approved tax strategy that accelerates depreciation d
    - Complete Form 4562 with proper asset classes
 
 2. **Prior Year Acquisitions (Look-back Study)**
-   - File Form 3115 for change in accounting method
+   - File Form 3115 for change in accounting method (automatic change)
    - Calculate Section 481(a) adjustment
    - Claim catch-up depreciation in current year
    - No amended returns required
+   - **Use the bonus rate for the date the property was acquired and placed in service, not today's 100%** (see table below)
 
 ## Bonus Depreciation Integration
 
 ### Current Bonus Depreciation Rate
 **100% Bonus Depreciation - Permanent**
 
-The OBBBA (One Big Beautiful Bill Act), signed July 4, 2025, permanently restored 100% bonus depreciation for qualified property placed in service after January 20, 2025. This makes cost segregation even more powerful by allowing immediate expensing of all reclassified short-lived assets.
+The OBBBA (One Big Beautiful Bill Act), signed July 4, 2025, permanently restored 100% bonus depreciation for qualified property **acquired after January 19, 2025**. The binding contract date generally controls.
+
+| Building Acquired | Placed in Service | Bonus on Reclassified Assets |
+|---|---|---|
+| After January 19, 2025 | Any later date | 100% |
+| Sept 28, 2017 - January 19, 2025 | Through 2022 | 100% |
+| Same | 2023 | 80% |
+| Same | 2024 | 60% |
+| Same | 2025 | 40% |
+| Same | 2026 | 20% |
 
 ## Effective Dates
 
 | Provision | Effective Date | Status |
 |-----------|---------------|--------|
-| Cost Segregation (IRS-Approved) | 1997 (Hospital Corporation of America decision) | Permanent |
+| Cost Segregation | 1997 (*Hospital Corp. of America v. Commissioner*, 109 T.C. 21) | Accepted method |
 | MACRS Depreciation | 1986 (Tax Reform Act) | Permanent |
-| 100% Bonus Depreciation (OBBBA) | January 20, 2025 | Permanent |
-| Look-back Studies (Form 3115) | Long-standing | Active for 2026 |
-| IRS Cost Segregation Audit Technique Guide | Updated 2022 | Current guidance |
+| 100% Bonus Depreciation (OBBBA) | Property acquired after January 19, 2025 | Permanent |
+| Look-back Studies (Form 3115) | Long-standing | Active |
+| [IRS Cost Segregation Audit Technique Guide, Pub. 5653](https://www.irs.gov/pub/irs-access/p5653_accessible.pdf) | Revised February 2025 | Current guidance |
 
-**2026 Tax Year**: Cost segregation is extremely valuable for 2026 with permanent 100% bonus depreciation. Consider:
+**2026-2027 Tax Years**: Consider:
 - Immediate expensing of all reclassified short-lived assets
 - Look-back studies on properties acquired in prior years to capture missed depreciation
-- Maximum first-year deductions available for qualifying property
+- Whether the owner can use the deductions now (passive loss, basis, at-risk, and Section 461(l) limits)
 
 ### Calculation Example
-$2,000,000 commercial building purchased in 2026:
+$2,000,000 commercial building (excluding land), acquired and placed in service in 2026:
 - 25% reclassified as 5/7/15-year property = $500,000
 - Bonus depreciation at 100% = $500,000
 - Remaining $1,500,000 depreciated over 39 years
@@ -191,7 +203,7 @@ $2,000,000 commercial building purchased in 2026:
 ## Case Study
 
 ### Scenario
-Investor purchases $3,000,000 apartment complex in 2026. Marginal tax rate: 37%.
+Investor purchases an apartment complex in 2026 with $3,000,000 allocated to the building (land excluded). Marginal tax rate: 37%. **Assumes the investor can use the losses**, for example with passive income or as a qualifying real estate professional who materially participates. Otherwise the extra loss is suspended and first-year savings may be $0.
 
 ### Without Cost Segregation
 - Annual depreciation: $3,000,000 ÷ 27.5 = $109,091
@@ -208,15 +220,17 @@ Investor purchases $3,000,000 apartment complex in 2026. Marginal tax rate: 37%.
 - Additional first-year savings: $320,891
 - Study cost: ~$8,000
 - **Net benefit: $312,891**
+- Full-year depreciation shown; the mid-month convention lowers the first-year building amount
+- This is deferral. If the building is sold, the $900,000 is subject to ordinary recapture to the extent of gain on those assets (Section 1245, or Section 1250 "additional depreciation" for 15-year land improvements)
 
 ## Look-Back Study Strategy
 
 For properties acquired in prior years:
 
 1. **Eligibility**
-   - Available for any property still owned
+   - Generally available for property still owned
    - Must be depreciable property
-   - No time limit on look-back
+   - Generally used once two or more returns have been filed with the old method; for a single return, amending may be the route
 
 2. **Process**
    - Complete cost segregation study
@@ -227,8 +241,8 @@ For properties acquired in prior years:
 3. **Benefits**
    - Claim all missed depreciation in one year
    - No amended returns required
-   - Positive 481(a) adjustment fully deductible
-   - No special IRS approval needed
+   - Negative (taxpayer-favorable) 481(a) adjustment is deducted in full in the year of change
+   - Automatic change: no advance IRS consent, but a duplicate Form 3115 must be sent to the IRS
 
 ## Key Tax Code References
 
@@ -238,14 +252,16 @@ For properties acquired in prior years:
 - **IRC Section 1245**: Recapture of depreciation
 - **IRC Section 1250**: Unrecaptured Section 1250 gain
 - **Rev. Proc. 87-56**: Asset class life guidelines
-- **IRS Audit Technique Guide**: Cost Segregation (2022)
+- **IRS Audit Technique Guide**: Cost Segregation, Publication 5653 (February 2025)
 
 ## Related Strategies
 
 - [Bonus Depreciation](bonus-depreciation.md)
 - [Real Estate Professional Status](real-estate-professional-status.md)
 - [Opportunity Zones](opportunity-zones.md)
+- [Passive Activity Rules](passive-activity-rules.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: November 2025 (Post-OBBBA)*
+*Last Updated: December 2026*

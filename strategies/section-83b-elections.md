@@ -1,5 +1,7 @@
 # Section 83(b) Elections
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 A Section 83(b) election allows recipients of restricted stock (not RSUs) to recognize taxable income at the time of grant rather than waiting until the stock vests. By electing to pay tax on the lower grant-date value, all future appreciation can be converted from ordinary income to long-term capital gains. This is one of the most powerful—and time-sensitive—tax planning tools for startup equity.
@@ -8,7 +10,7 @@ A Section 83(b) election allows recipients of restricted stock (not RSUs) to rec
 
 - Convert future ordinary income to long-term capital gains
 - Pay tax on lower value at grant (before appreciation)
-- Start long-term capital gains holding period immediately
+- Start long-term capital gains holding period right after the transfer
 - Potentially significant tax savings on appreciated stock
 - Qualify for QSBS exclusion from grant date
 - Lock in low valuation at early-stage companies
@@ -21,7 +23,7 @@ A Section 83(b) election allows recipients of restricted stock (not RSUs) to rec
 ┌─────────────┐    4-Year Vest    ┌─────────────┐
 │   Grant     │ ─────────────────►│   Vesting   │
 │  Value: $1  │                   │  Value: $10 │
-│  No tax     │                   │  $9 taxed   │
+│  No tax     │                   │  $10 taxed  │
 │             │                   │  as ordinary│
 └─────────────┘                   │  income     │
                                   └─────────────┘
@@ -42,8 +44,8 @@ A Section 83(b) election allows recipients of restricted stock (not RSUs) to rec
         ▼                                 ▼
 ┌─────────────────────────────────────────────┐
 │  Sale at $50: $49 gain taxed as LTCG (20%) │
-│  vs. $9 ordinary (37%) + $40 LTCG (20%)    │
-│  Savings: ~$1.53/share (on $9 spread)      │
+│  vs. $10 ordinary (37%) + $40 LTCG (20%)   │
+│  Savings: ~$1.53/share                     │
 └─────────────────────────────────────────────┘
 ```
 
@@ -53,16 +55,17 @@ A Section 83(b) election allows recipients of restricted stock (not RSUs) to rec
 - Grant value: $0.10/share
 - Vesting value (4 years): $10.00/share
 - Sale value (5 years): $50.00/share
-- Tax rates: 37% ordinary, 23.8% LTCG
+- Tax rates: 37% ordinary, 23.8% LTCG (payroll taxes ignored)
+- Nothing paid for the shares
 
 ### Without 83(b) Election
 
 | Event | Calculation | Tax |
 |-------|-------------|----:|
 | Grant | No tax | $0 |
-| Vesting | 100,000 × ($10 - $0.10) × 37% | $366,300 |
+| Vesting | 100,000 × $10 × 37% | $370,000 |
 | Sale | 100,000 × ($50 - $10) × 23.8% | $952,000 |
-| **Total Tax** | | **$1,318,300** |
+| **Total Tax** | | **$1,322,000** |
 
 ### With 83(b) Election
 
@@ -73,7 +76,9 @@ A Section 83(b) election allows recipients of restricted stock (not RSUs) to rec
 | Sale | 100,000 × ($50 - $0.10) × 23.8% | $1,187,620 |
 | **Total Tax** | | **$1,191,320** |
 
-### Tax Savings: $126,980
+### Tax Savings: $130,680
+
+The saving depends on the stock rising. If it falls or is forfeited, the election costs tax that would never have been owed.
 
 ## Requirements
 
@@ -85,7 +90,7 @@ A Section 83(b) election allows recipients of restricted stock (not RSUs) to rec
 
 ### Critical Deadline
 
-**THE 83(b) ELECTION MUST BE FILED WITHIN 30 DAYS OF GRANT**
+**THE 83(b) ELECTION MUST BE FILED NO LATER THAN 30 DAYS AFTER THE STOCK IS TRANSFERRED TO YOU**
 
 | Day | Action Required |
 |-----|-----------------|
@@ -93,14 +98,14 @@ A Section 83(b) election allows recipients of restricted stock (not RSUs) to rec
 | Day 1-30 | File 83(b) with IRS |
 | Day 31+ | **TOO LATE - CANNOT FILE** |
 
-There are NO exceptions to this deadline. Missing it cannot be remedied.
+The IRS does not grant extensions for a missed election. The count is calendar days. If day 30 falls on a weekend or legal holiday, the next business day is timely (Section 7503), but do not plan around that.
 
 ### Filing Requirements
 
-1. **Written Election**: Signed statement with required information
-2. **File with IRS**: Mail or deliver to IRS Service Center
-3. **Copy to Employer**: Provide copy to company
-4. **Attach to Tax Return**: Include copy with annual return
+1. **Written Election**: [Form 15620](https://www.irs.gov/pub/irs-pdf/f15620.pdf) (optional standard form) or your own signed statement with the required information
+2. **File with IRS**: Submit Form 15620 online through your IRS account, available since 2025 and with immediate confirmation, or mail the election to the IRS office where you file your return
+3. **Copy to Employer**: Provide copy to company (still required if you file online)
+4. **Tax Return**: Attaching a copy to your return has not been required for transfers since January 1, 2016 (T.D. 9779), but some states may want one
 5. **Keep Records**: Maintain proof of filing
 
 ### Required Information in Election
@@ -108,7 +113,7 @@ There are NO exceptions to this deadline. Missing it cannot be remedied.
 The election must include:
 - Taxpayer name, address, SSN
 - Description of property
-- Date property transferred
+- Date property transferred and the taxable year of the election
 - Nature of restrictions
 - Fair market value at transfer
 - Amount paid for property
@@ -184,7 +189,7 @@ The election must include:
 | Day 20-25 | Confirm receipt |
 
 **Filing Method:**
-- Certified mail, return receipt requested (recommended)
+- Online filing with the confirmation saved, or certified mail with return receipt (the postmark date counts)
 - Keep proof of mailing
 - Keep copy of signed election
 
@@ -196,7 +201,7 @@ The election must include:
 - Copy provided to employer
 - 409A valuation supporting FMV
 - Vesting schedule documentation
-- Copy attached to tax return
+- IRS online confirmation, if e-filed
 
 ## QSBS Integration
 
@@ -204,9 +209,10 @@ The election must include:
 
 **Section 1202 QSBS Requirements:**
 - C corporation stock
-- Held more than 5 years
+- Held at least 3 years (50% exclusion), 4 years (75%) or 5 years (100%) if issued **after July 4, 2025**; more than 5 years (100%) if issued September 28, 2010 through July 4, 2025
 - Active business requirement
-- $50 million gross assets limit
+- Gross assets limit at issuance: $75 million (stock issued after July 4, 2025; $77.39 million for 2027) or $50 million (earlier stock)
+- Gain cap per company: greater of $15 million ($15.48 million for 2027) or 10x basis; $10 million or 10x basis for earlier stock
 
 **83(b) Benefit**: Holding period starts at GRANT, not vesting
 
@@ -214,13 +220,13 @@ The election must include:
 - Grant: Year 0
 - Vesting: Year 4
 - QSBS 5-year clock starts: Year 4
-- QSBS eligible: Year 9
+- Full QSBS exclusion: Year 9
 
 **With 83(b):**
 - Grant: Year 0
 - 83(b) election: Day 30
 - QSBS 5-year clock starts: Year 0
-- QSBS eligible: Year 5
+- Full QSBS exclusion: Year 5 (partial from Year 3 for stock issued after July 4, 2025)
 
 ### QSBS Tax Savings
 
@@ -239,7 +245,7 @@ The election must include:
 **The Big Risk**: If you file 83(b), pay tax, then forfeit the stock, you:
 - Lose the stock
 - Lose the tax paid
-- Get NO deduction for the loss (except capital loss on amount paid)
+- Get NO deduction for the income you reported (only a loss limited to the amount you paid, less anything received)
 
 **Mitigation:**
 - Assess forfeiture probability honestly
@@ -279,10 +285,10 @@ The election must include:
 
 ### AMT Consideration
 
-- 83(b) income may create or increase AMT
-- AMT exemption phases out at high income
+- For ordinary restricted stock, 83(b) income is regular wage income and is not itself an AMT item
+- For **early-exercised ISOs**, the election matters mainly for AMT: the spread at exercise counts for AMT in the exercise year. From 2026 the AMT exemption phases out from $500,000 (single) / $1,000,000 (MFJ) at a 50% rate, so more people are exposed
 - Calculate AMT impact before electing
-- Consider partial elections if possible
+- An election can cover some of the shares received rather than all
 
 ## Case Study
 
@@ -291,7 +297,7 @@ Sarah joins a Series A startup as VP of Engineering. She receives:
 - 200,000 shares of restricted common stock
 - 4-year vesting with 1-year cliff
 - Current 409A value: $0.50/share
-- Exercise price: $0.001/share (effectively zero)
+- Purchase price: $0.001/share ($200 total, ignored below)
 
 ### Analysis
 
@@ -305,10 +311,12 @@ Sarah joins a Series A startup as VP of Engineering. She receives:
 
 | Exit Value | Without 83(b) Tax | With 83(b) Tax | Savings |
 |------------|-------------------|----------------|---------|
-| $5/share | $318,000 | $228,000 | $90,000 |
-| $10/share | $638,000 | $468,000 | $170,000 |
-| $50/share | $3,358,000 | $2,388,000 | $970,000 |
-| Failure ($0) | $0 | $40,000 | ($40,000) |
+| $5/share | $319,000 | $254,200 | $64,800 |
+| $10/share | $638,000 | $492,200 | $145,800 |
+| $50/share | $3,190,000 | $2,396,200 | $793,800 |
+| Failure ($0) before vesting | $0 | $40,000 | ($40,000) |
+
+*Assumes all shares vest at half the exit value, are sold more than a year after vesting, 40% tax on ordinary income and 23.8% on long-term gain. No QSBS exclusion.*
 
 ### Decision Factors
 
@@ -327,21 +335,23 @@ Sarah joins a Series A startup as VP of Engineering. She receives:
 ### Recommendation
 
 **FILE 83(b)** because:
-1. Upfront cost ($40,000) is manageable
-2. Potential savings ($170,000-$970,000+) are significant
+1. Upfront cost ($40,000) is manageable for her
+2. Potential savings ($145,800-$793,800 at $10-$50) are significant
 3. QSBS clock starts immediately
 4. She's committed to the role
-5. Even at modest exit ($5/share), saves $90,000
+5. Even at modest exit ($5/share), saves $64,800
+
+Someone who could not afford to lose $40,000, or who might leave before vesting, could reasonably decide the other way.
 
 ### If Stock Becomes Worthless
 
-| Item | Amount |
-|------|-------:|
-| Tax paid | $40,000 |
-| Capital loss (cost basis $200) | $200 |
-| Net loss | $39,800 |
+| Item | Shares become worthless while she owns them | Shares are forfeited before vesting |
+|------|-------:|-------:|
+| Tax paid | $40,000 | $40,000 |
+| Capital loss allowed | ~$100,000 (income reported plus price paid) | $200 (price paid, less anything received) |
+| Usefulness of the loss | Offsets capital gains, then $3,000 of other income a year | Minimal |
 
-This is the maximum downside—equivalent to "insurance premium" for tax savings.
+The $40,000 of tax is not refunded in either case. That is the price of electing.
 
 ## Early Exercise of Stock Options
 
@@ -355,6 +365,8 @@ Some stock option plans allow early exercise (exercising unvested options). This
 3. File 83(b) within 30 days
 4. Pay tax on spread (often $0 if FMV = exercise price)
 5. Start LTCG and QSBS holding periods
+
+**ISO caution:** for regular tax, an 83(b) election on an early-exercised ISO does not convert the spread the same way. It fixes the AMT amount at exercise. If the ISO holding periods are not met, ordinary income is generally measured when the shares vest. Get advice before early-exercising ISOs.
 
 **Benefits:**
 - Same as 83(b) for restricted stock
@@ -382,7 +394,8 @@ Some stock option plans allow early exercise (exercising unvested options). This
 - [Exit Planning](exit-planning.md)
 - [AMT Planning](amt-planning.md)
 - [Entity Structuring](entity-structuring.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*

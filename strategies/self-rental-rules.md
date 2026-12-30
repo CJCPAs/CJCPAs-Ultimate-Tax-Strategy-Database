@@ -1,5 +1,7 @@
 # Self-Rental Rules and Recharacterization
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 The self-rental rules under IRC Section 469 recharacterize rental income as non-passive when a taxpayer rents property to a business in which they materially participate. This rule was designed to prevent taxpayers from generating passive income to absorb passive losses. Understanding these rules is essential for business owners who rent property to their own businesses.
@@ -10,9 +12,9 @@ The self-rental rules under IRC Section 469 recharacterize rental income as non-
 |-----------|-------------|-----------------|
 | Self-Rental Recharacterization | Active | No change expected |
 | Material Participation Tests | 7 tests apply | No change expected |
-| Passive Loss Limitations | $25,000 rental exception | No change expected |
+| Passive Loss Limitations | $25,000 rental exception, phased out between $100,000 and $150,000 of MAGI (not indexed) | No change expected |
 | Grouping Elections | Available | No change expected |
-| Section 199A QBI | Available | Scheduled to expire |
+| Section 199A QBI | 20% deduction; rent to a commonly controlled pass-through business can qualify (Treas. Reg. 1.199A-1(b)(14)) | **Permanent** (OBBBA) |
 
 **Planning Note:** The self-rental rules are permanent and not affected by TCJA sunset provisions.
 
@@ -51,6 +53,8 @@ When you rent property to a business in which you materially participate:
 3. Taxpayer has ownership in both property and entity
 4. Taxpayer materially participates in entity's business
 
+The regulation looks at *net* rental income, item of property by item of property. Property is "rented for use in" your business even if the tenant is an entity you own only in part.
+
 ### Self-Rental Examples
 
 | Scenario | Self-Rental? | Result |
@@ -58,7 +62,7 @@ When you rent property to a business in which you materially participate:
 | Doctor rents office to own medical practice (S-Corp) | Yes | Income recharacterized |
 | Landlord rents to unrelated tenant | No | Normal rental rules |
 | Partner rents building to partnership (materially participates) | Yes | Income recharacterized |
-| Shareholder rents equipment to C-Corp | Depends on participation | May be recharacterized |
+| Shareholder who materially participates rents to own C-Corp | Yes | Income recharacterized (*Beecher v. Commissioner*, 481 F.3d 717 (9th Cir. 2007)) |
 | Renting to business, no material participation | No | Remains passive |
 
 ## Tax Impact
@@ -80,7 +84,7 @@ When you rent property to a business in which you materially participate:
 | Other passive losses | ($60,000) | Passive (suspended) |
 | Net result | $50,000 taxable | Cannot offset |
 
-**Tax Cost:** $50,000 × 37% = **$18,500 additional tax**
+**Tax Cost:** $50,000 × 37% = **$18,500 additional tax this year** (at an assumed 37% rate). The $60,000 of losses is suspended, not lost: it can offset later passive income or be released when the activity is sold in a fully taxable sale to an unrelated party.
 
 ### The Real Problem
 
@@ -100,12 +104,12 @@ When you rent property to a business in which you materially participate:
 
 | Test | Requirement |
 |------|-------------|
-| 500-Hour Test | 500+ hours during year |
+| 500-Hour Test | More than 500 hours during year |
 | Substantially All | Participation is substantially all |
-| 100 Hours + Most | 100+ hours AND more than anyone else |
-| Significant Participation | Multiple activities totaling 500+ hours |
+| 100 Hours + Most | More than 100 hours AND not less than anyone else |
+| Significant Participation | Multiple activities of more than 100 hours each, totaling more than 500 hours |
 | Five-Year Test | Material participation in 5 of prior 10 years |
-| Personal Service | 3 of prior 10 years (for PSCs) |
+| Personal Service | Any 3 prior years (personal service activities) |
 | Facts & Circumstances | Regular, continuous, substantial |
 
 ### What Triggers the Rule
@@ -113,7 +117,7 @@ When you rent property to a business in which you materially participate:
 **Self-rental exists when:**
 1. Renting to a partnership in which you're a partner
 2. Renting to an S-Corp where you're a shareholder
-3. Renting to a C-Corp where you're a shareholder (with material participation in activities)
+3. Renting to a C-Corp where you're a shareholder and materially participate in its business
 4. Any rental to business with common ownership and participation
 
 ### What Doesn't Trigger the Rule
@@ -123,7 +127,9 @@ When you rent property to a business in which you materially participate:
 | Rent to unrelated party | No common ownership |
 | Rent to business, but don't materially participate | No material participation |
 | Property is not rental (Schedule C) | Different rules apply |
-| Triple-net lease with no services | May avoid (but carefully analyze) |
+| Rent under a binding written contract entered into before February 19, 1988 | Transition rule in the regulations |
+
+A triple-net lease does **not** avoid the rule. The lease terms are irrelevant if the tenant is a business in which you materially participate.
 
 ## Client Fit Criteria
 
@@ -155,9 +161,9 @@ When you rent property to a business in which you materially participate:
 
 **Requirements:**
 - Appropriate economic unit
-- Same ownership
-- Common control
-- Valid business purpose
+- Under Treas. Reg. 1.469-4(d)(1), one of: the rental is insubstantial relative to the business, the business is insubstantial relative to the rental, or **each owner has the same proportionate ownership in both**
+- Common control and interdependence support the grouping
+- The tenant is a pass-through or sole proprietorship. A C corporation's business generally cannot be grouped with your rental to shelter income
 
 **Benefits:**
 - Rental becomes part of business activity
@@ -166,9 +172,9 @@ When you rent property to a business in which you materially participate:
 
 **How to Elect:**
 - Statement attached to tax return
-- First year property rented to business
+- For the first year you group (disclosure under Rev. Proc. 2010-13)
 - Identify grouped activities
-- Once made, binding unless material change
+- Once made, binding unless the grouping was clearly inappropriate or facts materially change
 
 **Example:**
 ```
@@ -201,22 +207,20 @@ After Grouping (rental + business):
 ### Strategy 3: Real Estate Professional Status
 
 **If qualifying as Real Estate Professional:**
-- Rental activity can be non-passive
+- Rental activity can be non-passive if you also materially participate in it
 - Self-rental recharacterization less impactful
 - All real estate activities treated consistently
 
 **Requirements:**
-- 750+ hours in real estate trades/businesses
+- More than 750 hours in real estate trades/businesses
 - More than half of personal service time in RE
 - Material participation in each rental (or grouping election)
 
 ### Strategy 4: C-Corporation Ownership
 
-**C-Corp rental considerations:**
-- Material participation test more complex
-- May not trigger self-rental if:
-  - C-Corp conducts business
-  - Shareholder doesn't materially participate in C-Corp activities
+**A C corporation tenant does not avoid the rule.** Courts have applied self-rental recharacterization to rent paid by C corporations in which the owner materially participated (*Beecher*, 9th Cir. 2007; *Williams v. Commissioner*, T.C. Memo. 2015-76, affirmed by the 5th Cir. in 2016, where the lessor was an S corporation).
+- What matters is whether the owner materially participates in the tenant's business
+- Grouping is generally unavailable with a C corporation, so this structure can be worse, not better
 
 **Caution:** Other tax implications of C-Corp structure
 
@@ -242,7 +246,9 @@ After Grouping (rental + business):
 **Services that may convert:**
 - Significant personal services (hotel-like)
 - Property provided incidental to services
-- Average rental less than 7 days
+- Average customer use of 7 days or less
+
+This rarely fits a building leased full-time to your own company.
 
 ## Grouping Election Details
 
@@ -256,16 +262,16 @@ After Grouping (rental + business):
 
 **Timing:**
 - File with original return for first applicable year
-- Cannot make retroactively
+- Late disclosure may be accepted if all returns were filed consistently with the grouping and the disclosure is made in the year the omission is found (Rev. Proc. 2010-13)
 - Binding once made
 
 ### Example Grouping Statement
 
 ```
-GROUPING ELECTION UNDER TREAS. REG. 1.469-4
+GROUPING DISCLOSURE UNDER TREAS. REG. 1.469-4 AND REV. PROC. 2010-13
 
 Taxpayer: John Smith, SSN XXX-XX-XXXX
-Tax Year: 2025
+Tax Year: 2026
 
 The taxpayer elects to treat the following activities as a
 single activity under Treas. Reg. 1.469-4(c):
@@ -283,7 +289,7 @@ These activities constitute an appropriate economic unit
 based on common ownership, common control, and the
 integrated nature of the business operations.
 
-This election is effective for tax year 2025 and all
+This election is effective for tax year 2026 and all
 subsequent years unless there is a material change in
 facts and circumstances.
 ```
@@ -344,7 +350,7 @@ Dr. Sarah Chen:
 
 ### Better Scenario for Grouping
 
-**If building had losses (e.g., major repairs):**
+**If building had losses (e.g., major repairs), assuming Dr. Chen owns 100% of both the building and the practice:**
 
 | Without Grouping | With Grouping |
 |------------------|---------------|
@@ -356,10 +362,11 @@ Dr. Sarah Chen:
 
 ### Planning Recommendation for Dr. Chen
 
-1. **Make grouping election** for future flexibility
+1. **Consider the grouping election** before the building produces losses, weighing the downsides above (it is hard to undo)
 2. **Consider cost segregation** on office building
    - Generate significant depreciation losses
-   - Grouped losses offset business income
+   - Grouped losses offset business income, subject to basis, at-risk and Section 461(l) excess business loss limits ($256,000 single / $512,000 MFJ for 2026)
+   - Losses taken now reduce basis and can be recaptured on sale
 3. **REPS status** if feasible (unlikely given medical practice hours)
 4. **Document** material participation in practice
 
@@ -371,7 +378,7 @@ Dr. Sarah Chen:
 | Not making grouping election timely | Missed opportunity | Elect in first applicable year |
 | Improper grouping | IRS recharacterization | Ensure appropriate economic unit |
 | No documentation | Burden of proof issues | Written records |
-| Assuming C-Corp avoids rule | May still apply | Analyze participation carefully |
+| Assuming C-Corp avoids rule | It applies if you materially participate | Plan for non-passive rent |
 | Forgetting about prior-year elections | Inconsistent positions | Track all elections |
 
 ## Key Tax Code References
@@ -382,6 +389,7 @@ Dr. Sarah Chen:
 - **Treas. Reg. 1.469-4**: Grouping of activities
 - **Treas. Reg. 1.469-4(d)(1)**: Rental with other activities
 - **Treas. Reg. 1.469-5T**: Material participation tests
+- **Rev. Proc. 2010-13**: Grouping disclosure requirements
 
 ## Related Strategies
 
@@ -390,8 +398,10 @@ Dr. Sarah Chen:
 - [Cost Segregation](cost-segregation.md)
 - [Section 199A Maximization](199a-maximization.md)
 - [Short-Term Rentals](short-term-rentals.md)
+- [Passive Activity Rules](passive-activity-rules.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*
 *Grouping Elections Are Binding—Plan Carefully*

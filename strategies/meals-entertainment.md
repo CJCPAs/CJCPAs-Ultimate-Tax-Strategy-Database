@@ -1,23 +1,30 @@
 # Meals and Entertainment Deductions
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
-Business meals and entertainment deductions allow companies to deduct costs of dining and entertaining clients, employees, and business associates. The rules have changed significantly under the Tax Cuts and Jobs Act (TCJA) and subsequent COVID-19 relief legislation. Understanding current rules is essential to maximize deductions while maintaining compliance.
+Business meals and entertainment deductions allow companies to deduct costs of dining and entertaining clients, employees, and business associates. The rules have changed significantly under the Tax Cuts and Jobs Act (TCJA) and subsequent legislation, and they changed again on January 1, 2026, when most employer-convenience meals and on-site eating facilities became non-deductible. Understanding current rules is essential to maximize deductions while maintaining compliance.
 
 ## Key Rules Summary
 
-### Current Deduction Rates (2024)
+### Current Deduction Rates
 
-| Expense Type | Deduction % | Notes |
-|--------------|-------------|-------|
-| Business meals with clients/customers | 50% | Business discussion required |
-| Meals during business travel | 50% | Away from home overnight |
-| Office meals for convenience of employer | 50% | De minimis or for employer's convenience |
-| Meals as compensation to employees | 100% | Included in wages |
-| Entertainment | 0% | Not deductible (TCJA) |
-| Entertainment facilities | 0% | Not deductible |
-| Country club dues | 0% | Not deductible |
-| Business gifts | $25/person | Annual limit |
+| Expense Type | 2025 | 2026 and later | Notes |
+|--------------|-------------|-------------|-------|
+| Business meals with clients/customers | 50% | 50% | Business purpose required |
+| Meals during business travel | 50% | 50% | Away from home overnight |
+| Meals on premises for the employer's convenience (Section 119) | 50% | **0%** | Section 274(o) |
+| On-site cafeteria or other employer eating facility (Section 132(e)(2)) | 50% | **0%** | Section 274(o); exceptions for restaurants, food sold to customers and certain fishing vessels |
+| Ordinary breakroom coffee and snacks | 50% | Generally 50% | See [Notice 2026-72](https://www.irs.gov/pub/irs-drop/n-26-72.pdf) |
+| Company-wide employee parties | 100% | 100% | Section 274(e)(4) |
+| Meals as compensation to employees | 100% | 100% | Included in wages |
+| Entertainment | 0% | 0% | Not deductible (TCJA) |
+| Entertainment facilities | 0% | 0% | Not deductible |
+| Country club dues | 0% | 0% | Not deductible |
+| Business gifts | $25/person | $25/person | Annual limit |
+
+*Sources: [Notice 2026-72](https://www.irs.gov/pub/irs-drop/n-26-72.pdf) (interim guidance, December 2026); [RSM summary](https://www.rsmus.com/insights/tax-alerts/2026/irs-employer-provided-meals-deduction-limitations). Taxpayers may rely on the notice until proposed regulations are issued.*
 
 ### Historical Context
 
@@ -26,7 +33,8 @@ Business meals and entertainment deductions allow companies to deduct costs of d
 | Pre-2018 | 50% | 50% |
 | 2018-2020 | 50% | 0% |
 | 2021-2022 | 100% (restaurant) | 0% |
-| 2023+ | 50% | 0% |
+| 2023-2025 | 50% | 0% |
+| 2026+ | 50% for client and travel meals; 0% for employer-convenience meals and eating facilities | 0% |
 
 ## Business Meals
 
@@ -42,16 +50,17 @@ Business meals and entertainment deductions allow companies to deduct costs of d
    - Reasonable given circumstances
    - No specific dollar limit
 
-3. **Business Discussion**
-   - Bona fide business discussion occurs
-   - Before, during, or after meal
-   - Substantial business purpose
+3. **Business Purpose and Business Associate**
+   - Meal is with a current or prospective client, customer, supplier, employee, partner or adviser
+   - Current regulations (Treas. Reg. 1.274-12) do not require a formal business discussion, but noting what was discussed is the best proof of business purpose
 
 4. **Taxpayer or Employee Present**
    - Someone from your business attends
    - Cannot just pay for client's meal without attending
 
-### Directly Related vs. Associated With
+### Directly Related vs. Associated With (Pre-2018 Tests)
+
+TCJA removed these tests from the law. They matter only for older years; they are not a current requirement.
 
 | Standard | Description | Example |
 |----------|-------------|---------|
@@ -91,9 +100,9 @@ Business meals and entertainment deductions allow companies to deduct costs of d
 ### Exception: Meals at Entertainment Events
 
 **Can still deduct meals (50%) if:**
-- Meal separately stated on invoice
-- Meal purchased separately
-- Reasonable meal cost identified
+- The food is purchased separately, **or** its cost is stated separately on the bill, invoice or receipt
+- The amount reflects the usual selling price of the food (or its reasonable value)
+- If neither is done, no part of the event cost may be allocated to meals (Treas. Reg. 1.274-11(b)(1)(ii))
 
 **Example:**
 - Suite at baseball game: $5,000
@@ -109,9 +118,10 @@ Business meals and entertainment deductions allow companies to deduct costs of d
 - Team-building events
 
 **Requirements:**
-- Primarily for employees
+- Primarily for rank-and-file employees
 - Non-discriminatory (all employees invited)
 - Not for entertainment of clients
+- The exception is for events mainly benefiting employees other than highly compensated employees and owners; an owners-only outing does not qualify
 
 ## Specific Expense Categories
 
@@ -126,25 +136,34 @@ Business meals and entertainment deductions allow companies to deduct costs of d
 - Use federal per diem rates
 - No receipts needed (under per diem)
 - Still need time, place, business purpose
+- Self-employed people may use the meals rate only, not the lodging rate
+- The 50% limit still applies to the meals amount
 
-**2024 Per Diem Rates:**
-| Location Type | M&IE Rate |
-|---------------|-----------|
-| High-cost localities | $79/day |
-| Other localities | $68/day |
-| Actual (varies by city) | $59-$79/day |
+**Per Diem Rates, October 1, 2026 - September 30, 2027:**
+| Method | Full Per Diem | Meals (M&IE) Part |
+|---------------|-----------|-----------|
+| High-low method, high-cost localities | $329/day | $86/day |
+| High-low method, other localities | $230/day | $74/day |
+| GSA standard rate (most of the continental U.S.) | $181/day | $68/day |
+| GSA city-by-city M&IE range | Varies | $68-$92/day |
+
+*Prior-year (October 2025 - September 2026) high-low rates were $319 / $225. Sources: [Notice 2026-60](https://www.irs.gov/pub/irs-drop/n-26-60.pdf); [GSA FY 2027 notice](https://www.federalregister.gov/documents/2026/09/10/2026-18439/maximum-per-diem-reimbursement-rates-for-the-continental-united-states-conus).*
 
 ### Office Meals
 
-**50% Deductible:**
-- Meals for employee convenience
-- Meals during overtime
-- Meals at business meetings
-- Snacks and refreshments for employees
+**Generally 50% Deductible (2026 and later):**
+- Ordinary coffee, water and snacks for employees
+- Occasional overtime meals or meal money that qualify as de minimis
+- Meals at business meetings that are not provided under Section 119
 
-**Not Deductible:**
+**Not Deductible (paid or incurred after December 31, 2025):**
+- Meals provided on the premises for the employer's convenience and excluded from wages under Section 119 (for example, regular catered lunches so staff can stay on call)
+- Subsidized cafeteria or other on-site eating facility costs
+
+**Never Deductible:**
 - Personal meals at desk
-- Subsidized cafeteria (may be taxable benefit)
+
+*The line between a snack, an occasional meal and a Section 119 meal depends on the facts. Put these costs in separate general ledger accounts and read Notice 2026-72 before filing.*
 
 ### Client Meals
 
@@ -155,7 +174,7 @@ Business meals and entertainment deductions allow companies to deduct costs of d
 - Business breakfast
 
 **Not Deductible:**
-- Goodwill meals without business discussion
+- Purely social meals without a business purpose
 - Personal friendship meals
 - Meals without taxpayer present
 
@@ -175,9 +194,9 @@ Business meals and entertainment deductions allow companies to deduct costs of d
 ### Strategy 1: Separate Meals from Entertainment
 
 **When hosting event with food:**
-1. Get separate invoice for food/beverage
-2. Or reasonably allocate costs
-3. Document meal portion specifically
+1. Buy the food separately, or have the venue state its cost separately on the bill
+2. Do this before the bill is final: an after-the-fact allocation is not allowed
+3. Keep the itemized bill
 4. Deduct 50% of meal costs
 
 ### Strategy 2: Employee Recreation Events
@@ -196,7 +215,7 @@ Business meals and entertainment deductions allow companies to deduct costs of d
 - Order meals to continue meeting
 - Document business purpose
 - Meeting minutes showing work continued
-- 50% deductible
+- 50% deductible with outside business associates or as an occasional de minimis meal; 0% from 2026 if provided on premises for the employer's convenience under Section 119
 
 ### Strategy 4: Travel Meal Optimization
 
@@ -219,7 +238,7 @@ Business meals and entertainment deductions allow companies to deduct costs of d
 
 | Mistake | Risk |
 |---------|------|
-| No receipt | Deduction denied |
+| No receipt | Deduction denied (receipts are not required for non-lodging items under $75, but the other records are) |
 | Missing business purpose | IRS challenge |
 | No attendee list | Cannot verify business relationship |
 | Combining personal/business | Entire expense questioned |
@@ -252,7 +271,7 @@ Business meals and entertainment deductions allow companies to deduct costs of d
 **For Each Expense, Record:**
 | Field | Example |
 |-------|---------|
-| Date | January 15, 2024 |
+| Date | January 15, 2027 |
 | Amount | $156.00 |
 | Place | The Capital Grille, NYC |
 | Business purpose | Discuss Q1 marketing campaign |
@@ -280,28 +299,30 @@ Marketing Agency with $2M revenue:
 - Client entertainment: $30,000/year
 - Client business meals: $25,000/year
 - Travel meals: $15,000/year
-- Office snacks/meals: $8,000/year
+- Office snacks and coffee: $3,000/year
+- Catered on-site lunches for the employer's convenience: $5,000/year
 - Holiday party: $10,000/year
-- Employee meals (overtime): $5,000/year
+- Employee meals (occasional overtime): $5,000/year
 
 ### Deduction Calculation
 
-| Category | Expense | Rate | Deduction |
-|----------|---------|------|-----------|
-| Client entertainment | $30,000 | 0% | $0 |
-| Client business meals | $25,000 | 50% | $12,500 |
-| Travel meals | $15,000 | 50% | $7,500 |
-| Office meals | $8,000 | 50% | $4,000 |
-| Holiday party | $10,000 | 100% | $10,000 |
-| Employee overtime meals | $5,000 | 50% | $2,500 |
-| **Total** | **$93,000** | | **$36,500** |
+| Category | Expense | 2025 Rate | 2025 Deduction | 2026 Rate | 2026 Deduction |
+|----------|---------|------|-----------|------|-----------|
+| Client entertainment | $30,000 | 0% | $0 | 0% | $0 |
+| Client business meals | $25,000 | 50% | $12,500 | 50% | $12,500 |
+| Travel meals | $15,000 | 50% | $7,500 | 50% | $7,500 |
+| Office snacks and coffee | $3,000 | 50% | $1,500 | 50% | $1,500 |
+| Catered on-site lunches | $5,000 | 50% | $2,500 | 0% | $0 |
+| Holiday party | $10,000 | 100% | $10,000 | 100% | $10,000 |
+| Occasional overtime meals | $5,000 | 50% | $2,500 | 50% | $2,500 |
+| **Total** | **$93,000** | | **$36,500** | | **$34,000** |
 
 ### Optimization Opportunities
 
 **Convert entertainment to deductible:**
 - Replace golf with working lunch: $5,000 → $2,500 deduction
 - Replace sporting events with dinner meetings: $10,000 → $5,000 deduction
-- Savings: $7,500 additional deductions × 37% = $2,775 tax savings
+- Savings: $7,500 additional deductions × 37% (owner in the top bracket) = $2,775 tax savings
 
 ## Key Tax Code References
 
@@ -310,9 +331,10 @@ Marketing Agency with $2M revenue:
 - **IRC Section 274(e)**: Exceptions (employee recreation, etc.)
 - **IRC Section 274(k)**: Business meal limitation
 - **IRC Section 274(n)**: 50% limitation
-- **Treas. Reg. 1.274-2**: Entertainment expenses
-- **Treas. Reg. 1.274-11**: Meal expenses
-- **Notice 2018-76**: Post-TCJA meal guidance
+- **IRC Section 274(o)**: Employer-convenience meals and eating facilities (0% from 2026)
+- **Treas. Reg. 1.274-11**: Entertainment expenses after 2017
+- **Treas. Reg. 1.274-12**: Meal expenses after 2017
+- **[Notice 2026-72](https://www.irs.gov/pub/irs-drop/n-26-72.pdf)**: Interim guidance on Section 274(o)
 
 ## Related Strategies
 
@@ -320,7 +342,8 @@ Marketing Agency with $2M revenue:
 - [Home Office Deduction](home-office-deduction.md)
 - [Vehicle Deductions](vehicle-deductions.md)
 - [Travel Expense Optimization](accountable-plans.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*

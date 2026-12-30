@@ -1,28 +1,34 @@
 # Defined Benefit Plans
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
-Defined Benefit (DB) plans allow substantially higher tax-deductible contributions than other retirement plans—potentially over $250,000 annually. Unlike 401(k)s where contributions are limited, DB plans promise a specific retirement benefit, with contributions actuarially determined based on age, income, and years until retirement. This makes them ideal for high-income business owners over 50.
+Defined Benefit (DB) plans can allow substantially higher tax-deductible contributions than other retirement plans, in some cases over $250,000 annually. Unlike 401(k)s where contributions are limited, DB plans promise a specific retirement benefit, with contributions actuarially determined based on age, income, and years until retirement. They tend to suit high-income business owners over 50 with steady profits.
 
 ## Key Benefits
 
-- Contributions of $200,000-$350,000+ annually possible
-- Maximum benefit: $290,000/year at retirement (2026 projected, indexed for inflation)
+- Contributions of $200,000-$350,000 annually possible for some older owners (set by an actuary)
+- Maximum benefit: $290,000/year at retirement for 2026; $300,000 for 2027
 - Larger deductions than any other qualified plan
 - Tax-deferred growth on substantial amounts
-- Creditor protection under ERISA
+- Creditor protection under ERISA (owner-only plans may rely on state and bankruptcy law instead)
 - Catch-up for late starters
 
 ## DB Plan vs. Other Plans Comparison
 
-| Plan Type | Max Annual Contribution | Best Age Group |
-|-----------|------------------------|----------------|
-| Traditional 401(k) | $23,500 ($31,000 if 50+) (2026 projected) | All ages |
-| Solo 401(k) | $70,000 ($77,500 if 50+) (2026 projected) | All ages |
-| SEP IRA | $70,000 (2026 projected) | All ages |
-| Defined Benefit | $200,000-$350,000+ | 50+ years old |
+| Plan Type | 2025 | 2026 | 2027 | Best Age Group |
+|-----------|------|------|------|----------------|
+| Traditional 401(k) deferral | $23,500 | $24,500 | $25,500 | All ages |
+| With age-50 catch-up | $31,000 | $32,500 | $34,000 | 50+ |
+| With age 60-63 catch-up | $34,750 | $35,750 | $37,250 | 60-63 |
+| Solo 401(k) total | $70,000 | $72,000 | $75,000 | All ages |
+| Solo 401(k) with age-50 catch-up | $77,500 | $80,000 | $83,500 | 50+ |
+| SEP IRA | $70,000 | $72,000 | $75,000 | All ages |
+| Compensation cap | $350,000 | $360,000 | $375,000 | - |
+| Defined Benefit maximum annual benefit | $280,000 | $290,000 | $300,000 | Usually 50+ |
 
-*Note: 2026 contribution limits are projections based on inflation indexing. Final limits announced by IRS.*
+*Sources: [Notice 2025-67](https://www.irs.gov/pub/irs-drop/n-25-67.pdf) (2026), [Notice 2026-66](https://www.irs.gov/pub/irs-drop/n-26-66.pdf) (2027), [IRS COLA table](https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions) (2025).*
 
 ## Effective Dates
 
@@ -30,10 +36,10 @@ Defined Benefit (DB) plans allow substantially higher tax-deductible contributio
 |-----------|---------------|--------|
 | Defined Benefit Plans | ERISA 1974 | Permanent |
 | Cash Balance Plans | IRS Final Regulations 2014 | Permanent |
-| Section 415(b) Benefit Limits | Indexed annually | $275,000 for 2024; projected ~$290,000 for 2026 |
+| Section 415(b) Benefit Limits | Indexed annually | $280,000 (2025), $290,000 (2026), $300,000 (2027) |
 | Catch-up Contributions | EGTRRA 2001 | Permanent |
 
-**2026 Tax Year**: Defined benefit plans remain one of the most powerful tax deferral strategies for high-income business owners age 50+. The maximum annual benefit limit is indexed for inflation and projected to be approximately $290,000 for 2026.
+**2026-2027 Tax Years**: The maximum benefit is reduced for retirement before age 62 and for fewer than 10 years of plan participation.
 
 ## Plan Types
 
@@ -57,7 +63,7 @@ Defined Benefit (DB) plans allow substantially higher tax-deductible contributio
 - Actuarial certification of contributions
 - Annual Form 5500 filing
 - Participant notices required
-- PBGC premiums (if 25+ participants)
+- PBGC premiums, unless exempt. Common exemptions: plans covering only substantial owners, and professional service employers that have never had more than 25 active participants
 
 ### Contribution Requirements
 - Minimum funding standards apply
@@ -69,6 +75,7 @@ Defined Benefit (DB) plans allow substantially higher tax-deductible contributio
 - Must cover eligible employees
 - Age 21 and 1 year of service typical
 - Cannot discriminate in favor of highly compensated
+- Must benefit the lesser of 50 employees or the greater of 40% of employees or 2 employees (Section 401(a)(26))
 - Top-heavy rules may apply
 
 ## Client Fit Criteria
@@ -139,8 +146,8 @@ Defined Benefit (DB) plans allow substantially higher tax-deductible contributio
 ### Phase 3: Plan Establishment
 
 1. **Documentation**
-   - Adopt plan document before year end
-   - Obtain IRS determination letter (optional but recommended)
+   - Adopt plan document. A new plan can generally be adopted up to the employer's return due date, including extensions, and treated as in effect for that year; adopting before year end is safer
+   - Use a pre-approved document or consider an IRS determination letter
    - Create Summary Plan Description
    - Establish trust agreement
 
@@ -168,31 +175,32 @@ Defined Benefit (DB) plans allow substantially higher tax-deductible contributio
 ## Contribution Calculation Example
 
 ### Scenario
-- Owner age: 55
+- Owner age: 55, married filing jointly, 2026
 - Target retirement age: 65
-- Current income: $400,000
+- Current income: $400,000 (plan compensation capped at $360,000)
 - Employees: 2 (ages 30 and 35, earning $50,000 each)
 
 ### DB Plan Contribution Calculation
 
+*Illustrative estimates only. Real amounts come from an enrolled actuary, and coverage testing often requires more for employees than shown here.*
+
 **Owner (Age 55, 10 years to retirement)**
-- Target benefit: $275,000/year (max)
+- Target benefit: $290,000/year (2026 max)
 - Contribution needed: ~$230,000/year
 
 **Employee 1 (Age 30, 35 years to retirement)**
-- Target benefit (proportional): $47,500/year
+- Target benefit (same percentage of pay): ~$40,300/year
 - Contribution needed: ~$5,000/year
 
 **Employee 2 (Age 35, 30 years to retirement)**
-- Target benefit (proportional): $47,500/year
+- Target benefit (same percentage of pay): ~$40,300/year
 - Contribution needed: ~$7,000/year
 
 **Total Annual Cost**: ~$242,000
 - Owner portion: 95%
 - Employee portion: 5%
 
-**Tax Savings** (at 37% federal + 5% state):
-$242,000 × 42% = **$101,640 annually**
+**Tax Savings:** With $400,000 of income and a $32,200 standard deduction, a $242,000 deduction comes out of the 24% and 22% brackets, not 37%. Savings are about $56,400 federal plus $12,100 at a 5% state rate, or **about $68,500** for the year. Most of this is deferral, taxed when benefits are paid. The deduction is worth more to owners with higher income.
 
 ## DB/DC Combination Strategy
 
@@ -203,23 +211,23 @@ $242,000 × 42% = **$101,640 annually**
    - Owner contribution: $200,000+
 
 2. **Add 401(k) Component**
-   - Employee deferrals: $30,500 (if 50+)
+   - Employee deferrals (2026): $24,500, plus $8,000 if 50+
    - Employer match: Additional amounts
 
-3. **Combined Result**
-   - Total deductible contributions: $250,000+
-   - Tax savings at 40%: $100,000+
+3. **Deduction Limit to Check**
+   - If the DB plan is not covered by PBGC, employer contributions to the 401(k) plan above **6% of eligible pay** can trigger the combined deduction limit in Section 404(a)(7). Employee deferrals do not count
 
 ### Case Study: DB/DC Combo
 
-Dr. Smith, age 58, owns dental practice. Income: $500,000.
+Dr. Smith, age 58, owns a dental practice (S corporation) and takes $360,000 of W-2 wages in 2026. Combined tax rate assumed: 40%.
 
 | Plan Component | Contribution | Tax Savings (40%) |
 |----------------|-------------:|------------------:|
 | Cash Balance DB | $220,000 | $88,000 |
-| 401(k) Deferral | $30,500 | $12,200 |
-| Employer 401(k) | $25,000 | $10,000 |
-| **Total** | **$275,500** | **$110,200** |
+| 401(k) Deferral (pre-tax) | $24,500 | $9,800 |
+| Catch-up (**must be Roth**: prior-year FICA wages over $150,000) | $8,000 | $0 |
+| Employer 401(k) (6% of $360,000) | $21,600 | $8,640 |
+| **Total** | **$274,100** | **$106,440** |
 
 ## Risks & Considerations
 
@@ -227,7 +235,7 @@ Dr. Smith, age 58, owns dental practice. Income: $500,000.
 - Required contributions even in down years
 - Poor investment returns increase required contributions
 - Business downturn doesn't eliminate funding requirement
-- Personal liability for owner in many cases
+- Missed minimum funding triggers a 10% excise tax, then 100% if not corrected (Section 4971); liability can extend to the controlled group
 
 ### Investment Risk
 - Underfunded plans require additional contributions
@@ -246,6 +254,11 @@ Dr. Smith, age 58, owns dental practice. Income: $500,000.
 - Must fully fund benefits upon termination
 - IRS and PBGC notification required
 - Professional assistance essential
+- **Overfunding:** surplus returned to the employer is taxed as income plus an excise tax of up to 50% (Section 4980)
+
+### Aggressive Variations to Avoid
+- Fully insured **412(e)(3)** plans with oversized life insurance are a **listed transaction** in certain forms (Rev. Rul. 2004-20). Disclosure on Form 8886 and heavy penalties apply
+- Benefit formulas that exclude or minimize employees without passing coverage tests
 
 ### Regulatory Burden
 - Annual actuarial valuations required
@@ -289,7 +302,9 @@ Dr. Smith, age 58, owns dental practice. Income: $500,000.
 - [Retirement Plan Optimization](retirement-plan-optimization.md)
 - [Entity Structuring](entity-structuring.md)
 - [Exit Planning](exit-planning.md)
+- [Listed and Reportable Transactions](reportable-transactions.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 11.27.25*
+*Last Updated: December 2026*

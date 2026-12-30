@@ -1,12 +1,14 @@
 # Restricted Stock Units (RSUs)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
-Restricted Stock Units (RSUs) are a form of equity compensation where employees receive the right to company shares upon meeting certain vesting conditions, typically continued employment over a specified period. Unlike stock options, RSUs have value even if the stock price declines (as long as it remains above zero). RSUs have become the dominant form of equity compensation at many public companies due to their simplicity and guaranteed value.
+Restricted Stock Units (RSUs) are a form of equity compensation where employees receive the right to company shares upon meeting certain vesting conditions, typically continued employment over a specified period. Unlike stock options, RSUs have value even if the stock price declines (as long as it remains above zero). RSUs have become the dominant form of equity compensation at many public companies due to their simplicity. Their value is not guaranteed: it moves with the stock price, and unvested units are normally forfeited if you leave.
 
 ## Key Benefits
 
-- Guaranteed value (unlike options that can become worthless)
+- Retain value while the stock has value (options can finish underwater)
 - Simpler than stock options—no exercise decision needed
 - Automatic income recognition at vesting
 - Alignment with company performance
@@ -47,6 +49,7 @@ Restricted Stock Units (RSUs) are a form of equity compensation where employees 
 - Subject to state income tax
 - Subject to FICA (Social Security and Medicare)
 - Subject to additional Medicare tax (if applicable)
+- If settlement is deferred past vesting, FICA can apply at vesting and income tax at settlement
 
 **Withholding Methods:**
 
@@ -99,6 +102,7 @@ Restricted Stock Units (RSUs) are a form of equity compensation where employees 
 ### Tax Requirements
 - Income recognized at vesting (not grant)
 - No Section 83(b) election for RSUs (unlike restricted stock)
+- Private-company employees may in narrow cases elect up to 5 years of income tax deferral under Section 83(i), if the employer offers it
 - Employer withholding required
 - Proper W-2 reporting
 
@@ -106,7 +110,7 @@ Restricted Stock Units (RSUs) are a form of equity compensation where employees 
 - Standard RSUs generally exempt from 409A
 - Deferred settlement RSUs may be 409A plans
 - Must meet exemption or comply with 409A
-- Penalties for non-compliance are severe
+- Penalties for non-compliance are severe (income inclusion, 20% additional tax, and interest)
 
 ## Client Fit Criteria
 
@@ -128,14 +132,14 @@ Restricted Stock Units (RSUs) are a form of equity compensation where employees 
 
 ### Strategy 1: Withholding Optimization
 
-**Problem**: Default supplemental withholding (22% federal, often 10.23% CA) may be insufficient for high earners.
+**Problem**: Default supplemental withholding (22% federal on the first $1 million of supplemental wages in the year, 37% above that; 10.23% in California for stock awards) may be insufficient for high earners.
 
 **Solutions:**
 
 | Approach | Pros | Cons |
 |----------|------|------|
 | Increase withholding | Avoid underpayment penalty | Less immediate cash |
-| Estimated taxes | More control | Requires discipline |
+| Estimated taxes | More control | Requires discipline; the prior-year safe harbor is 110% of last year's tax if AGI exceeded $150,000 |
 | Year-end withholding adjustment | Simple | May miss safe harbor |
 | Sell additional shares | Covers actual liability | More shares sold |
 
@@ -147,12 +151,12 @@ Restricted Stock Units (RSUs) are a form of equity compensation where employees 
 - Consider income bunching vs. spreading
 - Plan for bracket changes
 
-**Example:**
-| Year | Salary | RSU Vesting | Total Income | Marginal Rate |
-|------|-------:|------------:|-------------:|--------------:|
-| 2024 | $300,000 | $500,000 | $800,000 | 35% |
-| 2025 | $300,000 | $200,000 | $500,000 | 35% |
-| 2026 | $300,000 | $300,000 | $600,000 | 35% |
+**Example (MFJ, 2026 brackets and $32,200 standard deduction held constant):**
+| Year | Salary | RSU Vesting | Total Income | Taxable Income | Marginal Rate |
+|------|-------:|------------:|-------------:|---------------:|--------------:|
+| 2026 | $300,000 | $500,000 | $800,000 | $767,800 | 35% |
+| 2027 | $300,000 | $200,000 | $500,000 | $467,800 | 32% |
+| 2028 | $300,000 | $300,000 | $600,000 | $567,800 | 35% |
 
 ### Strategy 3: Diversification Planning
 
@@ -163,7 +167,7 @@ Restricted Stock Units (RSUs) are a form of equity compensation where employees 
 4. Hedging strategies (collars, prepaid forwards)
 5. Exchange funds
 
-**Recommended Thresholds:**
+**Common Rules of Thumb (judgment calls, not standards):**
 - Single stock < 10% of liquid net worth (conservative)
 - Single stock < 20% of liquid net worth (moderate)
 - Single stock < 30% of liquid net worth (aggressive)
@@ -174,7 +178,8 @@ Restricted Stock Units (RSUs) are a form of equity compensation where employees 
 1. Let RSUs vest (pay income tax)
 2. Hold shares for 1+ year
 3. Donate to charity or DAF
-4. Deduct FMV, avoid capital gains
+4. Deduct FMV, avoid capital gains (deduction for appreciated stock is generally limited to 30% of AGI for public charities and DAFs)
+5. From 2026, only gifts above 0.5% of AGI count, and the benefit of itemized deductions is capped near 35% for taxpayers in the 37% bracket
 
 **Example:**
 - RSUs vest at $50/share (paid tax on $50)
@@ -193,8 +198,8 @@ Restricted Stock Units (RSUs) are a form of equity compensation where employees 
 - Carryforward unlimited losses
 
 **Wash Sale Caution:**
-- Cannot repurchase within 30 days
-- Future RSU vestings may trigger wash sale
+- Cannot acquire substantially identical shares within 30 days **before or after** the loss sale
+- RSU vestings inside that window, dividend reinvestment, and purchases in an IRA or by a spouse can all trigger it
 - Plan around vesting dates
 
 ### Strategy 6: State Tax Planning
@@ -206,15 +211,16 @@ Restricted Stock Units (RSUs) are a form of equity compensation where employees 
 - Document work location carefully
 
 **State Arbitrage:**
-- Vesting in low/no income tax state saves significantly
-- CA: up to 13.3% state tax
-- TX, WA, FL, NV: 0% state income tax
+- Moving to a low/no income tax state helps mainly for the share of the grant-to-vest period worked **after** the move. California, for example, taxes nonresidents on the California-workday portion ([FTB Pub. 1004](https://www.ftb.ca.gov/forms/misc/1004.html))
+- CA: up to 13.3% state tax (the 13.3% rate applies only above $1 million of taxable income)
+- TX, FL, NV: 0% state income tax. Washington has none on wages today but taxes large long-term capital gains and enacted a 9.9% tax on income above $1 million starting in 2028 ([WA DOR](https://dor.wa.gov/income-tax))
 - Must establish bona fide residence
 
 ### Strategy 7: Estate Planning
 
 **RSUs and Estate:**
-- Unvested RSUs included in estate at FMV
+- Unvested RSUs that pay out at death are included in the estate and are income in respect of a decedent: no basis step-up, and the recipient owes income tax (with a possible Section 691(c) deduction)
+- Vested shares do receive a basis step-up
 - Death may accelerate vesting (plan dependent)
 - Consider life insurance to cover tax liability
 - Plan for liquidity needs
@@ -241,7 +247,7 @@ Restricted Stock Units (RSUs) are a form of equity compensation where employees 
 - Understand vesting acceleration terms
 - Project tax liability
 - Plan for lockup period (typically 180 days)
-- Set up 10b5-1 plan if possible
+- Set up 10b5-1 plan if possible (directors, officers and most other insiders face mandatory cooling-off periods before trading starts)
 
 **After IPO:**
 - Consider immediate diversification (after lockup)
@@ -293,29 +299,31 @@ Michael is a Senior Director at a public tech company with the following situati
 | Bonus | $100,000 |
 | RSU vesting (5,000 × $100) | $500,000 |
 | **Total income** | **$1,000,000** |
-| Federal tax bracket | 37% |
-| California tax bracket | 13.3% |
-| FICA (Medicare) | 2.35% |
+| Federal tax bracket (top dollar) | 37% |
+| California rate assumed on the RSUs | 10.3% |
+| Medicare (including 0.9% additional) | 2.35% |
+
+*Married filing jointly, 2026 brackets, standard deduction. The $500,000 of RSU income straddles the 32%, 35% and 37% brackets, so multiplying it all by 37% would overstate the tax. The 10.3% California figure is a simplifying assumption; run the actual FTB schedule. California SDI, which has no wage cap, is ignored.*
 
 **Tax on RSU Vesting:**
-- Federal: $500,000 × 37% = $185,000
-- California: $500,000 × 13.3% = $66,500
+- Federal: $44,650 × 32% + $256,250 × 35% + $199,100 × 37% = $177,643
+- California: $500,000 × 10.3% = $51,500
 - Medicare: $500,000 × 1.45% = $7,250
 - Additional Medicare: $500,000 × 0.9% = $4,500
-- **Total tax: ~$263,250 (52.65% effective rate)**
+- **Total tax: ~$240,893 (48.2% of the RSU income)**
 
 ### Withholding Shortfall
 
 | Tax Type | Required | Withheld (Default) | Shortfall |
 |----------|----------|-------------------|-----------|
-| Federal | $185,000 | $110,000 (22%) | $75,000 |
-| California | $66,500 | $51,150 (10.23%) | $15,350 |
+| Federal | $177,643 | $110,000 (22%) | $67,643 |
+| California | $51,500 | $51,150 (10.23%) | $350 |
 | Medicare | $11,750 | $11,750 | $0 |
-| **Total** | **$263,250** | **$172,900** | **$90,350** |
+| **Total** | **$240,893** | **$172,900** | **$67,993** |
 
 ### Recommended Strategy
 
-1. **Increase withholding**: Request additional 15% federal withholding on RSUs
+1. **Increase withholding**: Ask whether the employer allows a rate above 22% on RSUs (about 14 points more would close this gap); if not, raise regular-pay withholding on Form W-4
 2. **Make estimated payments**: Cover remaining shortfall quarterly
 3. **Sell-to-cover plus**: Sell additional shares at vesting
 4. **Diversification**: Sell 50% of net shares within 60 days
@@ -326,14 +334,16 @@ Michael is a Senior Director at a public tech company with the following situati
 
 | Year | RSU Income | Cumulative Tax | Shares Owned (if held) |
 |------|------------|----------------|------------------------|
-| 1 | $500,000 | $263,250 | ~2,370 net |
-| 2 | $500,000 | $526,500 | ~4,740 net |
-| 3 | $500,000 | $789,750 | ~7,110 net |
-| 4 | $500,000 | $1,053,000 | ~9,480 net |
+| 1 | $500,000 | $240,893 | ~2,591 net |
+| 2 | $500,000 | $481,785 | ~5,182 net |
+| 3 | $500,000 | $722,678 | ~7,773 net |
+| 4 | $500,000 | $963,570 | ~10,364 net |
 
-**If stock appreciates 50% over 4 years:**
-- Value of shares: $14,220,000
-- But still concentrated in single stock
+*Assumes a $100 price at every vest and the same tax each year.*
+
+**If the stock is then 50% higher ($150):**
+- Value of shares: ~$1,554,600
+- But still concentrated in single stock, and the reverse is equally possible: tax was paid at $100 even if the price later falls
 
 **Recommended**: Systematic diversification of 50-75% of vested shares
 
@@ -354,7 +364,8 @@ Michael is a Senior Director at a public tech company with the following situati
 - [Charitable Strategies](charitable-strategies.md)
 - [State Tax Residency Planning](state-tax-residency.md)
 - [ESPPs](espps.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*

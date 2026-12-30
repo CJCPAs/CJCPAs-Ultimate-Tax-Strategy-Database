@@ -1,5 +1,7 @@
 # Subpart F Income Planning
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
 Subpart F income represents certain categories of income earned by Controlled Foreign Corporations (CFCs) that must be included in U.S. shareholders' taxable income currently, regardless of whether the income is distributed. Enacted in 1962 to combat tax haven abuse, Subpart F rules target passive and mobile income types that could easily be shifted offshore to avoid U.S. taxation.
@@ -11,11 +13,15 @@ Subpart F income represents certain categories of income earned by Controlled Fo
 | Subpart F Inclusion | Required | Required | Required |
 | CFC Definition | >50% by 10%+ shareholders | >50% by 10%+ shareholders | Same |
 | 30-Day Rule | Required | **Eliminated** | Eliminated |
-| GILTI | N/A | Separate inclusion | Continues |
+| GILTI | N/A | Separate inclusion | Renamed **net CFC tested income (NCTI)**; no QBAI exclusion, 40% Section 250 deduction, 90% foreign tax credit |
+| Pro rata share | Last-day shareholders | Last-day shareholders | Any U.S. shareholder who owned stock on **any day** of the CFC's year |
 | PFIC Overlap | Complex | Complex | Same |
-| Downward Attribution | Limited | **Expanded** | Continues |
+| Downward Attribution | Limited | **Expanded** | **Limits restored** (Section 958(b)(4)); new Section 951B covers foreign-controlled U.S. shareholders |
+| CFC look-through (Section 954(c)(6)) | Temporary | Temporary | **Permanent** |
 
 **TCJA Changes:** Eliminated the 30-day minimum CFC holding period and expanded downward attribution from foreign persons, creating more CFCs.
+
+**OBBBA Changes (tax years of foreign corporations beginning after December 31, 2025):** The table's last column summarizes them. See [The Tax Adviser](https://www.thetaxadviser.com/newsletters/tax-insider/the-new-cfc-tax-landscape-after-obbba/) and [BDO](https://www.bdo.com/insights/tax/new-tax-act-changes-numerous-international-tax-provisions). For 2018-2025 years the expanded attribution rules still apply, so structures that were CFCs then may still need corrected filings.
 
 ## What is Subpart F Income?
 
@@ -44,7 +50,7 @@ Subpart F income represents certain categories of income earned by Controlled Fo
 │         • Services for/on behalf of related party                │
 │         • Performed outside CFC country                          │
 │                                                                  │
-│  3. INTERNATIONAL BOYCOTT FACTOR (Section 999)                   │
+│  3. INTERNATIONAL BOYCOTT INCOME (Sections 952(a)(3), 999)       │
 │                                                                  │
 │  4. ILLEGAL BRIBES/KICKBACKS (Section 952(a)(4))                │
 │                                                                  │
@@ -59,10 +65,10 @@ Subpart F income represents certain categories of income earned by Controlled Fo
 
 | Income Type | Subpart F? | Exception |
 |-------------|------------|-----------|
-| Dividends from unrelated corp | Yes | Same country exception |
-| Interest income | Yes | Active finance exception |
-| Royalties | Yes | Active conduct exception |
-| Rents | Yes | Active rents exception |
+| Dividends | Yes | Related same-country payor; look-through for payments from related CFCs |
+| Interest income | Yes | Related same-country payor; look-through; active financing |
+| Royalties | Yes | Active business with unrelated payors; look-through; use in CFC's country by a related payor |
+| Rents | Yes | Active business with unrelated payors; look-through; property used in CFC's country by a related payor |
 | Annuities | Yes | None |
 | Capital gains (certain) | Yes | Active trade/business |
 | Commodities gains | Yes | Hedging exception |
@@ -77,7 +83,7 @@ Subpart F income represents certain categories of income earned by Controlled Fo
 | CFC buys from U.S. parent, sells to third party | Yes (generally) |
 | CFC manufactures and sells | No (manufacturing exception) |
 | CFC sells product manufactured in its country | No (same country exception) |
-| CFC buys and sells in same country | No (same country exception) |
+| CFC sells for use in its own country | No (same country exception) |
 | CFC buys from third party, sells to related party | Yes (generally) |
 
 ### Foreign Base Company Services Income
@@ -103,14 +109,14 @@ Subpart F income represents certain categories of income earned by Controlled Fo
 - Only count 10%+ shareholders for this test
 
 **After TCJA:**
-- Downward attribution from foreign persons
-- More companies now CFCs
-- Review all foreign structures
+- 2018-2025: downward attribution from foreign persons made more companies CFCs
+- 2026 and later: Section 958(b)(4) again blocks most of that attribution, with Section 951B as a targeted replacement
+- Review all foreign structures for both periods
 
 ### U.S. Shareholder
 
 **Definition:**
-- U.S. person
+- U.S. person (individuals, corporations, partnerships, trusts and estates)
 - Owns 10%+ of vote OR value
 - Direct, indirect, or constructive ownership
 
@@ -118,7 +124,8 @@ Subpart F income represents certain categories of income earned by Controlled Fo
 
 **Pro Rata Share:**
 - Based on ownership percentage
-- On last day of CFC's year (or last day as CFC)
+- CFC years beginning before 2026: held on the last day of the year the corporation was a CFC
+- CFC years beginning after December 31, 2025: held on any day of the year while it was a CFC, so a seller during the year can have an inclusion
 - Even if no distribution
 
 **Basis Adjustment:**
@@ -197,7 +204,7 @@ Subpart F income represents certain categories of income earned by Controlled Fo
 
 **Contract Manufacturing:**
 - May qualify if CFC controls manufacturing
-- Recent regulations clarify
+- The CFC's own employees must contribute substantially to the manufacturing (Treas. Reg. 1.954-3(a)(4)(iv))
 - Document involvement
 
 ### Strategy 3: Active Rents and Royalties Exception
@@ -216,9 +223,12 @@ Subpart F income represents certain categories of income earned by Controlled Fo
 ### Strategy 4: Same Country Exception (FPHCI)
 
 **Dividends/Interest from Same Country Payors:**
+- Payor is a **related** corporation
 - Payor organized in same country as CFC
 - Payor has substantial part of assets in country
 - May exclude from FPHCI
+
+**Look-Through Rule (Section 954(c)(6), now permanent):** dividends, interest, rents and royalties from a related CFC are not FPHCI to the extent they come out of the payor's income that is neither Subpart F nor effectively connected income. The income can still be NCTI.
 
 ### Strategy 5: Check-the-Box Elections
 
@@ -228,16 +238,17 @@ Subpart F income represents certain categories of income earned by Controlled Fo
 - May eliminate intercompany Subpart F
 
 **Example:**
-- U.S. parent owns CFC 1 (operating) and CFC 2 (holding)
+- U.S. parent owns CFC 2 (holding), which owns CFC 1 (operating)
 - CFC 2 receives dividends from CFC 1
-- Elect CFC 2 as disregarded → No FPHCI
+- Elect **CFC 1** as disregarded → payments from CFC 1 to CFC 2 are ignored for U.S. tax, so no FPHCI
+- The election is treated as a liquidation of CFC 1 and can have its own U.S. and foreign tax effects; the look-through rule may already solve the problem without it
 
 ### Strategy 6: High-Tax Exception
 
 **If CFC Income Taxed at High Rate:**
-- Effective rate > 90% of U.S. max rate (33.3%)
+- Effective foreign rate above 90% of the top U.S. **corporate** rate: 90% × 21% = **18.9%**
 - May elect to exclude from Subpart F
-- Different from GILTI high-tax exclusion
+- Tested item by item. The separate high-tax exclusion for tested income uses the same 18.9% rate but its own election rules
 
 ### Strategy 7: De Minimis Planning
 
@@ -248,15 +259,21 @@ Subpart F income represents certain categories of income earned by Controlled Fo
 
 ## Subpart F vs. GILTI Interaction
 
+*For tax years of CFCs beginning after December 31, 2025, GILTI is called net CFC tested income (NCTI).*
+
 ### Key Differences
 
 | Aspect | Subpart F | GILTI |
 |--------|-----------|-------|
 | Income Types | Passive, base company | Active (residual) |
 | Priority | First | After Subpart F |
-| QBAI Exclusion | No | Yes (10%) |
-| Section 250 | No | Yes (corporations) |
-| FTC Basket | General | GILTI basket |
+| QBAI Exclusion | No | Yes (10%) through 2025; **repealed from 2026** |
+| Section 250 (corporations) | No | 50% through 2025; 40% from 2026 |
+| Effective corporate rate before credits | 21% | 10.5% through 2025; 12.6% from 2026 |
+| Foreign tax credit | 100% of deemed-paid taxes | 80% through 2025; 90% from 2026; no carryover |
+| FTC Basket | Passive or general | GILTI (NCTI) basket |
+
+*Individual shareholders pay up to 37% (plus possibly NIIT) on either inclusion and get no Section 250 deduction or deemed-paid credit unless they make a Section 962 election.*
 
 ### Ordering Rules
 
@@ -267,14 +284,14 @@ Subpart F income represents certain categories of income earned by Controlled Fo
 
 ### Example
 
-| CFC Income | Amount | Classification |
-|------------|--------|----------------|
-| Total earnings | $2,000,000 | |
-| Interest income (FPHCI) | $500,000 | Subpart F |
-| Active business | $1,500,000 | Tested income |
-| QBAI return (10% × $5M) | ($500,000) | |
-| **GILTI** | **$1,000,000** | |
-| **Total Inclusion** | **$1,500,000** | |
+| CFC Income | 2025 | 2026 and later | Classification |
+|------------|--------|--------|----------------|
+| Total earnings | $2,000,000 | $2,000,000 | |
+| Interest income (FPHCI) | $500,000 | $500,000 | Subpart F |
+| Active business | $1,500,000 | $1,500,000 | Tested income |
+| QBAI return (10% × $5M) | ($500,000) | Repealed | |
+| **GILTI / NCTI** | **$1,000,000** | **$1,500,000** | |
+| **Total Inclusion** | **$1,500,000** | **$2,000,000** | |
 
 ## Tax Compliance
 
@@ -282,12 +299,13 @@ Subpart F income represents certain categories of income earned by Controlled Fo
 
 | Form | Purpose | Penalty |
 |------|---------|---------|
-| Form 5471 | CFC information | $10,000+ |
-| Schedule E (5471) | Income statement | Included |
-| Schedule I (5471) | Subpart F summary | Included |
+| Form 5471 | CFC information | $10,000 per form per year, up to $50,000 more after IRS notice; the return's statute of limitations can stay open |
+| Schedule C (5471) | Income statement | Included |
+| Schedule E (5471) | Foreign taxes paid or accrued | Included |
+| Schedule I (5471) | Shareholder's income from the CFC (including Subpart F) | Included |
 | Schedule J (5471) | E&P tracking | Included |
 | Schedule P (5471) | PTEP tracking | Included |
-| Form 8992 | GILTI (separate) | With return |
+| Form 8992 | GILTI / NCTI (separate) | With return |
 
 ### Previously Taxed Earnings and Profits (PTEP)
 
@@ -315,7 +333,7 @@ TechCorp (U.S.) owns:
 
 ### Analysis
 
-**Subpart F Classification:**
+**Subpart F Classification (if no exception applies, for example because the royalties come out of DevCo's own Subpart F income):**
 | Income | Category | Subpart F? |
 |--------|----------|------------|
 | Royalties | FPHCI | Yes |
@@ -335,25 +353,41 @@ TechCorp (U.S.) owns:
 | Subpart F inclusion | $5,100,000 |
 | TechCorp rate | 21% |
 | Gross tax | $1,071,000 |
-| Foreign tax credit | $50,000 |
+| Foreign tax credit (assumes the full $50,000 is creditable) | $50,000 |
 | **Net U.S. tax** | **$1,021,000** |
+
+### Does Look-Through Change the Answer?
+
+DevCo is a related CFC with active income. If its royalties are paid out of that active income, Section 954(c)(6) takes the $5,000,000 out of FPHCI. The remaining $100,000 of interest is below the de minimis limit (5% × $5,100,000 = $255,000), so Subpart F could be zero. The income is then NCTI:
+
+| 2026 item | Amount |
+|------|--------|
+| NCTI, including the Section 78 gross-up for the $50,000 of tax | $5,100,000 |
+| Section 250 deduction (40%, assuming no taxable income limit) | ($2,040,000) |
+| Taxable | $3,060,000 |
+| Tax at 21% | $642,600 |
+| Foreign tax credit (90% × $50,000) | ($45,000) |
+| **Net U.S. tax** | **$597,600** |
+
+The look-through rule has anti-abuse limits and depends on expense allocation, so document it.
 
 ### Planning Alternatives
 
 **Option 1: Check-the-Box**
-- Elect HoldCo as disregarded
-- Royalties become DevCo income (active)
-- DevCo pays higher Irish tax but avoids Subpart F
+- Works only if one entity owns the other: for example, HoldCo is contributed to DevCo and then treated as disregarded
+- The royalty between them is then ignored for U.S. tax
+- DevCo's Irish tax does not change just because of a U.S. election
 
 **Option 2: Substance in HoldCo**
 - Add employees, activities to HoldCo
-- Develop IP actively
-- May qualify for active royalty exception
+- The active royalty exception requires **unrelated** payors, so royalties from DevCo would not qualify under it
 
 **Option 3: Restructure IP**
-- License IP directly from U.S.
-- Deduct royalty in DevCo
-- U.S. income offset by deduction analysis
+- License IP directly from the U.S. parent, with a deductible royalty in DevCo
+- Royalty income may qualify for the foreign-derived deduction eligible income (FDDEI) deduction of 33.34%, an effective rate of about 14% from 2026
+- Moving IP back can trigger tax; model it first
+
+*Cross-border IP structures also need arm's-length pricing (Section 482), foreign withholding review, and attention to economic substance and local minimum taxes.*
 
 ## Common Mistakes
 
@@ -371,6 +405,7 @@ TechCorp (U.S.) owns:
 - **IRC Section 951**: Subpart F inclusion
 - **IRC Section 952**: Subpart F income defined
 - **IRC Section 953**: Insurance income
+- **IRC Section 951B**: Foreign controlled U.S. shareholders (2026 and later)
 - **IRC Section 954**: Foreign base company income
 - **IRC Section 957**: CFC definition
 - **IRC Section 958**: Ownership rules
@@ -385,8 +420,9 @@ TechCorp (U.S.) owns:
 - [International Tax Compliance](international-tax-compliance.md)
 - [Entity Structuring](entity-structuring.md)
 - [Transfer Pricing](transfer-pricing.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
-*Subpart F Applies Before GILTI—Order Matters*
+*Last Updated: December 2026*
+*Subpart F Applies Before GILTI/NCTI—Order Matters*

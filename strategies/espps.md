@@ -1,8 +1,10 @@
 # Employee Stock Purchase Plans (ESPPs)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#important-disclaimer).*
+
 ## Overview
 
-Employee Stock Purchase Plans (ESPPs) allow employees to purchase company stock at a discount, typically 10-15% below market price. Qualified ESPPs under IRC Section 423 offer favorable tax treatment, making them one of the best low-risk investment opportunities available to employees. With potential returns of 15-50%+ on a risk-adjusted basis, ESPPs should almost always be maximized when available.
+Employee Stock Purchase Plans (ESPPs) allow employees to purchase company stock at a discount, typically 10-15% below market price. Qualified ESPPs under IRC Section 423 offer favorable tax treatment. With a 15% discount and a prompt sale, the return on contributions can be attractive with limited market exposure, but it is not risk-free: the price can fall between purchase and sale, and contributions are tied up during the purchase period.
 
 ## Key Benefits
 
@@ -10,9 +12,10 @@ Employee Stock Purchase Plans (ESPPs) allow employees to purchase company stock 
 - Look-back provision can double effective discount
 - Payroll deduction makes saving automatic
 - Favorable tax treatment on qualifying dispositions
-- Low risk relative to potential return
+- Limited market risk if shares are sold promptly
 - No cost to participate (beyond opportunity cost)
-- Immediate gain on purchase date
+- Discount captured on the purchase date
+- For Section 423 plans, no Social Security or Medicare tax and no required income tax withholding on the discount
 
 ## How ESPPs Work
 
@@ -23,15 +26,15 @@ Employee Stock Purchase Plans (ESPPs) allow employees to purchase company stock 
 │                         Offering Period (6-24 months)                    │
 ├─────────────────────────────────────────────────────────────────────────┤
 │                                                                          │
-│  Start Date              Purchase Date(s)              End Date         │
-│  ──────────              ────────────────              ────────         │
+│  Offering Date           Purchase Date                 Later             │
+│  ─────────────           ─────────────                 ─────             │
 │  Price: $100             Price: $120                   Price: $150      │
-│  (Offering Price)        (15% discount                 (Ending Price)   │
+│  (Offering Price)        (15% discount                 (Later sale)     │
 │                          from LOWER of                                  │
-│                          start or end)                                  │
-│                                                                          │
+│                          offering or                                    │
+│                          purchase price)                                │
 │  With Look-back: Purchase at $85 ($100 × 85%)                          │
-│  Immediate gain: $150 - $85 = $65 (76.5% return!)                      │
+│  Gain at purchase: $120 - $85 = $35 (41.2% of cost)                    │
 │                                                                          │
 └─────────────────────────────────────────────────────────────────────────┘
 ```
@@ -54,7 +57,7 @@ Employee Stock Purchase Plans (ESPPs) allow employees to purchase company stock 
 | Discount | 15% (max under Section 423) |
 | Offering period | 6-24 months |
 | Purchase periods | Quarterly or semi-annually |
-| Contribution limit | $25,000/year (at FMV) |
+| Contribution limit | $25,000/year of stock (offering-date FMV), so about $21,250 of contributions at a 15% discount |
 | Payroll deduction | 1-15% of compensation |
 | Look-back | Yes (most plans) |
 
@@ -73,6 +76,7 @@ Employee Stock Purchase Plans (ESPPs) allow employees to purchase company stock 
 - Lesser of:
   - Actual gain, OR
   - Offering date discount (typically 15% of offering price)
+- If the shares are sold at a loss, there is no ordinary income in a qualifying disposition
 
 **Capital Gain Component:**
 - Remaining gain (if any)
@@ -106,11 +110,13 @@ Employee Stock Purchase Plans (ESPPs) allow employees to purchase company stock 
 
 ### Tax Comparison Summary
 
-| Scenario | Qualifying | Disqualifying |
+| Scenario | Qualifying | Disqualifying (sold within 1 year) |
 |----------|------------|---------------|
 | Ordinary income | $15 | $35 |
-| Capital gain | $50 (LTCG) | $30 (STCG if immediate) |
-| Total tax (37% + 23.8%) | $17.45 | $20.09 |
+| Capital gain | $50 (LTCG) | $30 (STCG) |
+| Total tax per share (37% ordinary; 3.8% NIIT on capital gain) | $17.45 | $25.19 |
+
+If a disqualifying sale happens more than 1 year after purchase, the $30 is long-term and the tax is $20.09.
 
 ## Requirements
 
@@ -118,13 +124,13 @@ Employee Stock Purchase Plans (ESPPs) allow employees to purchase company stock 
 
 **Employee Eligibility:**
 - Cannot own 5%+ of company stock
-- Usually 2+ years of service or less
+- Plans may exclude employees with under 2 years of service, those working 20 hours or less a week or 5 months or less a year, and highly compensated employees
 - Must be employee (not contractor)
 
 **Plan Limits:**
 - Maximum $25,000/year of stock (at offering FMV)
 - Maximum 15% discount
-- Offering period max 27 months
+- Offering period max 27 months (up to 5 years if the price is at least 85% of FMV on the purchase date, with no look-back)
 - Equal rights for all participants
 
 **Company Requirements:**
@@ -136,10 +142,10 @@ Employee Stock Purchase Plans (ESPPs) allow employees to purchase company stock 
 
 ### Who Should Participate?
 
-**Almost Everyone with Access:**
-- The discount provides immediate, near-guaranteed return
-- Even if stock declines, discount provides cushion
-- Mathematically favorable in almost all scenarios
+**Many Employees with Access:**
+- A 15% discount is a built-in 17.6% gain on cost if shares are sold at the purchase-date price
+- The discount cushions a decline after purchase, but only up to 15%
+- Usually comes after an emergency fund and any 401(k) match
 
 ### Optimal Participation Strategy
 
@@ -167,22 +173,23 @@ Employee Stock Purchase Plans (ESPPs) allow employees to purchase company stock 
 - Repeat every purchase period
 
 **Benefits:**
-- Guaranteed 15%+ return (annualized can be 30-100%+)
-- No market risk after purchase
+- 17.6% gain on cost (15% ÷ 85%) if sold at the purchase-date price; more if a look-back applies
+- Little market risk after purchase, though blackout periods and settlement delays can prevent an immediate sale
 - Immediate diversification
 - Frees cash for other investments
 
 **Tax Consequence:**
 - Disqualifying disposition
 - All discount taxed as ordinary income
-- Simple, predictable tax outcome
+- Any price change after purchase is short-term gain or loss
 
 **Return Calculation (6-month purchase period):**
 ```
 Contribution period: 6 months
 Discount: 15%
-Effective return: 15%/6 months = ~30% annualized
-With look-back in rising market: Can be much higher
+Effective return: 17.6% on cost per 6-month period
+Not guaranteed: price can move before sale
+With look-back in a rising market: can be higher
 ```
 
 ### Strategy 2: Hold for Qualifying Disposition
@@ -228,11 +235,11 @@ With look-back in rising market: Can be much higher
 - But concentration risk during holding period
 
 **Example:**
-| Sale Year | Salary | ESPP Ordinary Income | Marginal Rate |
+| Sale Year | Salary (single) | ESPP Ordinary Income | Marginal Rate |
 |-----------|--------|---------------------|---------------|
-| 2024 (high) | $400,000 | $35,000 | 35% |
-| 2025 (low—sabbatical) | $100,000 | $35,000 | 24% |
-| Savings | | | $3,850 |
+| 2026 (high) | $400,000 | $35,000 | 35% ($12,250 tax) |
+| 2027 (sabbatical) | $100,000 | $35,000 | 22%-24% (about $7,886 tax) |
+| Savings | | | about $4,364 |
 
 ## Return Analysis
 
@@ -248,7 +255,7 @@ With look-back in rising market: Can be much higher
 - Buy at 85% of FMV
 - Sell at 100% of FMV
 - Return: 17.6% in 6 months
-- Annualized: ~38.5%
+- Annualized: ~38.4%, if every period repeated and no price change
 
 ### Maximum Return Scenario (Stock Doubles)
 
@@ -260,8 +267,8 @@ With look-back in rising market: Can be much higher
 **Return:**
 - Purchase price: $100 × 85% = $85
 - Immediate value: $200
-- Return: 135% in 6 months
-- Annualized: Extremely high
+- Return: 135% on contributions for the purchase period
+- Rare; shown to explain the mechanics, not as an expectation
 
 ### Break-Even Analysis
 
@@ -273,7 +280,7 @@ With look-back in rising market: Can be much higher
 | 10% | -10% |
 | 5% | -5% |
 
-Stock must fall MORE than the discount for a loss.
+Shares must fall MORE than the discount **after the purchase date and before you sell** for a loss.
 
 ## Risks & Considerations
 
@@ -316,36 +323,35 @@ Lisa participates in her company's ESPP with these terms:
 
 **Annual Contribution:**
 - 15% × $200,000 = $30,000 payroll deductions
-- But limited to $25,000 of stock at offering FMV
+- But limited to $25,000 of stock at offering FMV: 250 shares at a $100 offering price, costing at most **$21,250**
 
 **Scenario A: Stock Rises 20% During Offering**
 - Offering price: $100
 - Purchase date FMV: $120
 - Purchase price: $100 × 85% = $85 (look-back to offering)
-- Immediate gain: $120 - $85 = $35 per share (41.2% return)
+- Gain at purchase: $120 - $85 = $35 per share (41.2% return), or $8,750 on 250 shares
 
 **Scenario B: Stock Falls 10% During Offering**
 - Offering price: $100
 - Purchase date FMV: $90
 - Purchase price: $90 × 85% = $76.50 (current price lower)
-- Immediate gain: $90 - $76.50 = $13.50 per share (17.6% return)
+- Gain at purchase: $90 - $76.50 = $13.50 per share (17.6% return), or $3,375 on 250 shares
 
-### Annual Returns
+### Return per Purchase Period (Before Tax)
 
-| Scenario | Return per Period | Annualized |
-|----------|-------------------|------------|
-| Stock +20% | 41.2% | 97%+ |
-| Stock flat | 17.6% | 38%+ |
-| Stock -10% | 17.6% | 38%+ |
-| Stock -15% | 0% | 0% |
-| Stock -20% | -5.9% | -11.5% |
+| Scenario | Return on Cost |
+|----------|-------------------|
+| Stock +20% during offering, sold at purchase | 41.2% |
+| Stock flat during offering, sold at purchase | 17.6% |
+| Stock -10% during offering, sold at purchase | 17.6% |
+| Flat during offering, then falls 15% **before sale** | 0% |
+| Flat during offering, then falls 20% **before sale** | -5.9% |
 
-### Recommendation for Lisa
-- Contribute maximum allowed
-- Sell immediately each purchase period
-- Reinvest proceeds in diversified portfolio
-- Expected annual return: 30-40%+ on ESPP contribution
-- Highly favorable risk/reward
+### Approach for Lisa
+- Contribute up to the limit if cash flow allows
+- Sell promptly each purchase period unless she wants the concentration
+- Reinvest proceeds in a diversified portfolio
+- Set aside tax: nothing is withheld on the discount, which is ordinary income on a quick sale
 
 ## Record-Keeping Requirements
 
@@ -363,10 +369,11 @@ Lisa participates in her company's ESPP with these terms:
 | Sale price | Calculate gain/loss |
 
 ### Common Mistakes
-- Using wrong basis (usually overstating)
+- Using the wrong basis. Form 1099-B often shows only the discounted purchase price, so the discount already taxed as wages is taxed again unless basis is adjusted on Form 8949
 - Misidentifying disposition type
 - Double-counting income (reported on W-2 AND sale)
 - Missing holding period by days
+- Losing Form 3922, which reports the offering and purchase data
 
 ## Key Tax Code References
 
@@ -383,7 +390,8 @@ Lisa participates in her company's ESPP with these terms:
 - [Tax Loss Harvesting](tax-loss-harvesting.md)
 - [Charitable Strategies](charitable-strategies.md)
 - [Section 83(b) Elections](section-83b-elections.md)
+- [Key Figures 2025-2027](key-figures-2025-2027.md)
 
 ---
 
-*Last Updated: 2025*
+*Last Updated: December 2026*
